@@ -103,6 +103,8 @@ def show():
     top = st.container()
     from desk.stock_results_view import show as results
     st.caption('Paper research · The stock strategy reduced drawdowns but failed to beat buy and hold consistently.')
+    from desk.v92_view import show as v92_research
+    v92_research()
     from desk.v91_view import show as v91_research
     v91_research()
     from desk.v90_view import show as v90_research

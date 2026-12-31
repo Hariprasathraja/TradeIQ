@@ -15,6 +15,8 @@ def watch():
     v90_watch()
     from desk.v91_view import watch as v91_watch
     v91_watch()
+    from desk.v92_view import watch as v92_watch
+    v92_watch()
     return monitor
 
 

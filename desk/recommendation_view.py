@@ -177,6 +177,8 @@ def panel():
         else:
             with st.expander('Try a practice budget'):
                 calculator(data)
+    from desk.v92_view import show as v92_research
+    v92_research()
     with st.expander('How to find these funds in Zerodha Kite'):
         st.write('1. Open [Zerodha Kite](https://kite.zerodha.com/) and find the search box in your watchlist.')
         st.write('2. Search for NIFTYBEES or GOLDBEES. Match the NSE exchange and fund name shown above. You can add both to your watchlist.')

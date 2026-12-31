@@ -4,6 +4,15 @@
 
 This is a retrospective of the studies available in December 2026. Versions identify research questions as well as changes to the dashboard. A newer number does not automatically replace an earlier paper account. The first Git import collects the existing project in one snapshot. The links below point to the original study records.
 
+## V9.2 · Adaptive equity, gold and cash
+
+**31 December 2026** · [Findings](reports/v92-study.md) · [Plan](reports/v92-plan.json) · [Results](reports/v92-results.json) · [Forward protocol](reports/v92-forward.json)
+
+- Added monthly equity, gold and cash targets to both Recommendations views. The original practice cards and frozen studies retain their own rules.
+- Limited individual stocks to strong equity conditions with a positive record against matching ETF trades at normal and double costs.
+- Compared 2024–26 portfolios and replayed ETF allocation from 2020. The strategy missed the performance targets. The Axis fund check failed on a price gap, and the separate exploratory calculation remains excluded from validation.
+- Registered a dashboard-only month-end comparison with V9.0 and V9.1. The first decision uses the December 31 close, and January 29 is the first scheduled outcome.
+
 ## V9.1 · Forecast accuracy and trading costs
 
 **30 December 2026** · [Findings](reports/v91-study.md) · [Plan](reports/v91-plan.json) · [Data exception](reports/v91-data-check.json) · [Results](reports/v91-results.json) · [Forward protocol](reports/v91-forward.json)

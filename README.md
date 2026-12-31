@@ -10,8 +10,8 @@ The app runs on your computer using Python and Streamlit. It can read market dat
 
 ## What to know first
 
-- **Current research is V9.1.** The portfolio desk still says V5.2 because that is the original paper account. Later studies run alongside it. Each study keeps its own rules, dates and evidence.
-- **Consistent profitability remains unproven.** V9.1 reduced trading costs but earned less than V9.0 and a simpler monthly ETF mix on the main historical test. The two V9 studies remain paper experiments.
+- **Current research is V9.2.** The portfolio desk still says V5.2 because that is the original paper account. Later studies run alongside it. Each study keeps its own rules, dates and evidence.
+- **Consistent profitability remains unproven.** V9.2 adjusted the balance between equity, gold and cash. It beat holding NIFTYBEES in the main historical test but earned less and suffered a larger fall than the monthly ETF mix. All three V9 studies remain paper experiments.
 - **This repository contains code and research results.** Raw price archives, downloaded financial statements, personal records, credentials and running paper accounts stay on the original machine. A clone can run the demo and inspect the results. It cannot resume the original trials on its own.
 
 ## Permission to make changes
@@ -56,7 +56,7 @@ On the original installation, open [Recommendations](http://127.0.0.1:8505/?stud
 | Where to go | What you can learn |
 | --- | --- |
 | [Recommendations → ETFs](http://127.0.0.1:8505/?study=recommendations) | Review the index and gold funds, when to wait, and example amounts after estimated costs. |
-| [Recommendations → Individual stocks](http://127.0.0.1:8505/?study=recommendations&asset=stocks) | See the 32-stock practice scan, possible entry range, share count, stop, target, expiry and estimated loss. Expand V9.0 for company scores or V9.1 for comparisons. |
+| [Recommendations → Individual stocks](http://127.0.0.1:8505/?study=recommendations&asset=stocks) | See the 32-stock practice scan, possible entry range, share count, stop, target, expiry and estimated loss. Expand V9.0 for company scores, V9.1 for forecast accuracy or V9.2 for adaptive allocation. |
 | Portfolio desk | Review account settings, current exposures, paper balances, data checks and earlier studies. |
 | Decision desk and Trading assistant | Explore the earlier decision rules, watchlists, evidence and simulations. |
 | Market overview, Watchlist scanner and AI research | Inspect market history, technical checks, model estimates and earlier examples. |
@@ -69,7 +69,7 @@ On the original installation, open [Recommendations](http://127.0.0.1:8505/?stud
 
 ## Latest results
 
-The [V9.1 study](reports/v91-study.md) compared portfolios starting with ₹1,00,000 from 1 January 2024 through 30 December 2026. Returns are cumulative after estimated trading and final sale costs. The worst fall, also called maximum drawdown, is the largest decline from a previous daily high.
+The [V9.2 study](reports/v92-study.md) compared portfolios starting with ₹1,00,000 from 1 January 2024 through 30 December 2026. Returns are cumulative after estimated trading and final sale costs. The worst fall, also called maximum drawdown, is the largest decline from a previous daily high.
 
 | Portfolio | Net return | Worst fall | Estimated costs | Return at double costs |
 | --- | ---: | ---: | ---: | ---: |
@@ -78,17 +78,21 @@ The [V9.1 study](reports/v91-study.md) compared portfolios starting with ₹1,00
 | Monthly ETF mix | +24.97% | 12.26% | ₹237 | +24.73% |
 | V9.0 | +27.09% | 12.50% | ₹1,780 | +21.76% |
 | V9.1 | +24.56% | 12.29% | ₹618 | +23.31% |
+| V9.2 | +19.62% | 12.81% | ₹444 | +19.29% |
 
 The ETF mixes start with 85% NIFTYBEES, 10% GOLDBEES and 5% cash. One holds after purchase. The other reviews those weights monthly. The cost model includes estimated slippage, transaction taxes, exchange fees, GST, stamp duty and sell-side depository charges. Personal taxes, account overhead and interest on cash are excluded. See [cost assumptions](risk/charges.py) and the [V9.0 study](reports/v90-study.md).
 
-V9.1 cut 127 orders to 42. It beat NIFTYBEES with a shallower fall in all 23 usable rolling years, yet lost money in three. Against the monthly ETF mix it tied 13 times and trailed ten times. Adjacent windows share 11 months, and a missing session ruled out one planned start. Earlier research used the same dates and watchlist. These comparisons cannot establish performance on fresh data.
+**V9.2 finished ₹5,355 behind the monthly ETF mix.** It beat NIFTYBEES with a smaller fall in 22 of 23 overlapping one-year periods and beat the monthly mix on both measures in 12. Five periods lost money. No individual stocks qualified in the main test. A separate Axis fund check failed price validation. The [study report](reports/v92-study.md) explains the omitted session and the separate exploratory result.
+
+[V9.1](reports/v91-study.md) cut 127 orders to 42. It beat NIFTYBEES with a shallower fall in all 23 usable rolling years, yet lost money in three. Against the monthly ETF mix it tied 13 times and trailed ten times. Adjacent windows share 11 months, and a missing session ruled out one planned start. Earlier research used the same dates and watchlist. These comparisons cannot establish performance on fresh data.
 
 ### What the models do
 
 1. **V9.0** uses company filings published before the decision date. The score combines quality (25%), earnings and sales growth (20%), momentum (20%), downside resilience (15%), valuation (10%) and forecasts (10%).
 2. Ridge, Elastic Net, LightGBM and CatBoost estimate how stocks might perform relative to NIFTYBEES. The study combines qualifying models based on earlier results. It can skip new purchases when none qualify.
 3. **V9.1** reduces forecasts using performance over earlier completed months. New stock purchases also require a prior top-ten rank. All nine stock buys in the main historical test occurred in 2024.
-4. The simulator uses whole units, next-open entry rules, position and liquidity limits, trading costs and stops. It compares each strategy against simpler portfolios.
+4. **V9.2** reviews NIFTYBEES and GOLDBEES monthly. Equity targets range from 50% to 85%, gold from 10% to 25%, and the rest stays in cash. Stocks may replace up to 10% of total capital inside the equity allocation if earlier matched trades beat the ETF at both normal and doubled costs. Open **Recommendations → V9.2 → Forward check** to see the latest paper targets.
+5. The simulator uses whole units, next-open entry rules, position and liquidity limits, trading costs and stops. It compares each strategy against simpler portfolios.
 
 ## Paper trials and data checks
 
@@ -98,7 +102,7 @@ V9.1 cut 127 orders to 42. It beat NIFTYBEES with a shallower fall in all 23 usa
 | [V7.0](reports/v70.md) | Separate allocation trial with stock and ETF checks. |
 | [V8.1](reports/v81.md) | Frozen test of slower recovery in the equity and gold strategy. |
 | [Individual stocks](reports/stock-validation.md) | Separate paper record for the stock scanner. |
-| [V9.0](reports/v90-forward.json) and [V9.1](reports/v91-forward.json) | Paired month-end forecasts with separate performance records. |
+| [V9.0](reports/v90-forward.json), [V9.1](reports/v91-forward.json) and [V9.2](reports/v92-forward.json) | Matched month-end decisions with separate performance records. |
 
 Freezing a study preserves its rules so future results can be judged fairly. Changing the page does not switch the active account. A new experiment does not retroactively change previous decisions.
 
@@ -128,9 +132,10 @@ The full suite and frozen studies depend on the original matching files under `d
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests
 .\.venv\Scripts\python.exe -B -m desk.v90_study run
 .\.venv\Scripts\python.exe -B -m desk.v91_study run
+.\.venv\Scripts\python.exe -B -m desk.v92_study run
 ```
 
-The December 2026 V9.1 release passed 537 tests in the original environment. These tests check software behavior. Historical and paper gains do not guarantee future returns.
+The December 2026 V9.2 release passed 544 tests in the original environment. These tests check software behavior. Historical and paper gains do not guarantee future returns.
 
 - Back up the database files and private archive separately with the server stopped. Git stores the source and reviewed research artifacts. It does not back up account history.
 - Keep credentials, logs, brokerage records and private price archives off GitHub. Review `git status` and `git diff --cached` before every push. New research exports are ignored by default.
