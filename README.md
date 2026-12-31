@@ -14,11 +14,21 @@ The app runs on your computer using Python and Streamlit. It can read market dat
 - **Consistent profitability remains unproven.** V9.1 reduced trading costs but earned less than V9.0 and a simpler monthly ETF mix on the main historical test. The two V9 studies remain paper experiments.
 - **This repository contains code and research results.** Raw price archives, downloaded financial statements, personal records, credentials and running paper accounts stay on the original machine. A clone can run the demo and inspect the results. It cannot resume the original trials on its own.
 
+## Permission to make changes
+
+[Hariprasathraja](https://github.com/Hariprasathraja) owns this repository and reviews changes to every file, including the [ownership rules](.github/CODEOWNERS).
+
+1. Before making changes, [open an issue](https://github.com/Hariprasathraja/TradeIQ/issues/new) outlining what you want to change and why. Wait for the owner's permission.
+2. If approved, work in a fork and submit a pull request with the issue link and a description of your tests. Leave credentials, local records and private data out of both issues and pull requests.
+3. The owner decides which changes enter `main`. New commits after approval require fresh review.
+
+This project is publicly viewable. GitHub permits viewing and forking under its [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). No open-source license is granted. Please request permission from the owner for modification or redistribution beyond the rights provided by GitHub's terms or applicable law.
+
 ## Quick start
 
 ### New installation on Windows
 
-Use Git, PowerShell and Python. The following commands target the Python 3.14 environment used for this project. You need access to the private repository.
+Use Git, PowerShell and Python. The following commands target the Python 3.14 environment used for this project.
 
 ```powershell
 git clone https://github.com/Hariprasathraja/TradeIQ.git
