@@ -1,0 +1,95 @@
+{
+  "created": "2026-12-15T20:00:45.489012+05:30",
+  "protocol": {
+    "symbols": {
+      "CHOLAFIN.NS": "Finance",
+      "M&MFIN.NS": "Finance",
+      "MANAPPURAM.NS": "Finance",
+      "RECLTD.NS": "Finance",
+      "PETRONET.NS": "Energy",
+      "GAIL.NS": "Energy",
+      "OIL.NS": "Energy",
+      "HINDPETRO.NS": "Energy",
+      "IPCALAB.NS": "Health",
+      "AJANTPHARM.NS": "Health",
+      "GRANULES.NS": "Health",
+      "SYNGENE.NS": "Health",
+      "RADICO.NS": "Consumer",
+      "UBL.NS": "Consumer",
+      "VBL.NS": "Consumer",
+      "JUBLFOOD.NS": "Consumer",
+      "KIRLOSBROS.NS": "Industrial",
+      "SKFINDIA.NS": "Industrial",
+      "SCHAEFFLER.NS": "Industrial",
+      "TIMKEN.NS": "Industrial",
+      "TRIDENT.NS": "Textiles",
+      "WELSPUNLIV.NS": "Textiles",
+      "KPRMILL.NS": "Textiles",
+      "ARVIND.NS": "Textiles",
+      "APOLLOTYRE.NS": "Tyres",
+      "CEATLTD.NS": "Tyres",
+      "JKTYRE.NS": "Tyres",
+      "BALKRISIND.NS": "Tyres",
+      "AARTIIND.NS": "Chemicals",
+      "NAVINFLUOR.NS": "Chemicals",
+      "PIIND.NS": "Chemicals",
+      "TATACHEM.NS": "Chemicals"
+    },
+    "end": "2026-12-15",
+    "history": "10y",
+    "capital_and_costs": {
+      "capital": 100000.0,
+      "risk": 0.005,
+      "weight": 0.15,
+      "halt": 0.1,
+      "impact": 5.0,
+      "brokerage": 0.0,
+      "dp": 15.34
+    },
+    "variants": [
+      {
+        "name": "V5",
+        "selection": false,
+        "trailing": false,
+        "weekly": false
+      },
+      {
+        "name": "Dynamic exits",
+        "selection": false,
+        "trailing": true,
+        "weekly": false
+      },
+      {
+        "name": "Selection",
+        "selection": true,
+        "trailing": false,
+        "weekly": false
+      },
+      {
+        "name": "Weekly entries",
+        "selection": false,
+        "trailing": false,
+        "weekly": true
+      },
+      {
+        "name": "V5.1",
+        "selection": true,
+        "trailing": true,
+        "weekly": true
+      }
+    ],
+    "hashes": {
+      "desk/v51.py": "6c3c3fce61bf40a6be69ebde2ace7d281fb477e2480a9d365244c567ea4fb0e3",
+      "desk/v51_study.py": "140860fc5ea24ebec77506d8e129f44f89de731e375436a3aab019951a70c9cd",
+      "data/market.py": "9361d590fe5280852801a72e928b0e849d636139f26fa67dc155a8b3399b0f29"
+    },
+    "rules": [
+      "2b1a4925dd84f1f5711e26a57e918833ca440e6b7b913dacd68606818a8eb65d",
+      "1545e1194923a74e3628fbb65b9bf543b1bc9414c04635c4aaa7924b79f9aec4",
+      "0f176218f7e5183d10e753166d0dedd8059bf10b802d9fbfd28a27fd106be879"
+    ],
+    "test": "Compare the five variants over 1260 sessions. Evaluate V5 and V5.1 at 252, 756 and 1260 sessions at base and doubled costs. Reset each of five consecutive 252-session blocks at base costs.",
+    "gate": "V5.1 positive, ahead of passive with 20+ exits and no halt in each nested window at both cost levels. Beat passive in at least 3 of 5 base-cost reset blocks per basket. No live deployment.",
+    "scope": "Third basket tests stock transfer. All baskets consist of selected survivors and overlap in time."
+  }
+}

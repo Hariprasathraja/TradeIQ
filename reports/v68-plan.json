@@ -1,0 +1,852 @@
+{
+  "created": "2026-12-26T18:56:05.248331+05:30",
+  "rules": {
+    "code": {
+      "desk\\v66.py": "314523417db25c9d7d49e24ceb06d7292b376944c848a163ebb1df8ab3dd24a5",
+      "desk\\v66_plan.py": "b479811a2fbbdc4120355596b0531fa244c437069a5e62f0b485cdf4789b1963",
+      "desk\\v65.py": "ffe903a243c3e92dccab007527eca64b6b8d8f1a2a6c4494d16234d6334752c9",
+      "desk\\v64.py": "4f7502833a9c1b70a7601d54f570aeef529990f199dd8e454028e0427f6dcc0b",
+      "desk\\v63.py": "43adf5fb4a3bf9066ca2737f96924b4c0aa72f183910ab6d1b07ad83b0048cc9",
+      "desk\\v59.py": "c243bde80dbcee5bf5d7809d68f23f3db0ea2628f7b9dcb55e26be9b8a763ee5",
+      "desk\\v56.py": "6df0a5d3d5063153b727c0fbc712bdab38aa7da51252946908d9dd302d526ef6",
+      "desk\\v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk\\v56_study.py": "2c49fa8375691c95dc06f1fe7b2b78d6009bececcf5b02b0e7fb4c2ad0227757",
+      "desk\\v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "desk\\v63_replay.py": "8b69b68c27575372e09e2a30faa058af24ead8c95e804e765cb7d0239633a151",
+      "desk\\v64_audit.py": "626a6a76274fd9a59c94fa1cb494b83cb7c46a1741cad490aed417a73ca2c0b6",
+      "risk\\charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "data\\private\\desk\\v64\\symbolchange.csv": "54899bada2220c133d3850eae082f071a101ce170d62586a1aaf025fc238d5d5",
+      "data\\private\\desk\\v64\\EQUITY_L.csv": "f8eff4d70ec32534e8aa4608f2481d34b6058cf69f6964678ac6b0dbbc5360a2",
+      "data\\private\\desk\\v53-exchange.csv": "f8af7a1db650d43ad4776b9084324794d27f3b670ac31108ef2a7c043d8204a3",
+      "data\\private\\desk\\v63-India.csv.gz": "65cf4858d80d64171fabe467627058f49fa43471fb9eebbdd12ae6a86da2b579",
+      "data\\private\\desk\\v62-IN.csv.gz": "b4a59283ea4459eee9252b73f46ddae04ab2979828d29484036d4df37b11c08c",
+      "desk/v68.py": "b3ef60a74c17ea530a5a68087e85fbfd4e6eb4343c852cc735a367b5fc6466e5",
+      "desk/v68_plan.py": "bb4675003cf243db4903cb99bafe876ca2595c86476e355475390b05c8d6813e",
+      "desk/v67.py": "6240a81666ff62da28b9b0b3b23872cfc300055de951c3d3cf4f7af262e7d530",
+      "desk/v66_study.py": "bf8a9d801a2e89f2f7ab6db82a744a558c997063b36bc4f18126ef19991963bb",
+      "desk/v64_study.py": "8b8da862a9acbe5a59ce05beafee8eb446e879cccc7521f7b612d7e3db7f7e47",
+      "desk/v65_events.py": "5cb55faeceab62586b23dc29c57d6912caca324f995aaba617cde515cceb84b6",
+      "desk/v67_history.py": "e0fb50b8d89e1560fa3dfb6a222711b90ed7f4b51c373f4368d4143a30ac8927",
+      "reports/v66-lists.json": "e45f85a3d614e9d0afa110ad5c2af754ea8172dea77fe6ba2373e9dbad4bca38"
+    },
+    "selection": "For each V6.6 dated NSE screen in ascending order take the first 20 new issuers by median June turnover, alternating A/B. Exclude earlier price files, V6.6 lists, linked tickers and issuers. No substitutions. Original formation archives, ETF series and cutoffs. This isolates new stock returns, not new market periods.",
+    "method": "Start at 50% index, 20% gold, 30% ten equal target stocks. Every five days after entry use only 20 past closes. Shift the ETF budget to 50/50 if seven names have fallen 10% from their highs and at most three exceed their means. Return to 5:2 if six exceed their means or six gain 3% in five sessions. Recovery takes precedence. Hold between changes. Log subsequent 20-session performance as a diagnostic only.",
+    "execution": "INR 100000. V6.6 cost, funding, lagged capacity and liquidation rules. Same 504 sessions plus 20 prior. No replacing missing names. Archived jump checks outside eligibility. Adjusted prices, equity ETF proxy for gold, personal taxes excluded.",
+    "gate": "All 10 complete baskets, all settings. Positive full net, strictly higher return and smaller maximum drawdown than every control. For each, at least 60% return wins and 50% joint wins across two independent annual restarts, no invalid. No paper promotion.",
+    "settings": [
+      [
+        "Open",
+        1,
+        0.01
+      ],
+      [
+        "Open",
+        2,
+        0.01
+      ],
+      [
+        "Open",
+        3,
+        0.0025
+      ],
+      [
+        "Close",
+        3,
+        0.0025
+      ]
+    ],
+    "controls": [
+      "Quarterly",
+      "Passive",
+      "ETF",
+      "GoldMix"
+    ]
+  },
+  "prior_files": {
+    "data\\private\\desk\\holdout.csv.gz": "4b75e746e676e22350a4665f90dd24ce4046190d154cbbb2b2c9a8663ccc47fb",
+    "data\\private\\desk\\initial.csv.gz": "d5bb354ca373c688b59c10e5daae9afceacc5b3ce5b02223a99837fb1d804b06",
+    "data\\private\\desk\\trial-open-2026-12-16.csv.gz": "7b834aaebd2149a9ed5f9496e4f6a0e9a949487b0d14074ffc7480438cbaf544",
+    "data\\private\\desk\\v51-third.csv.gz": "14d60cd2dfae27e74cf356a60f87f482d26e9792de97436b888e61cbf169687d",
+    "data\\private\\desk\\v52-daily.csv.gz": "bbc8e88e0ef3ee4e321bb2cfc30dae051bb24d07047a3d78237fbe6e0616f7d2",
+    "data\\private\\desk\\v52-fourth.csv.gz": "17144bb389d0135166fb464bd322d61dcf0252a639d859f50c8ccbde3b02d4d2",
+    "data\\private\\desk\\v53-funds.csv.gz": "5e2676dc099bd90bf39bc26829f7911ebe7347cfb0b13ddf4753665bc5b6002b",
+    "data\\private\\desk\\v53-replication.csv.gz": "45cda58bb7943825f7add3c845f5ec75c02011e520f0c4d2aba96237f6ddfff6",
+    "data\\private\\desk\\v54-India.csv.gz": "a023e7630ced7aee6497a9ee15c85901fa0aedf3d95da0157a8f2ab9ba472d75",
+    "data\\private\\desk\\v54-US.csv.gz": "800c89855ab1762471c613bd47ac55a5a3060470d39ad497550f7c5ff15b8718",
+    "data\\private\\desk\\v55-challenge-IN.csv.gz": "e785c84e58569c11c4db9cbc119afd3d3edd40bd26d5e3932030a2a21577d73d",
+    "data\\private\\desk\\v55-challenge-US.csv.gz": "45dd13fc6240ab88bab02628114af89a80cbd97a55084f3238a64bc572169907",
+    "data\\private\\desk\\v55-IN.csv.gz": "18cc0fde2cb62c0750e86180d70eab2290495e6900af5e766da2b2258c6994af",
+    "data\\private\\desk\\v55-US.csv.gz": "5f8fa793d9fe47efc3abfd419b38fe3428b6d7dc97107b4fd8a183e76099f536",
+    "data\\private\\desk\\v56-IN.csv.gz": "87e8a72006ded5c405fa87c88831bb6ca1927f719a8433ac98b2077cc85efedf",
+    "data\\private\\desk\\v56-US.csv.gz": "f2300a0e2441819bbb0e31d379f0021ce56417335971677e94dd9b9f6600127a",
+    "data\\private\\desk\\v57-AX.csv.gz": "1aa5c1a31fdacca27177bc280cac902e7334f72f50df03a4f1883412103c2097",
+    "data\\private\\desk\\v57-IN.csv.gz": "f661533ac32493aefe230d3035a91d614fdba8a577717e170f0a05beafe22aa2",
+    "data\\private\\desk\\v57-US.csv.gz": "590e4f99a71f66c1c1793043d225b04febfed1256c23d1a74e1f0ed6a273c78b",
+    "data\\private\\desk\\v58-IN.csv.gz": "e0fed8b757956f4873f793fec7883e92f2d406e340e91bd92fc361dd190a0291",
+    "data\\private\\desk\\v58-US.csv.gz": "09d5eb19d0b51df0d501e53a931b2781a9771c5cf533cc40f1ebdc57464d2670",
+    "data\\private\\desk\\v59-IN.csv.gz": "2a22af70e279d4a1dd231d7971f34072391ab77ab9690571064eff449e1dc621",
+    "data\\private\\desk\\v59-US.csv.gz": "46e28c96f57aa34ed4a7c94695e241a02df0c1f895d180ddf62a1dddcb93dcaf",
+    "data\\private\\desk\\v62-IN.csv.gz": "b4a59283ea4459eee9252b73f46ddae04ab2979828d29484036d4df37b11c08c",
+    "data\\private\\desk\\v62-US.csv.gz": "58c2dc36ee1721ace1540ce232036ebc904982801fa027a91d5e66c6951702d7",
+    "data\\private\\desk\\v63-India.csv.gz": "65cf4858d80d64171fabe467627058f49fa43471fb9eebbdd12ae6a86da2b579",
+    "data\\private\\desk\\v64\\renamed.csv.gz": "766f3814a06d91ba25c7f6e106cf2882307167b33c7f680215cda7caf4740fd0",
+    "data\\private\\desk\\v64\\stocks-2016.csv.gz": "c5f7f510674c6e3cc0d995967d56dfb59d28c7730c635c1a36c9ac0e24e92d71",
+    "data\\private\\desk\\v64\\stocks-2021.csv.gz": "54fabfe33b19c0f21044e3050f17211b54e1cb54280d76d8f2f4fd781d6fad26",
+    "data\\private\\desk\\v65\\extension-2016.csv.gz": "28fed3a77920afee4ba90a7bdfe26efd0bc91c662095be844014abf89dce91ab",
+    "data\\private\\desk\\v65\\extension-2021.csv.gz": "0536b090a397be9bf24809be22a70e7f6f31c4e1ce2ba4ac04b7dd6c8f7ece71",
+    "data\\private\\desk\\v66\\prices-2013.csv.gz": "78894f7d1284300e0c1136d02a6f161fd28d784d95fba640266f49efc5f63a84",
+    "data\\private\\desk\\v66\\prices-2016.csv.gz": "3b04e49686c1bb32cd6967c5d734994b39ddcb5a0c84ee54ed099df6278daed0",
+    "data\\private\\desk\\v66\\prices-2019.csv.gz": "887aba368cdb07deab5520bd6c03b676d38d141828860349231e9208d5b30287",
+    "data\\private\\desk\\v66\\prices-2022.csv.gz": "885f157feea262369001404f99e40206c222df6b3e1e2c00f0477a33df3c9d08",
+    "data\\private\\desk\\v66\\prices-2024.csv.gz": "b4fe9623df6dd0f8a37ce9d822b1cfccea69b84ee963774c3c8ade26034854f5",
+    "data\\private\\desk\\v67\\long-2013.csv.gz": "1874f6f53a14dc3cc24a2d65dd5e591c7bae47d19b58d06565bed9b60006bd88",
+    "data\\private\\desk\\v67\\long-2016.csv.gz": "4482804db1d152a5c0490ceb3d15881a97d903026f2a84abfce9330f1abff209",
+    "data\\private\\desk\\v67\\long-2019.csv.gz": "f29805aa4cfb4dbddd9b34a465588a169c96fa3d116764cc639eb6a1cd9d0b18",
+    "data\\private\\desk\\v67\\long-2022.csv.gz": "474c412f253ebaf2ffd5dce99edc9fe3d609a38647dc2772ae8fd584c74e813e",
+    "data\\private\\desk\\v67\\successors.csv.gz": "e75eee56deec3e77d13b472f0f47a5d704f856f6b2283d07148d9fb313762394",
+    "data\\private\\desk\\v67\\yahoo-20261226-10y.csv.gz": "9f30519412efd49f9e7a42780f65eb15eb2216ec5d32e6645a7adbde9e74b24f",
+    "data\\private\\desk\\v67\\yahoo-20261226-2y.csv.gz": "1a8d4a23021a455c711af14ca5cf020cee23beddbd3eccc4261000879bfb50bd"
+  },
+  "lists": {
+    "2013": {
+      "members": [
+        {
+          "symbol": "STER.NS",
+          "isin": "INE268A01049",
+          "rank": 61,
+          "basket": "A",
+          "turnover": 456880447.5
+        },
+        {
+          "symbol": "RPOWER.NS",
+          "isin": "INE614G01033",
+          "rank": 63,
+          "basket": "B",
+          "turnover": 445223179.65
+        },
+        {
+          "symbol": "IFCI.NS",
+          "isin": "INE039A01010",
+          "rank": 68,
+          "basket": "A",
+          "turnover": 411718433.05
+        },
+        {
+          "symbol": "ALBK.NS",
+          "isin": "INE428A01015",
+          "rank": 69,
+          "basket": "B",
+          "turnover": 405834015.2
+        },
+        {
+          "symbol": "IRB.NS",
+          "isin": "INE821I01014",
+          "rank": 70,
+          "basket": "A",
+          "turnover": 395573944.8
+        },
+        {
+          "symbol": "SUNTV.NS",
+          "isin": "INE424H01027",
+          "rank": 74,
+          "basket": "B",
+          "turnover": 374192845.25
+        },
+        {
+          "symbol": "GSKCONS.NS",
+          "isin": "INE264A01014",
+          "rank": 90,
+          "basket": "A",
+          "turnover": 254887006.5
+        },
+        {
+          "symbol": "HEXAWARE.NS",
+          "isin": "INE093A01033",
+          "rank": 91,
+          "basket": "B",
+          "turnover": 253495473.9
+        },
+        {
+          "symbol": "DABUR.NS",
+          "isin": "INE016A01026",
+          "rank": 96,
+          "basket": "A",
+          "turnover": 235638923.7
+        },
+        {
+          "symbol": "UCOBANK.NS",
+          "isin": "INE691A01018",
+          "rank": 97,
+          "basket": "B",
+          "turnover": 228308141.2
+        },
+        {
+          "symbol": "GODREJCP.NS",
+          "isin": "INE102D01028",
+          "rank": 98,
+          "basket": "A",
+          "turnover": 224088750.4
+        },
+        {
+          "symbol": "ABIRLANUVO.NS",
+          "isin": "INE069A01017",
+          "rank": 102,
+          "basket": "B",
+          "turnover": 211258871.45
+        },
+        {
+          "symbol": "CENTURYTEX.NS",
+          "isin": "INE055A01016",
+          "rank": 107,
+          "basket": "A",
+          "turnover": 185097000.6
+        },
+        {
+          "symbol": "PUNJLLOYD.NS",
+          "isin": "INE701B01021",
+          "rank": 109,
+          "basket": "B",
+          "turnover": 176121348.05
+        },
+        {
+          "symbol": "SINTEX.NS",
+          "isin": "INE429C01035",
+          "rank": 111,
+          "basket": "A",
+          "turnover": 171511919.6
+        },
+        {
+          "symbol": "DENABANK.NS",
+          "isin": "INE077A01010",
+          "rank": 115,
+          "basket": "B",
+          "turnover": 158467205.0
+        },
+        {
+          "symbol": "IVRCLINFRA.NS",
+          "isin": "INE875A01025",
+          "rank": 118,
+          "basket": "A",
+          "turnover": 150503342.95
+        },
+        {
+          "symbol": "SYNDIBANK.NS",
+          "isin": "INE667A01018",
+          "rank": 119,
+          "basket": "B",
+          "turnover": 145904346.65
+        },
+        {
+          "symbol": "DISHTV.NS",
+          "isin": "INE836F01026",
+          "rank": 121,
+          "basket": "A",
+          "turnover": 142895793.95
+        },
+        {
+          "symbol": "RENUKA.NS",
+          "isin": "INE087H01022",
+          "rank": 122,
+          "basket": "B",
+          "turnover": 140022972.9
+        }
+      ],
+      "aliases": {
+        "CENTURYTEX.NS": "ABREL.NS"
+      },
+      "end": "2015-10-30"
+    },
+    "2016": {
+      "members": [
+        {
+          "symbol": "WOCKPHARMA.NS",
+          "isin": "INE049B01025",
+          "rank": 84,
+          "basket": "A",
+          "turnover": 538655140.45
+        },
+        {
+          "symbol": "JISLJALEQS.NS",
+          "isin": "INE175A01038",
+          "rank": 96,
+          "basket": "B",
+          "turnover": 473584501.85
+        },
+        {
+          "symbol": "GATI.NS",
+          "isin": "INE152B01027",
+          "rank": 99,
+          "basket": "A",
+          "turnover": 455822977.5
+        },
+        {
+          "symbol": "NILKAMAL.NS",
+          "isin": "INE310A01015",
+          "rank": 102,
+          "basket": "B",
+          "turnover": 439935364.85
+        },
+        {
+          "symbol": "ORIENTBANK.NS",
+          "isin": "INE141A01014",
+          "rank": 105,
+          "basket": "A",
+          "turnover": 431217423.15
+        },
+        {
+          "symbol": "L&TFH.NS",
+          "isin": "INE498L01015",
+          "rank": 111,
+          "basket": "B",
+          "turnover": 372518624.35
+        },
+        {
+          "symbol": "RUSHIL.NS",
+          "isin": "INE573K01017",
+          "rank": 112,
+          "basket": "A",
+          "turnover": 371213066.1
+        },
+        {
+          "symbol": "ARSSINFRA.NS",
+          "isin": "INE267I01010",
+          "rank": 113,
+          "basket": "B",
+          "turnover": 370407862.45
+        },
+        {
+          "symbol": "KIRIINDUS.NS",
+          "isin": "INE415I01015",
+          "rank": 114,
+          "basket": "A",
+          "turnover": 369685629.65
+        },
+        {
+          "symbol": "UPERGANGES.NS",
+          "isin": "INE018B01012",
+          "rank": 122,
+          "basket": "B",
+          "turnover": 340058222.85
+        },
+        {
+          "symbol": "SREINFRA.NS",
+          "isin": "INE872A01014",
+          "rank": 127,
+          "basket": "A",
+          "turnover": 331432960.25
+        },
+        {
+          "symbol": "PRISMCEM.NS",
+          "isin": "INE010A01011",
+          "rank": 129,
+          "basket": "B",
+          "turnover": 321149727.25
+        },
+        {
+          "symbol": "DHAMPURSUG.NS",
+          "isin": "INE041A01016",
+          "rank": 133,
+          "basket": "A",
+          "turnover": 308837631.5
+        },
+        {
+          "symbol": "VAKRANGEE.NS",
+          "isin": "INE051B01021",
+          "rank": 138,
+          "basket": "B",
+          "turnover": 295521452.1
+        },
+        {
+          "symbol": "TV18BRDCST.NS",
+          "isin": "INE886H01027",
+          "rank": 140,
+          "basket": "A",
+          "turnover": 281554692.9
+        },
+        {
+          "symbol": "SUZLON.NS",
+          "isin": "INE040H01021",
+          "rank": 143,
+          "basket": "B",
+          "turnover": 279709514.8
+        },
+        {
+          "symbol": "NESTLEIND.NS",
+          "isin": "INE239A01016",
+          "rank": 147,
+          "basket": "A",
+          "turnover": 271586100.8
+        },
+        {
+          "symbol": "MCX.NS",
+          "isin": "INE745G01035",
+          "rank": 148,
+          "basket": "B",
+          "turnover": 269512052.5
+        },
+        {
+          "symbol": "ABAN.NS",
+          "isin": "INE421A01028",
+          "rank": 150,
+          "basket": "A",
+          "turnover": 258907455.2
+        },
+        {
+          "symbol": "RAJESHEXPO.NS",
+          "isin": "INE343B01030",
+          "rank": 151,
+          "basket": "B",
+          "turnover": 256203232.85
+        }
+      ],
+      "aliases": {
+        "L&TFH.NS": "LTF.NS",
+        "PRISMCEM.NS": "PRSMJOHNSN.NS"
+      },
+      "end": "2018-09-28"
+    },
+    "2019": {
+      "members": [
+        {
+          "symbol": "UJJIVAN.NS",
+          "isin": "INE334L01012",
+          "rank": 101,
+          "basket": "A",
+          "turnover": 812309730.55
+        },
+        {
+          "symbol": "DBL.NS",
+          "isin": "INE917M01012",
+          "rank": 111,
+          "basket": "B",
+          "turnover": 735935124.5
+        },
+        {
+          "symbol": "NCC.NS",
+          "isin": "INE868B01028",
+          "rank": 112,
+          "basket": "A",
+          "turnover": 723821959.25
+        },
+        {
+          "symbol": "HEG.NS",
+          "isin": "INE545A01016",
+          "rank": 120,
+          "basket": "B",
+          "turnover": 637903622.65
+        },
+        {
+          "symbol": "NAUKRI.NS",
+          "isin": "INE663F01024",
+          "rank": 121,
+          "basket": "A",
+          "turnover": 635533153.9
+        },
+        {
+          "symbol": "INFIBEAM.NS",
+          "isin": "INE483S01020",
+          "rank": 127,
+          "basket": "B",
+          "turnover": 605697452.75
+        },
+        {
+          "symbol": "NBCC.NS",
+          "isin": "INE095N01031",
+          "rank": 130,
+          "basket": "A",
+          "turnover": 583691451.6
+        },
+        {
+          "symbol": "ADANIPOWER.NS",
+          "isin": "INE814H01011",
+          "rank": 138,
+          "basket": "B",
+          "turnover": 531596671.6
+        },
+        {
+          "symbol": "EQUITAS.NS",
+          "isin": "INE988K01017",
+          "rank": 149,
+          "basket": "A",
+          "turnover": 445839025.45
+        },
+        {
+          "symbol": "SHRIRAMCIT.NS",
+          "isin": "INE722A01011",
+          "rank": 152,
+          "basket": "B",
+          "turnover": 434026235.2
+        },
+        {
+          "symbol": "GRAPHITE.NS",
+          "isin": "INE371A01025",
+          "rank": 156,
+          "basket": "A",
+          "turnover": 417141116.9
+        },
+        {
+          "symbol": "IDBI.NS",
+          "isin": "INE008A01015",
+          "rank": 168,
+          "basket": "B",
+          "turnover": 348666243.15
+        },
+        {
+          "symbol": "PVR.NS",
+          "isin": "INE191H01014",
+          "rank": 169,
+          "basket": "A",
+          "turnover": 346339389.05
+        },
+        {
+          "symbol": "JUBILANT.NS",
+          "isin": "INE700A01033",
+          "rank": 171,
+          "basket": "B",
+          "turnover": 342324643.05
+        },
+        {
+          "symbol": "OBEROIRLTY.NS",
+          "isin": "INE093I01010",
+          "rank": 173,
+          "basket": "A",
+          "turnover": 326146923.3
+        },
+        {
+          "symbol": "GRUH.NS",
+          "isin": "INE580B01029",
+          "rank": 179,
+          "basket": "B",
+          "turnover": 295162007.55
+        },
+        {
+          "symbol": "BBTC.NS",
+          "isin": "INE050A01025",
+          "rank": 185,
+          "basket": "A",
+          "turnover": 278898168.35
+        },
+        {
+          "symbol": "CANFINHOME.NS",
+          "isin": "INE477A01020",
+          "rank": 187,
+          "basket": "B",
+          "turnover": 276750335.2
+        },
+        {
+          "symbol": "IBVENTURES.NS",
+          "isin": "INE274G01010",
+          "rank": 191,
+          "basket": "A",
+          "turnover": 260474141.1
+        },
+        {
+          "symbol": "MFSL.NS",
+          "isin": "INE180A01020",
+          "rank": 192,
+          "basket": "B",
+          "turnover": 256997315.35
+        }
+      ],
+      "aliases": {
+        "PVR.NS": "PVRINOX.NS",
+        "JUBILANT.NS": "JUBLPHARMA.NS"
+      },
+      "end": "2021-09-30"
+    },
+    "2022": {
+      "members": [
+        {
+          "symbol": "MRPL.NS",
+          "isin": "INE103A01014",
+          "rank": 80,
+          "basket": "A",
+          "turnover": 1374884977.9
+        },
+        {
+          "symbol": "INDIAMART.NS",
+          "isin": "INE933S01016",
+          "rank": 121,
+          "basket": "B",
+          "turnover": 787679574.75
+        },
+        {
+          "symbol": "NAZARA.NS",
+          "isin": "INE418L01021",
+          "rank": 134,
+          "basket": "A",
+          "turnover": 661053847.8
+        },
+        {
+          "symbol": "MTARTECH.NS",
+          "isin": "INE864I01014",
+          "rank": 138,
+          "basket": "B",
+          "turnover": 615924578.65
+        },
+        {
+          "symbol": "BSE.NS",
+          "isin": "INE118H01025",
+          "rank": 140,
+          "basket": "A",
+          "turnover": 607036327.25
+        },
+        {
+          "symbol": "PHOENIXLTD.NS",
+          "isin": "INE211B01039",
+          "rank": 161,
+          "basket": "B",
+          "turnover": 480410980.75
+        },
+        {
+          "symbol": "HINDOILEXP.NS",
+          "isin": "INE345A01011",
+          "rank": 162,
+          "basket": "A",
+          "turnover": 478200239.35
+        },
+        {
+          "symbol": "NYKAA.NS",
+          "isin": "INE388Y01029",
+          "rank": 163,
+          "basket": "B",
+          "turnover": 476257240.65
+        },
+        {
+          "symbol": "STARHEALTH.NS",
+          "isin": "INE575P01011",
+          "rank": 167,
+          "basket": "A",
+          "turnover": 455952449.9
+        },
+        {
+          "symbol": "POONAWALLA.NS",
+          "isin": "INE511C01022",
+          "rank": 180,
+          "basket": "B",
+          "turnover": 394785942.05
+        },
+        {
+          "symbol": "JAICORPLTD.NS",
+          "isin": "INE070D01027",
+          "rank": 181,
+          "basket": "A",
+          "turnover": 394249547.1
+        },
+        {
+          "symbol": "ASAHIINDIA.NS",
+          "isin": "INE439A01020",
+          "rank": 187,
+          "basket": "B",
+          "turnover": 361818952.55
+        },
+        {
+          "symbol": "TIMETECHNO.NS",
+          "isin": "INE508G01029",
+          "rank": 191,
+          "basket": "A",
+          "turnover": 350950808.35
+        },
+        {
+          "symbol": "LINDEINDIA.NS",
+          "isin": "INE473A01011",
+          "rank": 194,
+          "basket": "B",
+          "turnover": 345950740.5
+        },
+        {
+          "symbol": "HIKAL.NS",
+          "isin": "INE475B01022",
+          "rank": 197,
+          "basket": "A",
+          "turnover": 340347914.8
+        },
+        {
+          "symbol": "CROMPTON.NS",
+          "isin": "INE299U01018",
+          "rank": 204,
+          "basket": "B",
+          "turnover": 319706532.7
+        },
+        {
+          "symbol": "ORIENTBELL.NS",
+          "isin": "INE607D01018",
+          "rank": 206,
+          "basket": "A",
+          "turnover": 314688321.2
+        },
+        {
+          "symbol": "MAHINDCIE.NS",
+          "isin": "INE536H01010",
+          "rank": 212,
+          "basket": "B",
+          "turnover": 301043978.35
+        },
+        {
+          "symbol": "RAIN.NS",
+          "isin": "INE855B01025",
+          "rank": 214,
+          "basket": "A",
+          "turnover": 297165819.25
+        },
+        {
+          "symbol": "AMBER.NS",
+          "isin": "INE371P01015",
+          "rank": 215,
+          "basket": "B",
+          "turnover": 290225604.5
+        }
+      ],
+      "aliases": {
+        "MAHINDCIE.NS": "CIEINDIA.NS"
+      },
+      "end": "2024-09-30"
+    },
+    "2024": {
+      "members": [
+        {
+          "symbol": "TEXRAIL.NS",
+          "isin": "INE621L01012",
+          "rank": 65,
+          "basket": "A",
+          "turnover": 4217250074.82
+        },
+        {
+          "symbol": "IRFC.NS",
+          "isin": "INE053F01010",
+          "rank": 68,
+          "basket": "B",
+          "turnover": 4155364326.72
+        },
+        {
+          "symbol": "POLICYBZR.NS",
+          "isin": "INE417T01026",
+          "rank": 77,
+          "basket": "A",
+          "turnover": 3781429833.15
+        },
+        {
+          "symbol": "ADANIENSOL.NS",
+          "isin": "INE931S01010",
+          "rank": 78,
+          "basket": "B",
+          "turnover": 3535192621.35
+        },
+        {
+          "symbol": "HFCL.NS",
+          "isin": "INE548A01028",
+          "rank": 88,
+          "basket": "A",
+          "turnover": 3190362405.36
+        },
+        {
+          "symbol": "PRESTIGE.NS",
+          "isin": "INE811K01011",
+          "rank": 96,
+          "basket": "B",
+          "turnover": 2948205466.65
+        },
+        {
+          "symbol": "RAILTEL.NS",
+          "isin": "INE0DD101019",
+          "rank": 109,
+          "basket": "A",
+          "turnover": 2683689192.05
+        },
+        {
+          "symbol": "360ONE.NS",
+          "isin": "INE466L01038",
+          "rank": 111,
+          "basket": "B",
+          "turnover": 2614805301.9
+        },
+        {
+          "symbol": "LICI.NS",
+          "isin": "INE0J1Y01017",
+          "rank": 120,
+          "basket": "A",
+          "turnover": 2517300929.8
+        },
+        {
+          "symbol": "RCF.NS",
+          "isin": "INE027A01015",
+          "rank": 122,
+          "basket": "B",
+          "turnover": 2475317354.69
+        },
+        {
+          "symbol": "BOMDYEING.NS",
+          "isin": "INE032A01023",
+          "rank": 123,
+          "basket": "A",
+          "turnover": 2432345387.82
+        },
+        {
+          "symbol": "AFFLE.NS",
+          "isin": "INE00WC01027",
+          "rank": 137,
+          "basket": "B",
+          "turnover": 2160052934.9
+        },
+        {
+          "symbol": "KALYANKJIL.NS",
+          "isin": "INE303R01014",
+          "rank": 143,
+          "basket": "A",
+          "turnover": 2044330129.85
+        },
+        {
+          "symbol": "IRCON.NS",
+          "isin": "INE962Y01021",
+          "rank": 152,
+          "basket": "B",
+          "turnover": 1930421236.0
+        },
+        {
+          "symbol": "UJJIVANSFB.NS",
+          "isin": "INE551W01018",
+          "rank": 159,
+          "basket": "A",
+          "turnover": 1799090367.33
+        },
+        {
+          "symbol": "ARVINDFASN.NS",
+          "isin": "INE955V01021",
+          "rank": 160,
+          "basket": "B",
+          "turnover": 1766065232.15
+        },
+        {
+          "symbol": "PNBHOUSING.NS",
+          "isin": "INE572E01012",
+          "rank": 162,
+          "basket": "A",
+          "turnover": 1753312162.95
+        },
+        {
+          "symbol": "LODHA.NS",
+          "isin": "INE670K01029",
+          "rank": 163,
+          "basket": "B",
+          "turnover": 1748770991.7
+        },
+        {
+          "symbol": "OLECTRA.NS",
+          "isin": "INE260D01016",
+          "rank": 171,
+          "basket": "A",
+          "turnover": 1628855558.15
+        },
+        {
+          "symbol": "FACT.NS",
+          "isin": "INE188A01015",
+          "rank": 173,
+          "basket": "B",
+          "turnover": 1623155037.2
+        }
+      ],
+      "aliases": {},
+      "end": "2026-12-15"
+    }
+  }
+}

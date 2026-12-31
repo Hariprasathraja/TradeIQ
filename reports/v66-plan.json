@@ -1,0 +1,89 @@
+{
+  "created": "2026-12-22T17:29:59.517704+05:30",
+  "protocol": {
+    "code": {
+      "desk\\v66.py": "314523417db25c9d7d49e24ceb06d7292b376944c848a163ebb1df8ab3dd24a5",
+      "desk\\v66_plan.py": "b479811a2fbbdc4120355596b0531fa244c437069a5e62f0b485cdf4789b1963",
+      "desk\\v65.py": "ffe903a243c3e92dccab007527eca64b6b8d8f1a2a6c4494d16234d6334752c9",
+      "desk\\v64.py": "4f7502833a9c1b70a7601d54f570aeef529990f199dd8e454028e0427f6dcc0b",
+      "desk\\v63.py": "43adf5fb4a3bf9066ca2737f96924b4c0aa72f183910ab6d1b07ad83b0048cc9",
+      "desk\\v59.py": "c243bde80dbcee5bf5d7809d68f23f3db0ea2628f7b9dcb55e26be9b8a763ee5",
+      "desk\\v56.py": "6df0a5d3d5063153b727c0fbc712bdab38aa7da51252946908d9dd302d526ef6",
+      "desk\\v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk\\v56_study.py": "2c49fa8375691c95dc06f1fe7b2b78d6009bececcf5b02b0e7fb4c2ad0227757",
+      "desk\\v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "desk\\v63_replay.py": "8b69b68c27575372e09e2a30faa058af24ead8c95e804e765cb7d0239633a151",
+      "desk\\v64_audit.py": "626a6a76274fd9a59c94fa1cb494b83cb7c46a1741cad490aed417a73ca2c0b6",
+      "risk\\charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "data\\private\\desk\\v64\\symbolchange.csv": "54899bada2220c133d3850eae082f071a101ce170d62586a1aaf025fc238d5d5",
+      "data\\private\\desk\\v64\\EQUITY_L.csv": "f8eff4d70ec32534e8aa4608f2481d34b6058cf69f6964678ac6b0dbbc5360a2",
+      "data\\private\\desk\\v53-exchange.csv": "f8af7a1db650d43ad4776b9084324794d27f3b670ac31108ef2a7c043d8204a3",
+      "data\\private\\desk\\v63-India.csv.gz": "65cf4858d80d64171fabe467627058f49fa43471fb9eebbdd12ae6a86da2b579",
+      "data\\private\\desk\\v62-IN.csv.gz": "b4a59283ea4459eee9252b73f46ddae04ab2979828d29484036d4df37b11c08c"
+    },
+    "dates": {
+      "2013": [
+        "30JAN 26JUN 27JUN 28JUN",
+        "2015-10-30"
+      ],
+      "2016": [
+        "28JAN 28JUN 29JUN 30JUN",
+        "2018-09-28"
+      ],
+      "2019": [
+        "30JAN 26JUN 27JUN 28JUN",
+        "2021-09-30"
+      ],
+      "2022": [
+        "28JAN 28JUN 29JUN 30JUN",
+        "2024-09-30"
+      ],
+      "2024": [
+        "30JAN 26JUN 27JUN 28JUN",
+        "2026-12-15"
+      ]
+    },
+    "required": {
+      "Passive": [
+        "ETF",
+        "GoldMix"
+      ],
+      "Quarterly": [
+        "Passive",
+        "ETF",
+        "GoldMix"
+      ]
+    },
+    "settings": [
+      [
+        "Open",
+        1,
+        0.01
+      ],
+      [
+        "Open",
+        2,
+        0.01
+      ],
+      [
+        "Close",
+        1,
+        0.01
+      ],
+      [
+        "Close",
+        2,
+        0.01
+      ],
+      [
+        "Open",
+        1,
+        0.0025
+      ]
+    ],
+    "universe": "Same ticker and issuer prefix in January and all three June EQ records. Rank Indian company ISINs by median June rupee turnover then ticker. First 60 in six round-robin baskets of ten. No replacements. Missing histories may use an exchange-documented rename with identical full ISIN only.",
+    "method": "INR 100000. Buy stocks once at equal targets using 30%. Identical pooled ETF entries targeting 50% NIFTYBEES and 20% GOLDBEES. Hold or check each 63 sessions, trade only on gold drift of 8 percentage points of the ETF pool. Same whole shares, lagged volume, funding, fees, impact and liquidation as V6.5. Compare with buy-and-hold NIFTYBEES, 80/20 and the old separate cash control.",
+    "data": "Adjusted Yahoo OHLCV, frozen V6.3 and V6.2 funds with verified V6.3 unit fixes. Last 504 common sessions plus 20 prior for volume. V5.6 checks, 98% coverage and 97% aligned. End at the specified cutoff. Incomplete lists cannot qualify. Replay the four prior complete V6.5 panels separately. Additional 2009 and 2011 archived ETF tests, if available, descriptive only due to identity and adjustment differences.",
+    "gate": "Every basket and setting. Positive full net return and higher returns with lower drawdowns versus each required benchmark. Each 63/126/252 window group needs 60% return wins, 50% joint wins and zero invalid. Against the identical-entry passive control only, 63 days are reported as a parity check since no rebalance is possible. No automatic promotion."
+  }
+}

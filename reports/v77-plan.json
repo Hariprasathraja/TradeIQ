@@ -1,0 +1,11 @@
+{
+  "version": "7.7",
+  "scope": "Read-only quote validation. No trades, account changes, inferred dividends or volume substitutions in V7.0.",
+  "start_receipt": "407f2db8996d84412240a4ed7c1f0e0892a2ce12ba58a4b031324ef74a930f32",
+  "historical": "All ten regular sessions 2026-12-11 to 2026-12-24 with 2026-12-10 as previous close. All twelve frozen instruments. Report failures in the denominator.",
+  "known": "2026-12-28",
+  "forward_start": "2026-12-29",
+  "sessions": 21,
+  "rule": "All EQ identifiers and previous closes must chain. UDiFF and full bhavcopy prices must agree. All three NSE traded quantities and both delivery quantities must agree exactly. Require valid adjusted Yahoo prices with V7.0 OHLC tolerances and no unresolved adjustments. Require positive integer Yahoo volume. Record every difference, use only confirmed NSE volume. No tolerance for exchange disagreements.",
+  "validation": "Independently parse and compare raw exchange fields, including integer quantities. Compare strict and candidate quote eligibility. Never count missing data as a success. Keep first completed records, mark catch-up dates late. Only 21/21 accepted on time qualifies for a subsequent review. No automatic promotion."
+}

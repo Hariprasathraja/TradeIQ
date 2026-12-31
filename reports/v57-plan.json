@@ -1,0 +1,140 @@
+{
+  "created": "2026-12-18T23:18:27.660707+05:30",
+  "protocol": {
+    "hashes": {
+      "desk/v56.py": "6df0a5d3d5063153b727c0fbc712bdab38aa7da51252946908d9dd302d526ef6",
+      "desk/v56_study.py": "2c49fa8375691c95dc06f1fe7b2b78d6009bececcf5b02b0e7fb4c2ad0227757",
+      "desk/v54_study.py": "7f01e4247aef7caaae8865e3c8eb2150b85765b2da4ce8b6096a6460012c86ff",
+      "desk/v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "desk/v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk/v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "desk/v57.py": "640f41079ad08cfd408054ea95ff8c1c28eef24c0752874240941a962e108e8a",
+      "desk/v57_study.py": "2b01bbe16d03941ed82ed68c3fa08624febd1dc8893969255513fff50b24973d",
+      "reports/v56-receipt.json": "dc9ee68936557ff6caa692f2e75d4320b0e260f97b7c185a2ff1d53846b1d663"
+    },
+    "panels": {
+      "India C": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Finance": "MOTILALOFS IIFL JMFINANCIL ANGELONE",
+          "Water": "WABAG IONEXCH KSB WPIL",
+          "Textiles": "GARFIBRES RUPA LUXIND RAYMOND",
+          "Cables": "FINCABLES KEI POLYCAB RRKABEL",
+          "Pharma": "FDC NEULANDLAB CAPLIPOINT MARKSANS",
+          "Food": "HERITGFOOD PARAGMILK DODLA TASTYBITE"
+        }
+      ],
+      "India D": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Private banks": "RBLBANK IDFCFIRSTB BANDHANBNK YESBANK",
+          "Auto parts": "TIINDIA SUBROS LUMAXIND GABRIEL",
+          "Technology": "ZENTEC NEWGEN INTELLECT ROUTE",
+          "Steel": "JSL JINDALSAW MAHSEAMLES JTLIND",
+          "Chemicals": "ALKYLAMINE FINEORG VINATIORGA CLEAN",
+          "Healthcare": "METROPOLIS NH KIMS ASTERDM"
+        }
+      ],
+      "US C": [
+        "US",
+        "IVV",
+        {
+          "Technology": "QCOM TXN ADI",
+          "Insurance": "AFL ALL TRV",
+          "Industrial": "EMR ITW ETN",
+          "Retail": "WMT COST KR",
+          "Energy": "SLB HAL OXY",
+          "Healthcare": "MDT SYK BDX"
+        }
+      ],
+      "US D": [
+        "US",
+        "IVV",
+        {
+          "Consumer": "MCD SBUX YUM",
+          "Software": "ADBE INTU PAYX",
+          "Capital markets": "BLK SCHW TROW",
+          "Materials": "NUE FCX APD",
+          "Defense": "NOC BA RTX",
+          "Utilities": "EXC ED XEL"
+        }
+      ],
+      "US archive": [
+        "AX",
+        "SPY",
+        {
+          "Agriculture": "MON MOS CF",
+          "Biotech": "CELG GILD BIIB",
+          "Health": "AET UNH HUM",
+          "Retail": "TIF JWN M",
+          "Media": "TWX DIS CMCSA",
+          "Defense": "COL LMT GD"
+        }
+      ]
+    },
+    "periods": {
+      "IN": [
+        "2019-01-01",
+        "2026-12-15",
+        5,
+        3
+      ],
+      "US": [
+        "2008-01-01",
+        "2025-12-31",
+        15,
+        12
+      ],
+      "AX": [
+        "2013-02-08",
+        "2018-02-07",
+        3,
+        3
+      ]
+    },
+    "membership": "https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%20500%20Historical%20Components%20%26%20Changes%20%28Updated%29.csv",
+    "asof": {
+      "US": "2010-01-01",
+      "AX": "2014-02-20"
+    },
+    "archive": "https://api.kaggle.com/v1/datasets/download/camnugent/sandp500",
+    "scenarios": [
+      [
+        "Open",
+        1,
+        0.01
+      ],
+      [
+        "Open",
+        2,
+        0.01
+      ],
+      [
+        "Close",
+        1,
+        0.01
+      ],
+      [
+        "Close",
+        2,
+        0.01
+      ],
+      [
+        "Open",
+        1,
+        0.0025
+      ]
+    ],
+    "development": "V5.6 four baskets only. Changed two weak weekly readings to eight weak closes in ten. No performance selection on new data.",
+    "sample": "First two qualifying stocks per sector in listed order. Minimum five sectors. US membership on or before anchor dates. Yahoo adjusted prices for IN and US. Supplement AX uses archived price-only Kaggle sample and Yahoo unadjusted SPY. Require end date, V5.6 quality thresholds, last whole 252-session years with 253 warm-up, step down to stated minimum. Report exclusions and missing panels.",
+    "rule": "Set initial 60/40 weights per equal sector from prior V5.6 momentum score and let shares drift. Cut to 70% on current weakness plus at least 8 weak closes in 10 with no intervening recovery. Weak requires ETF under 96% of MA200 and under MA50 and under 40% of stocks meeting MA200. Restore fully when ETF meets MA50 or breadth reaches 55%. Resize original share mix at each state change.",
+    "execution": "V5.6 fee model, India delivery and US proxy, 100000 local units. Prior close sized whole shares. Next open or next close, sell first, five sessions maximum or until reversal. Zero interest. Estimated final sale. No personal tax or FX. 1% prior 20-day median cap, 0.25% stress. All modeled costs doubled in two settings.",
+    "comparisons": "Passive basket and ETF with full entry capacity, original V5.6, same entry without guard, and equal 80% basket plus idle cash at entry. All reset windows get fresh capital. Recovery diagnostics use first 63 sessions after restoration, drop partial and overlapping windows.",
+    "gate": "All four main panels, all five settings. Require positive full net return and both higher return and lower maximum drawdown than each passive alternative, at least 60% return wins and 50% joint wins per 63/126/252 horizon vs each. Require V5.7 fills and feasible terminal volume. Report AX separately regardless of outcome.",
+    "limitations": "Historical stock holdouts, reused benchmarks and overlapping dates. Current Indian names. US start membership plus retrospective completeness filters, AX includes later acquisitions but misses earlier failures and dividends. No live trading."
+  }
+}

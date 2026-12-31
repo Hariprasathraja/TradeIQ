@@ -1,0 +1,222 @@
+{
+  "observed": "2026-12-26T18:28:32.690981+05:30",
+  "through": "2026-12-24",
+  "accounts": {
+    "primary": {
+      "audit": {
+        "through": "2026-12-24",
+        "last": "2026-12-18",
+        "events": [
+          {
+            "day": "2026-12-18",
+            "symbol": "NIFTYBEES.NS",
+            "isin": "INF204KB14I2",
+            "source": {
+              "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+              "sha256": "b0e849d3e139a776f24a950f6885b50b05e2f205a143d2a5282881aec1a43d5f"
+            },
+            "origin": "Verified saved bar",
+            "values": {
+              "Open": 292.5799865722656,
+              "High": 294.489990234375,
+              "Low": 291.70001220703125,
+              "Close": 294.2300109863281,
+              "Volume": 5480672.0
+            },
+            "exchange_volume": 5481401
+          },
+          {
+            "day": "2026-12-21",
+            "symbol": "NIFTYBEES.NS",
+            "isin": "INF204KB14I2",
+            "source": {
+              "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+              "sha256": "3be12fc8a4dfd2d93ea516b9eacde321d5faf8ba93a4a7663e02e63a22027278"
+            },
+            "origin": "NSE daily file",
+            "values": {
+              "Open": 292.78,
+              "High": 294.22,
+              "Low": 291.5,
+              "Close": 291.73,
+              "Volume": 5004382.0
+            },
+            "exchange_volume": 5004382
+          }
+        ],
+        "sources": {
+          "2026-12-17": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
+            "sha256": "b9405960c18a10d0a271023b1d9613bc3ef495a2cedf5f9aa35bc0ad9cb776d3"
+          },
+          "2026-12-18": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "sha256": "b0e849d3e139a776f24a950f6885b50b05e2f205a143d2a5282881aec1a43d5f"
+          },
+          "2026-12-21": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "sha256": "3be12fc8a4dfd2d93ea516b9eacde321d5faf8ba93a4a7663e02e63a22027278"
+          },
+          "2026-12-22": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "sha256": "2404cb8ba73cccc1ba7258f96da76a6465035739f9a7614c8d3b891241ad251e"
+          }
+        }
+      },
+      "receipt": "b02bc3a38a6bac4e75569cf705f3a8c69434de2c20f62b70ee4b4c4255f7387a",
+      "result": {
+        "days": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24"
+        ],
+        "net": {
+          "total": 98676.510604591,
+          "passive": 98344.66388296153,
+          "basket": 97951.89968752359
+        }
+      },
+      "batch": "9f30519412efd49f9e7a42780f65eb15eb2216ec5d32e6645a7adbde9e74b24f",
+      "symbols": 33
+    },
+    "shadow": {
+      "audit": {
+        "through": "2026-12-24",
+        "last": "2026-12-18",
+        "events": [
+          {
+            "day": "2026-12-18",
+            "symbol": "NIFTYBEES.NS",
+            "isin": "INF204KB14I2",
+            "source": {
+              "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+              "sha256": "b0e849d3e139a776f24a950f6885b50b05e2f205a143d2a5282881aec1a43d5f"
+            },
+            "origin": "Verified saved bar",
+            "values": {
+              "Open": 292.5799865722656,
+              "High": 294.489990234375,
+              "Low": 291.70001220703125,
+              "Close": 294.2300109863281,
+              "Volume": 5480672.0
+            },
+            "exchange_volume": 5481401
+          },
+          {
+            "day": "2026-12-21",
+            "symbol": "NIFTYBEES.NS",
+            "isin": "INF204KB14I2",
+            "source": {
+              "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+              "sha256": "3be12fc8a4dfd2d93ea516b9eacde321d5faf8ba93a4a7663e02e63a22027278"
+            },
+            "origin": "NSE daily file",
+            "values": {
+              "Open": 292.78,
+              "High": 294.22,
+              "Low": 291.5,
+              "Close": 291.73,
+              "Volume": 5004382.0
+            },
+            "exchange_volume": 5004382
+          }
+        ],
+        "sources": {
+          "2026-12-17": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
+            "sha256": "b9405960c18a10d0a271023b1d9613bc3ef495a2cedf5f9aa35bc0ad9cb776d3"
+          },
+          "2026-12-18": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+            "sha256": "b0e849d3e139a776f24a950f6885b50b05e2f205a143d2a5282881aec1a43d5f"
+          },
+          "2026-12-21": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+            "sha256": "3be12fc8a4dfd2d93ea516b9eacde321d5faf8ba93a4a7663e02e63a22027278"
+          },
+          "2026-12-22": {
+            "url": "https://archives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
+            "sha256": "2404cb8ba73cccc1ba7258f96da76a6465035739f9a7614c8d3b891241ad251e"
+          }
+        }
+      },
+      "receipt": "222041fd6775f84dbb10c02e07b9e46630043a905f293058de8da27641699463",
+      "result": {
+        "India G": {
+          "values": {
+            "V5.9": {
+              "gross": 98201.60033724933,
+              "exit": 245.37852902529875,
+              "fees": 154.34950772137975,
+              "net": 97956.22180822403,
+              "ret": -0.02043778191775969,
+              "peak": 100000.0,
+              "dd": 0.02043778191775969,
+              "valid": true
+            },
+            "Buy and hold": {
+              "gross": 98430.90053019069,
+              "exit": 128.23354642389512,
+              "fees": 128.3490559909633,
+              "net": 98302.66698376679,
+              "ret": -0.016973330162332156,
+              "peak": 100000.0,
+              "dd": 0.016973330162332156,
+              "valid": true
+            },
+            "Passive 70/30": {
+              "gross": 98335.74076074085,
+              "exit": 311.1864746073554,
+              "fees": 142.44904394665167,
+              "net": 98024.5542861335,
+              "ret": -0.01975445713866497,
+              "peak": 100000.0,
+              "dd": 0.01975445713866497,
+              "valid": true
+            }
+          },
+          "fills": 19
+        },
+        "India H": {
+          "values": {
+            "V5.9": {
+              "gross": 98306.93846936547,
+              "exit": 241.8178270882546,
+              "fees": 150.18123644508336,
+              "net": 98065.12064227722,
+              "ret": -0.01934879357722774,
+              "peak": 100000.0,
+              "dd": 0.01934879357722774,
+              "valid": true
+            },
+            "Buy and hold": {
+              "gross": 98430.90053019069,
+              "exit": 128.23354642389512,
+              "fees": 128.3490559909633,
+              "net": 98302.66698376679,
+              "ret": -0.016973330162332156,
+              "peak": 100000.0,
+              "dd": 0.016973330162332156,
+              "valid": true
+            },
+            "Passive 70/30": {
+              "gross": 98438.96028157236,
+              "exit": 331.9531340061235,
+              "fees": 148.08933299064057,
+              "net": 98107.00714756624,
+              "ret": -0.018929928524337614,
+              "peak": 100000.0,
+              "dd": 0.018929928524337614,
+              "valid": true
+            }
+          },
+          "fills": 20
+        }
+      },
+      "batch": "1a8d4a23021a455c711af14ca5cf020cee23beddbd3eccc4261000879bfb50bd",
+      "symbols": 25
+    }
+  },
+  "posted": false
+}

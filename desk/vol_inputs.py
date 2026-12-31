@@ -1,0 +1,105 @@
+"""Independent, append-only protocol for the volatility adjustment experiment."""
+import json,sys
+import pandas as pd
+from desk.core_inputs import ROOT,CACHE,COLUMNS,digest,exclusive,ist_now
+from desk import core_inputs as old
+
+DIR=CACHE/'volatility'
+PLAN=ROOT/'reports/volatility-plan.json'
+INPUTS=DIR/'inputs.json'
+OUTPUT=ROOT/'reports/volatility-results.json'
+START={'A':2024,'B':2024,'C':2025}
+FUNDS=['NIFTYAXIS.NS','NIFTYETF.NS','NIFTYADD.NS','GROWWNIFTY.NS','LICNETFN50.NS','NIFTYBETF.NS']
+FALLBACK=['SBINIFTY50.NS','NIFTYBEES.NS']
+
+def candidates(latest):
+    pit=pd.read_csv(ROOT/'data/private/pit_nifty_500.csv')
+    listed=pd.read_csv(CACHE/'v64/EQUITY_L.csv')
+    listed.columns=listed.columns.str.strip()
+    dates=pd.to_datetime(listed['DATE OF LISTING'].str.strip(),format='%d-%b-%Y',errors='coerce')
+    groups={}
+    used=set()
+    for key,start in START.items():
+        y=2022 if start==2024 else 2024
+        days=[26,27,28] if y==2024 else [28,29,30]
+        raw=pd.concat([pd.read_csv(CACHE/'v66'/f'cm{d}JUN{y}bhav.csv') for d in days])
+        good=listed[dates<=f'{start-3}-01-01'].SYMBOL
+        raw=raw[(raw.SERIES=='EQ') & raw.ISIN.str.startswith('INE') & raw.SYMBOL.isin(good)]
+        rank=raw.groupby(['SYMBOL','ISIN']).agg(amount=('TOTTRDVAL','median'),days=('SYMBOL','size')).reset_index()
+        prior=pit[pit.pit_available_date<=f'{y}-06-30'].sort_values('pit_available_date').drop_duplicates('isin',keep='last')
+        rank=rank[rank.days==3].merge(prior,left_on='ISIN',right_on='isin').sort_values(['amount','SYMBOL'],ascending=[False,True])
+        group={}
+        for r in rank.itertuples():
+            n=r.SYMBOL+'.NS'
+            if n in used or latest.get(n,'0000')>=f'{start}-01-01':
+                continue
+            group[n]=str(r.industry)
+            used.add(n)
+            if len(group)>=48:
+                break
+        groups[key]=group
+    return groups
+
+
+def hashes():
+    return {**old.code(),**{key:digest(ROOT/key) for key in [
+        'desk/adaptive_invested.py','desk/volatility.py','desk/vol_inputs.py','desk/adaptive_study.py','desk/core_study.py','desk/core_audit.py',
+        'reports/core-stock-plan.json','reports/core-stock-results.json']}}
+
+
+def freeze():
+    latest={}
+    for path in CACHE.rglob('*.csv.gz'):
+        if DIR in path.parents:
+            continue
+        for n,d in pd.read_csv(path,usecols=['Symbol','Date']).groupby('Symbol').Date.max().items():
+            latest[n]=max(latest.get(n,'0000'),d)
+    for path in (ROOT/'data/private').glob('*-*.NS.csv'):
+        latest[path.name.split('-',1)[1][:-4]]='2026-12-30'
+    groups=candidates(latest)
+    DIR.mkdir(exist_ok=True)
+    exclusive(PLAN,dict(registered=ist_now().isoformat(),files=hashes(),latest=latest,groups=groups,start=START,
+        funds=FUNDS+FALLBACK,
+        sample='Disjoint NSE baskets ranked by June turnover, last historical industry, listed by start of warmup. Collect from January three years before start, score January of start year through November 30 2026. No earlier daily bars in project matching the scored stock tickers and periods. ETF fallback to previously used funds explicitly labeled. Common market dates and isolated roster snapshots may overlap.',
+        filter='Dates with at least half the stock names trading. Prefer listed order of ETFs with 200 prior bars, >=98% valid scored dates, no >25% daily jump and 20-session median capacity at first signal worth >=INR 10000 at 1% turnover. Require 97% coverage per stock, no >40% daily close change. Select 32 minimizing missing bars, turnover order breaks ties. Require >=97% aligned scored dates. No synthetic bars. Report incomplete panels, listing and coverage bias.',
+        strategy='Keep previous stock selection and sizing, exits, stops and defense. Target 15% annualized volatility via ETF allocation, 70/30 blend of 20 and 60 return variances. Target total exposure between 40% and 100%, maximum 10 percentage point target changes per session after initialization except immediate 40% in defense. Skip ETF differences below 5% of NAV unless funding stocks or restoring full investment. Signal on prior close, execution at next open.',
+        controls='Previous fully invested adaptive, staged hold ETF, hold equal stocks, hold 70% ETF / 30% stocks. Report old panels as reused. Also repeat with no purchase volume cap. 100000 initial cash, whole units, 1% lagged liquidity cap on buys, full sells, final liquidation. Indian Delivery and FundCosts with 5 bp impact per side, zero brokerage, DP and statutory charges. Repeat with double charges. No interest, overhead or income taxes.',
+        criteria='Positive return, strictly higher net return and smaller daily max drawdown than all passive benchmarks in each full panel and each complete calendar year under base and double fees. Annual resets from cash. Partial years shown separately. No promotion.'))
+    print(PLAN,digest(PLAN),[(k,len(v)) for k,v in groups.items()])
+
+
+def locked():
+    doc=json.loads(PLAN.read_bytes())
+    if hashes()!=doc['files']:
+        raise ValueError('Registered rules changed.')
+    return doc
+
+
+def collect():
+    import yfinance as yf
+    doc=locked()
+    pins={}
+    for key,names in [('Funds',FUNDS+FALLBACK),*doc['groups'].items()]:
+        path=DIR/(key+'.csv.gz')
+        if not path.exists():
+            start=2021 if key=='Funds' else START[key]-3
+            frames={}
+            for offset in range(0,len(names),24):
+                symbols=list(names)[offset:offset+24]
+                raw=yf.download(symbols,start=f'{start}-01-01',end='2026-12-01',group_by='ticker',
+                                auto_adjust=True,threads=4,progress=False,timeout=18)
+                for n in symbols:
+                    if n in raw.columns.levels[0]:
+                        f=raw[n][COLUMNS].dropna(how='all')
+                        if len(f)>200:
+                            frames[n]=f
+            if not frames:
+                raise ValueError('No usable market download.')
+            pd.concat(frames,names=['Symbol','Date']).to_csv(path,mode='x',compression='gzip')
+            print(key,len(frames),flush=True)
+        pins[key]=digest(path)
+    exclusive(INPUTS,dict(downloaded=ist_now().isoformat(),plan=digest(PLAN),data=pins))
+
+
+if __name__=='__main__':
+    {'freeze':freeze,'collect':collect}[sys.argv[1]]()

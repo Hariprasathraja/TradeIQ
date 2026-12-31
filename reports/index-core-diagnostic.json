@@ -1,0 +1,106 @@
+{
+  "engine": "e7fb598e40deff7357939afcf20499085b62cbca1ab399876cbc5f5dfab59d3c",
+  "source": "fa2368254a0707111f50557bd93bc27453cd8633dbbac7a589ff79317b6cd5ce",
+  "groups": {
+    "D": {
+      "gates": {
+        "reviews": 12,
+        "shortlist": 60,
+        "eligible": 16,
+        "cleared_costs": 14
+      },
+      "hurdle": 0.01059577372,
+      "failed_checks": {
+        "ATR between 0.4% and 5%": 3,
+        "Market permits entries": 20,
+        "Positive 63-session sector return": 21,
+        "Liquid with positive volume": 23,
+        "Above 200-day average": 23,
+        "10-week above 30-week average": 23,
+        "Positive 63-session stock return": 23,
+        "Positive forecast vs basket": 7,
+        "Within two ATR of EMA 20": 7
+      },
+      "pnl": {
+        "ASHIANA.NS": {
+          "direct": -561.0759994938253,
+          "without": 0.20516236278232491,
+          "excess_without": 0.009964750660349297
+        },
+        "BALMLAWRIE.NS": {
+          "direct": -486.4459124736004,
+          "without": 0.20540547414953014,
+          "excess_without": 0.010207862027554526
+        },
+        "FMGOETZE.NS": {
+          "direct": -317.05905822560817,
+          "without": 0.20254220575592674,
+          "excess_without": 0.007344593633951124
+        },
+        "HARRMALAYA.NS": {
+          "direct": -467.1805513186878,
+          "without": 0.20274177811631344,
+          "excess_without": 0.007544165994337826
+        },
+        "INDNIPPON.NS": {
+          "direct": 1167.706011602775,
+          "without": 0.17987717462102282,
+          "excess_without": -0.0153204375009528
+        },
+        "JAGRAN.NS": {
+          "direct": -366.80104693350677,
+          "without": 0.20176357202408157,
+          "excess_without": 0.006565959902105956
+        },
+        "JUBLPHARMA.NS": {
+          "direct": 1534.3908684652151,
+          "without": 0.1823911361457644,
+          "excess_without": -0.012806475976211207
+        },
+        "SADBHAV.NS": {
+          "direct": -248.09338227254875,
+          "without": 0.20117639969422751,
+          "excess_without": 0.005978787572251898
+        }
+      }
+    },
+    "E": {
+      "gates": {
+        "reviews": 8,
+        "shortlist": 40,
+        "eligible": 5,
+        "cleared_costs": 1
+      },
+      "hurdle": 0.01059577372,
+      "failed_checks": {
+        "Market permits entries": 20,
+        "Above 200-day average": 19,
+        "10-week above 30-week average": 19,
+        "Positive 63-session stock return": 18,
+        "Positive 63-session sector return": 16,
+        "Liquid with positive volume": 2,
+        "Positive forecast vs basket": 15,
+        "Within two ATR of EMA 20": 2
+      },
+      "pnl": {}
+    },
+    "F": {
+      "gates": {
+        "reviews": 4,
+        "shortlist": 20
+      },
+      "hurdle": 0.01059577372,
+      "failed_checks": {
+        "Market permits entries": 15,
+        "Above 200-day average": 11,
+        "10-week above 30-week average": 7,
+        "Positive 63-session stock return": 9,
+        "Positive 63-session sector return": 9,
+        "Positive forecast vs basket": 6,
+        "Within two ATR of EMA 20": 2,
+        "Liquid with positive volume": 2
+      },
+      "pnl": {}
+    }
+  }
+}

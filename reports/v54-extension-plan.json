@@ -1,0 +1,26 @@
+{
+  "created": "2026-12-16T18:54:21.412915+05:30",
+  "protocol": {
+    "hashes": {
+      "v54-plan.json": "1066be7fdd9ce66262df67f96cbdb703b86bc33c0a882d1beed39a2052bb5ee1",
+      "v54-results.json": "683e0a7428d0dfe8697047685c1a06cb6d26ec3f61fc097cf94e2f143bbb3f89",
+      "v54-inputs.json": "42a6af93227a433ed95a4ebd7bcdb2d4a801649c6f60b25685fe4a06ed0c5ae6",
+      "v54-exchange.csv": "5e6386bb69bd3fe2b31620baf0c3952628dc0a1ccc3e57083af99fd5a40a33f0",
+      "v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56"
+    },
+    "repairs": {
+      "BANKBEES.NS": [
+        "2019-12-19",
+        "2019-12-20"
+      ],
+      "QGOLDHALF.NS": [
+        "2021-12-16",
+        "2021-12-17"
+      ]
+    },
+    "us": "Expand only invalid high or low bounds by up to 1e-10 to contain the close or open. No change to any execution price or signal.",
+    "windows": "Eight earlier 252-session resets ending 13 November 2023 in India and 31 December 2014 in the US. The two recent Indian pairs are reused as diagnostics. No results on the earlier slices have been inspected.",
+    "risk": "Supplemental variant chosen after recent results. At each monthly decision scale the original weights by min(1,15% / annualized trailing 63-session standard deviation of returns at current target weights). Hold residual in idle cash. Same drift tolerance, timing, costs and tests.",
+    "limits": "No effect on original decision. Historical periods in India overlap older development dates. No live order authority."
+  }
+}

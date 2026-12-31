@@ -1,0 +1,10 @@
+{
+  "created": "2026-12-18T23:19:44.909665+05:30",
+  "plan": "0f9d50df353389a892faa3d46d20b4666c934f91d9c95c73b67333d885a03520",
+  "hashes": {
+    "v57-IN.csv.gz": "f661533ac32493aefe230d3035a91d614fdba8a577717e170f0a05beafe22aa2",
+    "v57-US.csv.gz": "590e4f99a71f66c1c1793043d225b04febfed1256c23d1a74e1f0ed6a273c78b",
+    "v57-AX.csv.gz": "1aa5c1a31fdacca27177bc280cac902e7334f72f50df03a4f1883412103c2097",
+    "v57-members.csv": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+  }
+}

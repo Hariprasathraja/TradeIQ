@@ -1,0 +1,10 @@
+{
+  "created": "2026-12-28T20:22:09.408231+05:30",
+  "files": {
+    "v75-plan.json": "ca8e4d59a4f8365b04afae5211f7b2ec556fb2e7865ccab8bf10c81e01dd0ca8",
+    "prices-2021.csv.gz": "e83a96c304ac83f8edfc023abcca7f47cd21fe5d3adb99a6505702711bc3c1de",
+    "prices-2023.csv.gz": "73fdf3ecf9dc15bc5b674f296c6af51aad82497eb4fbe10d10e36503dbbb7ae2",
+    "prices-2024.csv.gz": "04e5169d918534ee304eae0b8ff54b4e3674672edb4efb1ca2511ff297b1b893",
+    "prices-2025.csv.gz": "e96b97c435c9cd7f5a7f449775f764054d7aa46dde31c4e4ad549a122241cd73"
+  }
+}

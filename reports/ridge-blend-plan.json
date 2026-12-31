@@ -1,0 +1,53 @@
+{
+  "parent": "2c0c22bc5235422322e2c6d3e8a8be7af565110ff614044f24e8b762a37fc291",
+  "hashes": {
+    "strategies/hybrid.py": "5fbcbd09285bec91181228f42f649afecfe76189cd37ef739b08c75e6578f9da",
+    "intelligence/hybrid.py": "072dd48c2104a410d13bc133bc1c6a7881f3f200cfa23220b5d53ffad371167f",
+    "intelligence/hybrid_run.py": "c360d052712bf7cdc3c91047391af32bde80875321dc7e2e97eb2d8db696b068"
+  },
+  "baskets": {
+    "A": {
+      "ASHOKLEY.NS": "Auto",
+      "BAJAJ-AUTO.NS": "Auto",
+      "CANBK.NS": "Banks",
+      "FEDERALBNK.NS": "Banks",
+      "MPHASIS.NS": "Software",
+      "PERSISTENT.NS": "Software",
+      "BIOCON.NS": "Pharma",
+      "AUROPHARMA.NS": "Pharma",
+      "TATAPOWER.NS": "Power",
+      "NHPC.NS": "Power",
+      "HAVELLS.NS": "Durables",
+      "BATAINDIA.NS": "Durables",
+      "BHEL.NS": "Capital goods",
+      "BEL.NS": "Capital goods",
+      "COLPAL.NS": "Staples",
+      "MARICO.NS": "Staples"
+    },
+    "B": {
+      "TVSMOTOR.NS": "Auto",
+      "EICHERMOT.NS": "Auto",
+      "INDIANB.NS": "Banks",
+      "INDUSINDBK.NS": "Banks",
+      "TATAELXSI.NS": "Software",
+      "SONATSOFTW.NS": "Software",
+      "GLENMARK.NS": "Pharma",
+      "DIVISLAB.NS": "Pharma",
+      "JSWENERGY.NS": "Power",
+      "TORNTPOWER.NS": "Power",
+      "VOLTAS.NS": "Durables",
+      "BLUESTARCO.NS": "Durables",
+      "BEML.NS": "Capital goods",
+      "THERMAX.NS": "Capital goods",
+      "EMAMILTD.NS": "Staples",
+      "BERGEPAINT.NS": "Staples"
+    }
+  },
+  "training": "Since 2012-01-01, only earlier completed labels, up to five trailing years",
+  "test": "2016-01-01 through 2026-12-14, five 2-year resets plus 2026 partial reset",
+  "selection": "Fixed hand-selected surviving stocks, two per sector per basket, new tickers on familiar dates",
+  "source": "Yahoo adjusted daily open and close, positive volume on all names, no replacements",
+  "costs": "V4 delivery costs plus 5 bps one-way slippage, rerun both sides at double costs",
+  "rule": "Pass all checks in both baskets, including drawdown below Ridge, positive conservative bootstrap bound, profitable and ahead of passive in every period at both cost levels.",
+  "locked_ist": "2026-12-15T16:07:02.602613+05:30"
+}

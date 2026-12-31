@@ -1,0 +1,9 @@
+{
+  "created": "2026-12-20T17:43:32.204551+05:30",
+  "hashes": {
+    "v64-amended-plan.json": "92b50432ef3e08e5b4c6bce52d89087dedfdf4a8d32cecadf7fff249dc8d8427",
+    "v64-lists.json": "a9fbf2ceac57abbc3f8c58be2f877ef7918812c369747237adf243cd9b50c82f",
+    "stocks-2016.csv.gz": "c5f7f510674c6e3cc0d995967d56dfb59d28c7730c635c1a36c9ac0e24e92d71",
+    "stocks-2021.csv.gz": "54fabfe33b19c0f21044e3050f17211b54e1cb54280d76d8f2f4fd781d6fad26"
+  }
+}

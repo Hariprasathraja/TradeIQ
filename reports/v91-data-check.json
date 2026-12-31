@@ -1,0 +1,12 @@
+{
+  "plan": "1dab02c6aaa82b58950f274c66fc5742b9a7dd86d54c677ccf5ee8b7e22621c8",
+  "stamp": "2026-12-30T22:57:14.266977+05:30",
+  "hashes": {
+    "reports\\v90-plan.json": "df8a817620dc90616334c79aad8e02464f8e5f117ef65a21c793f243b8683abc",
+    "reports\\v90-results.json": "91d4413f060331f00bb86981cad16e1f5e0791dc648efbacb4ce105a72d06f1d",
+    "reports\\v90-forecasts.csv": "ad6a683eaccb01a2ab31b43ecbf7ae71548658102c99844b24d4cabce69d9b96",
+    "desk\\v91_study.py": "76e5b28a6e1fc051310997d541c75be63cdf42737859cccc62bf81cf923cc4ba",
+    "desk\\v91_signals.py": "fd99d12c5667c3706eac76999303283efab27e8321dfbe51ac27f7eadde4e573"
+  },
+  "reason": "The initial run stopped because the November 2024 start crosses a missing session in the fixed panel. Before results, omit any such rolling start for every portfolio and list it. Main windows and rules unchanged. Default CSV parsing reproduces all 20 V9.0 comparisons and replaces a deprecated option."
+}

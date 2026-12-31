@@ -1,0 +1,81 @@
+{
+  "protocol": "2c0c22bc5235422322e2c6d3e8a8be7af565110ff614044f24e8b762a37fc291",
+  "selection": "047ceeeea0bc4f850cc83d3e13f8bea5fc30490e145c8076406ea5fb1d949a00",
+  "runner": "57d91926d8851e63fc2d04f9f794911a70fed88c4029f2175bbe2506d3985511",
+  "sample": [
+    {
+      "issuer": "INE684F",
+      "company_name": "Firstsource Solutions Limited",
+      "industry": "Software",
+      "symbol": "FSL.NS"
+    },
+    {
+      "issuer": "INE102D",
+      "company_name": "Godrej Consumer Products Limited",
+      "industry": "Consumer Non Durables",
+      "symbol": "GODREJCP.NS"
+    },
+    {
+      "issuer": "INE669C",
+      "company_name": "Tech Mahindra Limited",
+      "industry": "Software",
+      "symbol": "TECHM.NS"
+    },
+    {
+      "issuer": "INE050A",
+      "company_name": "Bombay Burmah Trading Corporation Limited",
+      "industry": "Consumer Non Durables",
+      "symbol": "BBTC.NS"
+    },
+    {
+      "issuer": "INE752H",
+      "company_name": "CARE Ratings Limited",
+      "industry": "Finance",
+      "symbol": "CARERATING.NS"
+    },
+    {
+      "issuer": "INE115A",
+      "company_name": "LIC Housing Finance Limited",
+      "industry": "Finance",
+      "symbol": "LICHSGFIN.NS"
+    },
+    {
+      "issuer": "INE811K",
+      "company_name": "Prestige Estates Projects Limited",
+      "industry": "Construction",
+      "symbol": "PRESTIGE.NS"
+    },
+    {
+      "issuer": "INE237A",
+      "company_name": "Kotak Mahindra Bank Limited",
+      "industry": "Banks",
+      "symbol": "KOTAKBANK.NS"
+    },
+    {
+      "issuer": "INE800H",
+      "company_name": "Omaxe Limited",
+      "industry": "Construction",
+      "symbol": "OMAXE.NS"
+    },
+    {
+      "issuer": "INE691A",
+      "company_name": "UCO Bank",
+      "industry": "Banks",
+      "symbol": "UCOBANK.NS"
+    },
+    {
+      "issuer": "INE326A",
+      "company_name": "Lupin Limited",
+      "industry": "Pharmaceuticals",
+      "symbol": "LUPIN.NS"
+    },
+    {
+      "issuer": "INE049B",
+      "company_name": "Wockhardt Limited",
+      "industry": "Pharmaceuticals",
+      "symbol": "WOCKPHARMA.NS"
+    }
+  ],
+  "test": "2018\u20132025, same rules and costs, two hashed issuers per sector, no backfills or replacements.",
+  "locked": "2026-12-15T15:57:17.429582+05:30"
+}

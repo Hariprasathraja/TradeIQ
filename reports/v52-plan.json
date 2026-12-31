@@ -1,0 +1,66 @@
+{
+  "created": "2026-12-15T22:24:52.294018+05:30",
+  "protocol": {
+    "assets": {
+      "JINDALSTEL.NS": "Metals",
+      "SAIL.NS": "Metals",
+      "NATIONALUM.NS": "Metals",
+      "HINDZINC.NS": "Metals",
+      "CONCOR.NS": "Logistics",
+      "BLUEDART.NS": "Logistics",
+      "GESHIP.NS": "Logistics",
+      "AEGISLOG.NS": "Logistics",
+      "BANKINDIA.NS": "Banks",
+      "UNIONBANK.NS": "Banks",
+      "IOB.NS": "Banks",
+      "MAHABANK.NS": "Banks",
+      "CYIENT.NS": "Technology",
+      "ZENSARTECH.NS": "Technology",
+      "OFSS.NS": "Technology",
+      "BSOFT.NS": "Technology",
+      "ASTRAL.NS": "Building products",
+      "SUPREMEIND.NS": "Building products",
+      "CERA.NS": "Building products",
+      "KAJARIACER.NS": "Building products",
+      "PFIZER.NS": "Health",
+      "GLAXO.NS": "Health",
+      "SANOFI.NS": "Health",
+      "ABBOTINDIA.NS": "Health",
+      "ENDURANCE.NS": "Vehicles and components",
+      "ESCORTS.NS": "Vehicles and components",
+      "UNOMINDA.NS": "Vehicles and components",
+      "SUNDRMFAST.NS": "Vehicles and components",
+      "BALRAMCHIN.NS": "Sugar",
+      "EIDPARRY.NS": "Sugar",
+      "TRIVENI.NS": "Sugar",
+      "DALMIASUG.NS": "Sugar"
+    },
+    "core": "NIFTYBEES.NS",
+    "cutoff": "2026-12-15",
+    "defaults": {
+      "capital": 100000.0,
+      "risk": 0.005,
+      "weight": 0.15,
+      "halt": 0.1,
+      "impact": 5.0,
+      "brokerage": 0.0,
+      "dp": 15.34
+    },
+    "hashes": {
+      "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "desk/v52_study.py": "0719c149ab6bd2f6869c91c352bc4f2753d351f1c686f45a987af6b690fc91e1",
+      "desk/v51.py": "6c3c3fce61bf40a6be69ebde2ace7d281fb477e2480a9d365244c567ea4fb0e3",
+      "data/market.py": "9361d590fe5280852801a72e928b0e849d636139f26fa67dc155a8b3399b0f29"
+    },
+    "panels": [
+      "2b1a4925dd84f1f5711e26a57e918833ca440e6b7b913dacd68606818a8eb65d",
+      "1545e1194923a74e3628fbb65b9bf543b1bc9414c04635c4aaa7924b79f9aec4",
+      "0f176218f7e5183d10e753166d0dedd8059bf10b802d9fbfd28a27fd106be879",
+      "953acb3ef6fbad23745e89e9d4f047a3beda51be40f11d779ecafdf44bac3bf6"
+    ],
+    "rules": "80% ETF, 20% V5.1, no cash transfers. ETF half below 97% of MA200 and full above 103%. Block new stock entries while reduced. Combined drawdown halt at 10%.",
+    "test": "252, 756 and 1260 sessions under base and double costs. Five non-overlapping 252-session blocks per group.",
+    "pass_rule": "Positive return, no halt and ahead of passive ETF, passive stock basket and matched core with cash in all nested runs. Beat both passive references in 3 of 5 reset blocks in every group.",
+    "limits": "Only the fourth basket and ETF are new inputs. Dates overlap. Selected survivors. Historical simulation only."
+  }
+}

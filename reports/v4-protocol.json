@@ -1,0 +1,41 @@
+{
+  "locked_ist": "2026-12-14T21:38:14.871818+05:30",
+  "sources": {
+    "strategies/v4.py": "8143b238e8028b8124a33d31e13d28dd8eae57c08cd0c13dd40c9872bdf8a30e",
+    "data/v4.py": "73a999bdb4ad853bd56a1e5820e40c4d4f48f4b7226751499d7f3d8434f2f3ac",
+    "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+    "backtesting/v4.py": "7b30ab36353d24751d44fb81a43dba3f46fe51503f1d24f1da377ebee1dda0c2",
+    "intelligence/v4_study.py": "48b9e9c077562eb8c8abaf74845aa73ae59b8f9089d0b72b35b31508029d7398",
+    "intelligence/v4_run.py": "2e34b39dcba84361340fe50e0919dcc6b5463c8f383a5f2439662e602d5a1657"
+  },
+  "membership_sha256": "3c03b45fb5da1c9596d9aaf7a51f39a336c8cc2772a2fb4c7410f3c9b0c9ac15",
+  "universe": {
+    "CIPLA.NS": "Health",
+    "DRREDDY.NS": "Health",
+    "BANKBARODA.NS": "Banks",
+    "PNB.NS": "Banks",
+    "TATASTEEL.NS": "Metals",
+    "HINDALCO.NS": "Metals",
+    "BPCL.NS": "Energy",
+    "IOC.NS": "Energy",
+    "M&M.NS": "Autos",
+    "HEROMOTOCO.NS": "Autos",
+    "DABUR.NS": "Staples",
+    "BRITANNIA.NS": "Staples"
+  },
+  "candidates": [
+    "Sector leaders",
+    "Downside resilience",
+    "Adaptive ridge"
+  ],
+  "years": [
+    2008,
+    2018
+  ],
+  "cash_inr": 100000,
+  "source": "Yahoo adjusted open & close, positive volume, common sessions, no symbol replacement",
+  "membership": "Nifty 500 reconstruction, available-date join, at most 45 days stale",
+  "design": "Two eight-year runs plus four disjoint 2-year resets per run. 2005-02-10 onward training.",
+  "costs": "NSE delivery schedule, 5 bps impact/side, INR 15.34 DP, 2x rerun including passive",
+  "pass_rule": "Positive and ahead every period under both costs, full drawdown <= passive, Bonferroni one-sided 95% block bootstrap lower bound > 0, <=3% missing days. Both runs required."
+}

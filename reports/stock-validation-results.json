@@ -1,0 +1,2010 @@
+{
+  "inputs": "1d7e14528b026e7bb74b19d6b658f5c1812052e91268c823fff6a9ee42579853",
+  "code": {
+    "stock_study.py": "166fe74241bd5f1c9138da62397391d763ab5fd9bdf2e0f6af298b816b255082",
+    "stock_account.py": "a104e377ae341e5322f745190ec8f07aa882b418da5094426e76a679f7afd9ac"
+  },
+  "panels": {
+    "Fresh": {
+      "names": [
+        "BOSCHLTD.NS",
+        "BHARATFORG.NS",
+        "CUB.NS",
+        "KTKBANK.NS",
+        "TORNTPHARM.NS",
+        "APOLLOHOSP.NS",
+        "SHREECEM.NS",
+        "RAMCOCEM.NS",
+        "PIDILITIND.NS",
+        "ATUL.NS",
+        "ABB.NS",
+        "CUMMINSIND.NS",
+        "TATACONSUM.NS",
+        "CHOLAFIN.NS",
+        "PETRONET.NS",
+        "GAIL.NS",
+        "HINDPETRO.NS",
+        "IPCALAB.NS",
+        "RADICO.NS",
+        "SCHAEFFLER.NS",
+        "WELSPUNLIV.NS",
+        "AARTIIND.NS",
+        "TATACHEM.NS",
+        "JINDALSTEL.NS",
+        "SAIL.NS",
+        "NATIONALUM.NS",
+        "CONCOR.NS",
+        "BLUEDART.NS",
+        "AEGISLOG.NS",
+        "BANKINDIA.NS",
+        "UNIONBANK.NS",
+        "IOB.NS"
+      ],
+      "omitted": [
+        "2005-02-01",
+        "2006-06-20",
+        "2006-09-04",
+        "2006-09-26",
+        "2007-12-18",
+        "2008-01-18",
+        "2008-01-24",
+        "2008-02-12",
+        "2008-03-07",
+        "2008-07-16",
+        "2008-07-18",
+        "2008-09-26",
+        "2008-11-06",
+        "2008-11-20",
+        "2009-01-29",
+        "2009-02-11",
+        "2009-04-01",
+        "2009-05-18",
+        "2009-07-01",
+        "2009-08-18",
+        "2010-03-30",
+        "2012-04-30"
+      ],
+      "coverage": {
+        "AARTIIND.NS": 0.9984771573604061,
+        "ABB.NS": 1.0,
+        "ABBOTINDIA.NS": 0.3741116751269036,
+        "AEGISLOG.NS": 0.9989847715736041,
+        "AIAENG.NS": 0.8807106598984772,
+        "APOLLOHOSP.NS": 1.0,
+        "ATUL.NS": 1.0,
+        "BALKRISIND.NS": 0.8604060913705583,
+        "BANKINDIA.NS": 0.999492385786802,
+        "BHARATFORG.NS": 1.0,
+        "BLUEDART.NS": 0.9989847715736041,
+        "BOSCHLTD.NS": 1.0,
+        "BRIGADE.NS": 0.6233502538071066,
+        "BSOFT.NS": 0.999492385786802,
+        "CHOLAFIN.NS": 0.9989847715736041,
+        "CONCOR.NS": 1.0,
+        "CUB.NS": 0.9979695431472081,
+        "CUMMINSIND.NS": 1.0,
+        "DALMIASUG.NS": 0.999492385786802,
+        "DCBBANK.NS": 0.7715736040609137,
+        "DEEPAKNTR.NS": 0.25076142131979695,
+        "DLF.NS": 0.682233502538071,
+        "ESCORTS.NS": 1.0,
+        "GAIL.NS": 1.0,
+        "GESHIP.NS": 0.9928934010152284,
+        "GLAXO.NS": 0.999492385786802,
+        "GODREJPROP.NS": 0.3756345177664975,
+        "GRANULES.NS": 0.9406091370558376,
+        "GRINDWELL.NS": 0.783756345177665,
+        "HINDPETRO.NS": 1.0,
+        "HINDZINC.NS": 0.7629441624365483,
+        "IOB.NS": 1.0,
+        "IPCALAB.NS": 0.999492385786802,
+        "JINDALSTEL.NS": 1.0,
+        "JKCEMENT.NS": 0.849238578680203,
+        "JKLAKSHMI.NS": 0.817258883248731,
+        "JKTYRE.NS": 0.9786802030456853,
+        "JUBLFOOD.NS": 0.36395939086294415,
+        "KIRLOSBROS.NS": 0.8274111675126904,
+        "KPRMILL.NS": 0.6654822335025381,
+        "KTKBANK.NS": 1.0,
+        "M&MFIN.NS": 0.848730964467005,
+        "MAHABANK.NS": 0.999492385786802,
+        "MANAPPURAM.NS": 0.3147208121827411,
+        "MOTHERSON.NS": 0.9944162436548223,
+        "NATIONALUM.NS": 1.0,
+        "OFSS.NS": 1.0,
+        "OIL.NS": 0.4071065989847716,
+        "PETRONET.NS": 1.0,
+        "PFIZER.NS": 0.9989847715736041,
+        "PIDILITIND.NS": 0.999492385786802,
+        "PIIND.NS": 0.18984771573604062,
+        "RADICO.NS": 1.0,
+        "RAMCOCEM.NS": 1.0,
+        "RECLTD.NS": 0.5974619289340102,
+        "SAIL.NS": 1.0,
+        "SANOFI.NS": 0.9984771573604061,
+        "SCHAEFFLER.NS": 0.9974619289340102,
+        "SHREECEM.NS": 1.0,
+        "SKFINDIA.NS": 0.9796954314720813,
+        "SOBHA.NS": 0.7522842639593909,
+        "SUNDRMFAST.NS": 1.0,
+        "TATACHEM.NS": 1.0,
+        "TATACONSUM.NS": 1.0,
+        "TIMKEN.NS": 0.7345177664974619,
+        "TORNTPHARM.NS": 0.9979695431472081,
+        "TRIDENT.NS": 0.9949238578680203,
+        "TRIVENI.NS": 0.8812182741116751,
+        "UBL.NS": 0.5492385786802031,
+        "UNIONBANK.NS": 1.0,
+        "UNOMINDA.NS": 0.7218274111675127,
+        "VGUARD.NS": 0.5964467005076142,
+        "WELSPUNLIV.NS": 0.9974619289340102,
+        "WHIRLPOOL.NS": 0.3741116751269036
+      },
+      "aligned": 1948,
+      "threshold": 0.995,
+      "flat": {
+        "Full": {
+          "start": "2008-01-01",
+          "end": "2012-12-31",
+          "days": 1210,
+          "trades": 46,
+          "profitable": 19,
+          "expired": 23,
+          "exposure": 0.03943619468161588,
+          "gross": 3145.1830561608513,
+          "base": {
+            "strategy": {
+              "net": 0.017332018299166307,
+              "drawdown": 0.03703623516813859,
+              "cost": 1411.9812262442338,
+              "end": 101733.20182991662
+            },
+            "basket": {
+              "net": 0.694219338576239,
+              "drawdown": 0.5878163631437856,
+              "cost": 909.930427793115,
+              "end": 169421.9338576239,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.003212206036723897,
+              "drawdown": 0.04529741909753504,
+              "cost": 2823.9624524884675,
+              "end": 100321.2206036724
+            },
+            "basket": {
+              "net": 0.6847002109367182,
+              "drawdown": 0.5881545626820812,
+              "cost": 1819.1542909503687,
+              "end": 168470.02109367182,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2008": {
+          "start": "2008-01-01",
+          "end": "2008-12-31",
+          "days": 236,
+          "trades": 2,
+          "profitable": 0,
+          "expired": 1,
+          "exposure": 0.0014322005652975228,
+          "gross": -615.5310488443938,
+          "base": {
+            "strategy": {
+              "net": -0.0066625262960583465,
+              "drawdown": 0.0066625262960583465,
+              "cost": 50.72158076144561,
+              "end": 99333.74737039417
+            },
+            "basket": {
+              "net": -0.5055379279830954,
+              "drawdown": 0.5787260123281017,
+              "cost": 725.2572940355207,
+              "end": 49446.207201690464,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.007169742103672716,
+              "drawdown": 0.007169742103672716,
+              "cost": 101.44316152289122,
+              "end": 99283.02578963272
+            },
+            "basket": {
+              "net": -0.512261265819024,
+              "drawdown": 0.5790788438982217,
+              "cost": 1450.2255826954897,
+              "end": 48773.873418097595,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2009": {
+          "start": "2009-01-02",
+          "end": "2009-12-31",
+          "days": 235,
+          "trades": 9,
+          "profitable": 6,
+          "expired": 9,
+          "exposure": 0.04075097998148173,
+          "gross": 4160.059284380841,
+          "base": {
+            "strategy": {
+              "net": 0.0387885448440608,
+              "drawdown": 0.012829416872290111,
+              "cost": 281.2047999747574,
+              "end": 103878.85448440608
+            },
+            "basket": {
+              "net": 1.1472092592999217,
+              "drawdown": 0.1921481951838725,
+              "cost": 985.1213637710432,
+              "end": 214720.92592999217,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.7025205052934744,
+              "drawdown": 0.16657129772403212,
+              "cost": 177.26790822883424,
+              "end": 170252.05052934744,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.035976496844313255,
+              "drawdown": 0.013068877756519992,
+              "cost": 562.4095999495148,
+              "end": 103597.64968443132
+            },
+            "basket": {
+              "net": 1.1363716165949356,
+              "drawdown": 0.19236095939040554,
+              "cost": 1969.3322862011676,
+              "end": 213637.16165949358,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.7003182835741659,
+              "drawdown": 0.16658342710784635,
+              "cost": 354.34807805397486,
+              "end": 170031.82835741658,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2010": {
+          "start": "2010-01-04",
+          "end": "2010-12-31",
+          "days": 249,
+          "trades": 21,
+          "profitable": 7,
+          "expired": 7,
+          "exposure": 0.07752558130166078,
+          "gross": 1075.6109884447214,
+          "base": {
+            "strategy": {
+              "net": 0.003538955047976966,
+              "drawdown": 0.024383344661674244,
+              "cost": 721.715483647023,
+              "end": 100353.89550479769
+            },
+            "basket": {
+              "net": 0.397364607587243,
+              "drawdown": 0.1313871613743457,
+              "cost": 862.3195970146202,
+              "end": 139736.4607587243,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.18443842773802022,
+              "drawdown": 0.15455835963041586,
+              "cost": 148.89152490404018,
+              "end": 118443.84277380201,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.003678199788493375,
+              "drawdown": 0.026345275547592584,
+              "cost": 1443.430967294046,
+              "end": 99632.18002115066
+            },
+            "basket": {
+              "net": 0.38619513324319055,
+              "drawdown": 0.13149582318183295,
+              "cost": 1721.5543630868704,
+              "end": 138619.51332431906,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.18285368629890852,
+              "drawdown": 0.15457974899230043,
+              "cost": 297.6566691814218,
+              "end": 118285.36862989084,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2011": {
+          "start": "2011-01-03",
+          "end": "2011-12-30",
+          "days": 246,
+          "trades": 10,
+          "profitable": 2,
+          "expired": 4,
+          "exposure": 0.024517783856529387,
+          "gross": -982.3568718783936,
+          "base": {
+            "strategy": {
+              "net": -0.012393294387254006,
+              "drawdown": 0.013897722399250023,
+              "cost": 256.97256684701273,
+              "end": 98760.6705612746
+            },
+            "basket": {
+              "net": -0.23319451960894166,
+              "drawdown": 0.24557802825732356,
+              "cost": 763.9754997998228,
+              "end": 76680.54803910584,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.24397185982510783,
+              "drawdown": 0.25376416004519153,
+              "cost": 125.42245559426792,
+              "end": 75602.81401748922,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.01496302005572403,
+              "drawdown": 0.014985348164188617,
+              "cost": 513.9451336940255,
+              "end": 98503.6979944276
+            },
+            "basket": {
+              "net": -0.2397408913085819,
+              "drawdown": 0.2460355050023385,
+              "cost": 1525.4654740038068,
+              "end": 76025.91086914181,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.2450740173328041,
+              "drawdown": 0.25389329571245234,
+              "cost": 250.72320544837464,
+              "end": 75492.5982667196,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2012": {
+          "start": "2012-01-02",
+          "end": "2012-12-31",
+          "days": 244,
+          "trades": 12,
+          "profitable": 6,
+          "expired": 4,
+          "exposure": 0.06742085028561917,
+          "gross": -188.00037571691792,
+          "base": {
+            "strategy": {
+              "net": -0.005622707454369769,
+              "drawdown": 0.019884455010117263,
+              "cost": 374.270369720068,
+              "end": 99437.72925456302
+            },
+            "basket": {
+              "net": 0.5718098068061204,
+              "drawdown": 0.07414404052754076,
+              "cost": 891.1624892612122,
+              "end": 157180.98068061203,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.009365411151570413,
+              "drawdown": 0.022526276468901152,
+              "cost": 748.540739440136,
+              "end": 99063.45888484296
+            },
+            "basket": {
+              "net": 0.5623270215019305,
+              "drawdown": 0.0742368572679949,
+              "cost": 1781.8144181713105,
+              "end": 156232.70215019304,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "ETF overlap": {
+          "start": "2009-01-02",
+          "end": "2011-12-30",
+          "days": 730,
+          "trades": 32,
+          "profitable": 13,
+          "expired": 18,
+          "exposure": 0.04231283655032791,
+          "gross": 3910.53067322525,
+          "base": {
+            "strategy": {
+              "net": 0.029248555878576,
+              "drawdown": 0.029100243349488464,
+              "cost": 985.6750853676449,
+              "end": 102924.8555878576
+            },
+            "basket": {
+              "net": 1.271234370966284,
+              "drawdown": 0.2985673194721018,
+              "cost": 1004.2119804103133,
+              "end": 227123.4370966284,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.5339429204594599,
+              "drawdown": 0.27264387895043585,
+              "cost": 168.03519595156678,
+              "end": 153394.292045946,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.019391805024899567,
+              "drawdown": 0.034636258844254475,
+              "cost": 1971.3501707352898,
+              "end": 101939.18050248995
+            },
+            "basket": {
+              "net": 1.2598857562386598,
+              "drawdown": 0.2986075569517961,
+              "cost": 2007.4019424723783,
+              "end": 225988.57562386597,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.5319362247676522,
+              "drawdown": 0.2726535844072133,
+              "cost": 335.8947637590749,
+              "end": 153193.62247676522,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        }
+      },
+      "continuous": {
+        "Full": {
+          "start": "2008-01-01",
+          "end": "2012-12-31",
+          "days": 1210,
+          "trades": 124,
+          "profitable": 51,
+          "expired": 77,
+          "exposure": 0.09474641861849237,
+          "gross": 10336.204625423648,
+          "base": {
+            "strategy": {
+              "net": 0.06699115273027845,
+              "drawdown": 0.057506650917343194,
+              "cost": 3637.089352395793,
+              "end": 106699.11527302786
+            },
+            "basket": {
+              "net": 0.694219338576239,
+              "drawdown": 0.5878163631437856,
+              "cost": 909.930427793115,
+              "end": 169421.9338576239,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.03062025920632072,
+              "drawdown": 0.06915778449412535,
+              "cost": 7274.178704791586,
+              "end": 103062.02592063206
+            },
+            "basket": {
+              "net": 0.6847002109367182,
+              "drawdown": 0.5881545626820812,
+              "cost": 1819.1542909503687,
+              "end": 168470.02109367182,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2008": {
+          "start": "2008-01-01",
+          "end": "2008-12-31",
+          "days": 236,
+          "trades": 4,
+          "profitable": 0,
+          "expired": 3,
+          "exposure": 0.002707272479372916,
+          "gross": -1472.5766970616241,
+          "base": {
+            "strategy": {
+              "net": -0.015823415429266796,
+              "drawdown": 0.015823415429266796,
+              "cost": 109.7648458650469,
+              "end": 98417.65845707332
+            },
+            "basket": {
+              "net": -0.5055379279830954,
+              "drawdown": 0.5787260123281017,
+              "cost": 725.2572940355207,
+              "end": 49446.207201690464,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.016921063887917254,
+              "drawdown": 0.016921063887917254,
+              "cost": 219.5296917300938,
+              "end": 98307.89361120827
+            },
+            "basket": {
+              "net": -0.512261265819024,
+              "drawdown": 0.5790788438982217,
+              "cost": 1450.2255826954897,
+              "end": 48773.873418097595,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2009": {
+          "start": "2009-01-02",
+          "end": "2009-12-31",
+          "days": 235,
+          "trades": 25,
+          "profitable": 14,
+          "expired": 17,
+          "exposure": 0.0821324413645871,
+          "gross": 6240.494949985339,
+          "base": {
+            "strategy": {
+              "net": 0.05550138890219092,
+              "drawdown": 0.015122845035907218,
+              "cost": 690.3560597662567,
+              "end": 105550.13889021908
+            },
+            "basket": {
+              "net": 1.1472092592999217,
+              "drawdown": 0.1921481951838725,
+              "cost": 985.1213637710432,
+              "end": 214720.92592999217,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.7025205052934744,
+              "drawdown": 0.16657129772403212,
+              "cost": 177.26790822883424,
+              "end": 170252.05052934744,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.0485978283045283,
+              "drawdown": 0.016193421065155977,
+              "cost": 1380.7121195325135,
+              "end": 104859.78283045282
+            },
+            "basket": {
+              "net": 1.1363716165949356,
+              "drawdown": 0.19236095939040554,
+              "cost": 1969.3322862011676,
+              "end": 213637.16165949358,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.7003182835741659,
+              "drawdown": 0.16658342710784635,
+              "cost": 354.34807805397486,
+              "end": 170031.82835741658,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2010": {
+          "start": "2010-01-04",
+          "end": "2010-12-31",
+          "days": 249,
+          "trades": 42,
+          "profitable": 23,
+          "expired": 23,
+          "exposure": 0.18071975691918368,
+          "gross": 5012.834353812374,
+          "base": {
+            "strategy": {
+              "net": 0.03732975139027617,
+              "drawdown": 0.02794138804801438,
+              "cost": 1279.8592147847726,
+              "end": 103732.9751390276
+            },
+            "basket": {
+              "net": 0.397364607587243,
+              "drawdown": 0.1313871613743457,
+              "cost": 862.3195970146202,
+              "end": 139736.4607587243,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.18443842773802022,
+              "drawdown": 0.15455835963041586,
+              "cost": 148.89152490404018,
+              "end": 118443.84277380201,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.024531159242428435,
+              "drawdown": 0.02918783127534741,
+              "cost": 2559.718429569545,
+              "end": 102453.11592424284
+            },
+            "basket": {
+              "net": 0.38619513324319055,
+              "drawdown": 0.13149582318183295,
+              "cost": 1721.5543630868704,
+              "end": 138619.51332431906,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.18285368629890852,
+              "drawdown": 0.15457974899230043,
+              "cost": 297.6566691814218,
+              "end": 118285.36862989084,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2011": {
+          "start": "2011-01-03",
+          "end": "2011-12-30",
+          "days": 246,
+          "trades": 19,
+          "profitable": 4,
+          "expired": 12,
+          "exposure": 0.057093967300808936,
+          "gross": -2071.2053624557157,
+          "base": {
+            "strategy": {
+              "net": -0.025739402911354126,
+              "drawdown": 0.025739402911354126,
+              "cost": 502.73492867969264,
+              "end": 97426.05970886459
+            },
+            "basket": {
+              "net": -0.23319451960894166,
+              "drawdown": 0.24557802825732356,
+              "cost": 763.9754997998228,
+              "end": 76680.54803910584,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.24397185982510783,
+              "drawdown": 0.25376416004519153,
+              "cost": 125.42245559426792,
+              "end": 75602.81401748922,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.03076675219815106,
+              "drawdown": 0.03076675219815106,
+              "cost": 1005.4698573593853,
+              "end": 96923.32478018489
+            },
+            "basket": {
+              "net": -0.2397408913085819,
+              "drawdown": 0.2460355050023385,
+              "cost": 1525.4654740038068,
+              "end": 76025.91086914181,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.2450740173328041,
+              "drawdown": 0.25389329571245234,
+              "cost": 250.72320544837464,
+              "end": 75492.5982667196,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2012": {
+          "start": "2012-01-02",
+          "end": "2012-12-31",
+          "days": 244,
+          "trades": 37,
+          "profitable": 17,
+          "expired": 16,
+          "exposure": 0.14205211010791147,
+          "gross": 3425.4931219069113,
+          "base": {
+            "strategy": {
+              "net": 0.023253288428778163,
+              "drawdown": 0.026334671580509617,
+              "cost": 1100.1642790290916,
+              "end": 102325.32884287782
+            },
+            "basket": {
+              "net": 0.5718098068061204,
+              "drawdown": 0.07414404052754076,
+              "cost": 891.1624892612122,
+              "end": 157180.98068061203,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.012251645638487352,
+              "drawdown": 0.028899621120939245,
+              "cost": 2200.3285580581833,
+              "end": 101225.16456384872
+            },
+            "basket": {
+              "net": 0.5623270215019305,
+              "drawdown": 0.0742368572679949,
+              "cost": 1781.8144181713105,
+              "end": 156232.70215019304,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "ETF overlap": {
+          "start": "2009-01-02",
+          "end": "2011-12-30",
+          "days": 730,
+          "trades": 83,
+          "profitable": 35,
+          "expired": 55,
+          "exposure": 0.10807244289644824,
+          "gross": 8474.898706419946,
+          "base": {
+            "strategy": {
+              "net": 0.06056159587499543,
+              "drawdown": 0.04955009969610291,
+              "cost": 2418.739118920412,
+              "end": 106056.15958749954
+            },
+            "basket": {
+              "net": 1.271234370966284,
+              "drawdown": 0.2985673194721018,
+              "cost": 1004.2119804103133,
+              "end": 227123.4370966284,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.5339429204594599,
+              "drawdown": 0.27264387895043585,
+              "cost": 168.03519595156678,
+              "end": 153394.292045946,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.036374204685791334,
+              "drawdown": 0.05718946215103948,
+              "cost": 4837.478237840824,
+              "end": 103637.42046857913
+            },
+            "basket": {
+              "net": 1.2598857562386598,
+              "drawdown": 0.2986075569517961,
+              "cost": 2007.4019424723783,
+              "end": 225988.57562386597,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.5319362247676522,
+              "drawdown": 0.2726535844072133,
+              "cost": 335.8947637590749,
+              "end": 153193.62247676522,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        }
+      }
+    },
+    "Second": {
+      "unavailable": true,
+      "eligible": 27
+    },
+    "Reused": {
+      "names": [
+        "ASHOKLEY.NS",
+        "BAJAJ-AUTO.NS",
+        "CANBK.NS",
+        "FEDERALBNK.NS",
+        "MPHASIS.NS",
+        "PERSISTENT.NS",
+        "BIOCON.NS",
+        "AUROPHARMA.NS",
+        "TATAPOWER.NS",
+        "NHPC.NS",
+        "HAVELLS.NS",
+        "BATAINDIA.NS",
+        "BHEL.NS",
+        "BEL.NS",
+        "COLPAL.NS",
+        "MARICO.NS",
+        "TVSMOTOR.NS",
+        "EICHERMOT.NS",
+        "INDIANB.NS",
+        "INDUSINDBK.NS",
+        "TATAELXSI.NS",
+        "SONATSOFTW.NS",
+        "GLENMARK.NS",
+        "DIVISLAB.NS",
+        "JSWENERGY.NS",
+        "TORNTPOWER.NS",
+        "VOLTAS.NS",
+        "BLUESTARCO.NS",
+        "BEML.NS",
+        "THERMAX.NS",
+        "EMAMILTD.NS",
+        "BERGEPAINT.NS"
+      ],
+      "aligned": 2460,
+      "flat": {
+        "Full": {
+          "start": "2020-01-01",
+          "end": "2026-12-29",
+          "days": 1722,
+          "trades": 106,
+          "profitable": 51,
+          "expired": 29,
+          "exposure": 0.06521849737747153,
+          "gross": 14697.887262299948,
+          "base": {
+            "strategy": {
+              "net": 0.11303204397357236,
+              "drawdown": 0.05639473607700196,
+              "cost": 3394.6828649427116,
+              "end": 111303.20439735723
+            },
+            "basket": {
+              "net": 3.734830312925432,
+              "drawdown": 0.36356588671169965,
+              "cost": 1358.7075651556927,
+              "end": 473483.0312925432,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 1.2238816320370622,
+              "drawdown": 0.3629226505347659,
+              "cost": 205.69632388168662,
+              "end": 222388.1632037062,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.07908521532414503,
+              "drawdown": 0.06508955383598258,
+              "cost": 6789.365729885423,
+              "end": 107908.52153241451
+            },
+            "basket": {
+              "net": 3.7212469902124177,
+              "drawdown": 0.36410552166089993,
+              "cost": 2717.039836457116,
+              "end": 472124.6990212418,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 1.2218245871863198,
+              "drawdown": 0.3631678328883353,
+              "cost": 411.400808955877,
+              "end": 222182.458718632,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2020": {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "days": 251,
+          "trades": 17,
+          "profitable": 11,
+          "expired": 1,
+          "exposure": 0.06742371137329259,
+          "gross": 3962.4963640561327,
+          "base": {
+            "strategy": {
+              "net": 0.03424585499579602,
+              "drawdown": 0.0174768868719285,
+              "cost": 537.9108644765411,
+              "end": 103424.5854995796
+            },
+            "basket": {
+              "net": 0.22296559110541092,
+              "drawdown": 0.36356588671169965,
+              "cost": 818.1423345143718,
+              "end": 122296.5591105411,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.15425773218550742,
+              "drawdown": 0.3629226505347659,
+              "cost": 147.11481245511203,
+              "end": 115425.77321855075,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.028866746351030592,
+              "drawdown": 0.01902892578524884,
+              "cost": 1075.8217289530821,
+              "end": 102886.67463510306
+            },
+            "basket": {
+              "net": 0.21478427185726967,
+              "drawdown": 0.36410552166089993,
+              "cost": 1636.2742593284875,
+              "end": 121478.42718572696,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.15278645171340677,
+              "drawdown": 0.3631678328883353,
+              "cost": 294.2428596651874,
+              "end": 115278.64517134069,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2021": {
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "days": 247,
+          "trades": 19,
+          "profitable": 12,
+          "expired": 1,
+          "exposure": 0.08827680985352702,
+          "gross": 9331.317435540157,
+          "base": {
+            "strategy": {
+              "net": 0.08695335428863293,
+              "drawdown": 0.013391020744896176,
+              "cost": 635.9820066768696,
+              "end": 108695.33542886328
+            },
+            "basket": {
+              "net": 0.5671509949215416,
+              "drawdown": 0.10937975274691136,
+              "cost": 848.3870322266512,
+              "end": 156715.09949215417,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.17420552084334595,
+              "drawdown": 0.09531935004936842,
+              "cost": 148.19829713513641,
+              "end": 117420.55208433459,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.080593534221864,
+              "drawdown": 0.014739966170915775,
+              "cost": 1271.9640133537391,
+              "end": 108059.35342218641
+            },
+            "basket": {
+              "net": 0.5586675894934687,
+              "drawdown": 0.10947652130211882,
+              "cost": 1696.7275750339427,
+              "end": 155866.75894934687,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.17272340648085005,
+              "drawdown": 0.09537194540404459,
+              "cost": 296.40973338472025,
+              "end": 117272.34064808501,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2022": {
+          "start": "2022-01-03",
+          "end": "2022-12-30",
+          "days": 246,
+          "trades": 16,
+          "profitable": 5,
+          "expired": 9,
+          "exposure": 0.054296632803717465,
+          "gross": -1953.6478852624277,
+          "base": {
+            "strategy": {
+              "net": -0.02398791689308144,
+              "drawdown": 0.03558747817879404,
+              "cost": 445.14380404571085,
+              "end": 97601.20831069186
+            },
+            "basket": {
+              "net": 0.08841124586049687,
+              "drawdown": 0.14518022801471164,
+              "cost": 743.9669942510133,
+              "end": 108841.12458604969,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.04080166256585227,
+              "drawdown": 0.1570758162953413,
+              "cost": 140.83021863452012,
+              "end": 104080.16625658522,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.028439354933538552,
+              "drawdown": 0.039486759571727204,
+              "cost": 890.2876080914217,
+              "end": 97156.06450664614
+            },
+            "basket": {
+              "net": 0.08041832744083943,
+              "drawdown": 0.1452579599544217,
+              "cost": 1487.2491078343492,
+              "end": 108041.83274408395,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.03939322273056223,
+              "drawdown": 0.15717934303215353,
+              "cost": 281.6742021635006,
+              "end": 103939.32227305623,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2023": {
+          "start": "2023-01-02",
+          "end": "2023-12-29",
+          "days": 245,
+          "trades": 18,
+          "profitable": 12,
+          "expired": 2,
+          "exposure": 0.12827078568286976,
+          "gross": 7983.511277950223,
+          "base": {
+            "strategy": {
+              "net": 0.07324174204644929,
+              "drawdown": 0.01113462523740849,
+              "cost": 659.337073305295,
+              "end": 107324.17420464492
+            },
+            "basket": {
+              "net": 0.4678396587563076,
+              "drawdown": 0.059193382899134894,
+              "cost": 776.5983018243469,
+              "end": 146783.96587563076,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.19064801693634648,
+              "drawdown": 0.07677752231004809,
+              "cost": 149.21254281555107,
+              "end": 119064.80169363464,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.06664837131339629,
+              "drawdown": 0.011180015419108846,
+              "cost": 1318.67414661059,
+              "end": 106664.83713133962
+            },
+            "basket": {
+              "net": 0.45831692838332216,
+              "drawdown": 0.05929829533480979,
+              "cost": 1550.3241870936954,
+              "end": 145831.6928383322,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.1887745483722556,
+              "drawdown": 0.07730860400157413,
+              "cost": 297.8994108213132,
+              "end": 118877.45483722557,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2024": {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "days": 244,
+          "trades": 18,
+          "profitable": 9,
+          "expired": 9,
+          "exposure": 0.08490505987480435,
+          "gross": 4486.979354214462,
+          "base": {
+            "strategy": {
+              "net": 0.038803166679617584,
+              "drawdown": 0.0195543691088802,
+              "cost": 606.6626862527042,
+              "end": 103880.31666796176
+            },
+            "basket": {
+              "net": 0.21074348024108414,
+              "drawdown": 0.10625049631865513,
+              "cost": 687.1593129957203,
+              "end": 121074.34802410842,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.09576853028140841,
+              "drawdown": 0.10493901622968715,
+              "cost": 143.86520306032344,
+              "end": 109576.85302814085,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.03273653981709046,
+              "drawdown": 0.020688040541328778,
+              "cost": 1213.3253725054085,
+              "end": 103273.65398170905
+            },
+            "basket": {
+              "net": 0.20387200145144058,
+              "drawdown": 0.10635059166436833,
+              "cost": 1374.307191960092,
+              "end": 120387.20014514406,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.09432974318131637,
+              "drawdown": 0.10499853523145086,
+              "cost": 287.74391306952634,
+              "end": 109432.97431813164,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2025": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "days": 246,
+          "trades": 10,
+          "profitable": 5,
+          "expired": 2,
+          "exposure": 0.033963050591721236,
+          "gross": 112.15533568542742,
+          "base": {
+            "strategy": {
+              "net": -0.0017288405671068707,
+              "drawdown": 0.007905198193434715,
+              "cost": 285.03939239610366,
+              "end": 99827.11594328932
+            },
+            "basket": {
+              "net": 0.05662770001199413,
+              "drawdown": 0.11179061754626118,
+              "cost": 632.5463598430158,
+              "end": 105662.7700011994,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.11481849987312853,
+              "drawdown": 0.08281265220107781,
+              "cost": 144.8286320719091,
+              "end": 111481.84998731286,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.004579234491067896,
+              "drawdown": 0.009004086534664002,
+              "cost": 570.0787847922073,
+              "end": 99542.07655089321
+            },
+            "basket": {
+              "net": 0.049109830449618475,
+              "drawdown": 0.11145739597752025,
+              "cost": 1260.6948819014983,
+              "end": 104910.98304496185,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.11337007947702316,
+              "drawdown": 0.08286837146223736,
+              "cost": 289.67067168243653,
+              "end": 111337.00794770232,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2026": {
+          "start": "2026-01-01",
+          "end": "2026-12-29",
+          "days": 243,
+          "trades": 14,
+          "profitable": 3,
+          "expired": 10,
+          "exposure": 0.0400933877355148,
+          "gross": -854.5624710802076,
+          "base": {
+            "strategy": {
+              "net": -0.012277334162458242,
+              "drawdown": 0.016777957667637233,
+              "cost": 373.17094516562673,
+              "end": 98772.26658375417
+            },
+            "basket": {
+              "net": -0.009879800950134077,
+              "drawdown": 0.09234000941787257,
+              "cost": 622.4887156778375,
+              "end": 99012.01990498659,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.031194207672499363,
+              "drawdown": 0.14807362039034355,
+              "cost": 136.968710365173,
+              "end": 96880.57923275007,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.016009043614114482,
+              "drawdown": 0.019598965775644017,
+              "cost": 746.3418903312535,
+              "end": 98399.09563858855
+            },
+            "basket": {
+              "net": -0.016104796186047432,
+              "drawdown": 0.0924467774992701,
+              "cost": 1244.9882392691686,
+              "end": 98389.52038139525,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.03256403593249069,
+              "drawdown": 0.14817493627842782,
+              "cost": 273.9515363643027,
+              "end": 96743.59640675093,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        }
+      },
+      "continuous": {
+        "Full": {
+          "start": "2020-01-01",
+          "end": "2026-12-29",
+          "days": 1722,
+          "trades": 246,
+          "profitable": 103,
+          "expired": 82,
+          "exposure": 0.13210557161074543,
+          "gross": 30681.943796685664,
+          "base": {
+            "strategy": {
+              "net": 0.22688910754818492,
+              "drawdown": 0.08135516709743862,
+              "cost": 7993.033041867182,
+              "end": 122688.91075481848
+            },
+            "basket": {
+              "net": 3.734830312925432,
+              "drawdown": 0.36356588671169965,
+              "cost": 1358.7075651556927,
+              "end": 473483.0312925432,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 1.2238816320370622,
+              "drawdown": 0.3629226505347659,
+              "cost": 205.69632388168662,
+              "end": 222388.1632037062,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.1469587771295131,
+              "drawdown": 0.10703033114050264,
+              "cost": 15986.066083734364,
+              "end": 114695.8777129513
+            },
+            "basket": {
+              "net": 3.7212469902124177,
+              "drawdown": 0.36410552166089993,
+              "cost": 2717.039836457116,
+              "end": 472124.6990212418,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 1.2218245871863198,
+              "drawdown": 0.3631678328883353,
+              "cost": 411.400808955877,
+              "end": 222182.458718632,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2020": {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "days": 251,
+          "trades": 34,
+          "profitable": 14,
+          "expired": 5,
+          "exposure": 0.1174259407686608,
+          "gross": 3001.995185863154,
+          "base": {
+            "strategy": {
+              "net": 0.01932325791895817,
+              "drawdown": 0.02256149432335064,
+              "cost": 1069.669393967343,
+              "end": 101932.32579189581
+            },
+            "basket": {
+              "net": 0.22296559110541092,
+              "drawdown": 0.36356588671169965,
+              "cost": 818.1423345143718,
+              "end": 122296.5591105411,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.15425773218550742,
+              "drawdown": 0.3629226505347659,
+              "cost": 147.11481245511203,
+              "end": 115425.77321855075,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.00862656397928463,
+              "drawdown": 0.027981443671767914,
+              "cost": 2139.338787934686,
+              "end": 100862.65639792847
+            },
+            "basket": {
+              "net": 0.21478427185726967,
+              "drawdown": 0.36410552166089993,
+              "cost": 1636.2742593284875,
+              "end": 121478.42718572696,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.15278645171340677,
+              "drawdown": 0.3631678328883353,
+              "cost": 294.2428596651874,
+              "end": 115278.64517134069,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2021": {
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "days": 247,
+          "trades": 41,
+          "profitable": 22,
+          "expired": 14,
+          "exposure": 0.15565801777127194,
+          "gross": 11804.265228987279,
+          "base": {
+            "strategy": {
+              "net": 0.10468949499562585,
+              "drawdown": 0.023299952949976777,
+              "cost": 1335.3157294246882,
+              "end": 110468.94949956259
+            },
+            "basket": {
+              "net": 0.5671509949215416,
+              "drawdown": 0.10937975274691136,
+              "cost": 848.3870322266512,
+              "end": 156715.09949215417,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.17420552084334595,
+              "drawdown": 0.09531935004936842,
+              "cost": 148.19829713513641,
+              "end": 117420.55208433459,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.09133633770137894,
+              "drawdown": 0.024699679636979277,
+              "cost": 2670.6314588493765,
+              "end": 109133.6337701379
+            },
+            "basket": {
+              "net": 0.5586675894934687,
+              "drawdown": 0.10947652130211882,
+              "cost": 1696.7275750339427,
+              "end": 155866.75894934687,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.17272340648085005,
+              "drawdown": 0.09537194540404459,
+              "cost": 296.40973338472025,
+              "end": 117272.34064808501,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2022": {
+          "start": "2022-01-03",
+          "end": "2022-12-30",
+          "days": 246,
+          "trades": 35,
+          "profitable": 9,
+          "expired": 18,
+          "exposure": 0.11264135417289559,
+          "gross": -2243.7263114989037,
+          "base": {
+            "strategy": {
+              "net": -0.0318844197378495,
+              "drawdown": 0.05239606701797739,
+              "cost": 944.7156622860491,
+              "end": 96811.55802621505
+            },
+            "basket": {
+              "net": 0.08841124586049687,
+              "drawdown": 0.14518022801471164,
+              "cost": 743.9669942510133,
+              "end": 108841.12458604969,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.04080166256585227,
+              "drawdown": 0.1570758162953413,
+              "cost": 140.83021863452012,
+              "end": 104080.16625658522,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.041331576360710054,
+              "drawdown": 0.05590719035190106,
+              "cost": 1889.4313245720982,
+              "end": 95866.842363929
+            },
+            "basket": {
+              "net": 0.08041832744083943,
+              "drawdown": 0.1452579599544217,
+              "cost": 1487.2491078343492,
+              "end": 108041.83274408395,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.03939322273056223,
+              "drawdown": 0.15717934303215353,
+              "cost": 281.6742021635006,
+              "end": 103939.32227305623,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2023": {
+          "start": "2023-01-02",
+          "end": "2023-12-29",
+          "days": 245,
+          "trades": 41,
+          "profitable": 28,
+          "expired": 12,
+          "exposure": 0.1729076555904623,
+          "gross": 16166.739903330104,
+          "base": {
+            "strategy": {
+              "net": 0.1485738696244876,
+              "drawdown": 0.015422653753553561,
+              "cost": 1309.352940881339,
+              "end": 114857.38696244877
+            },
+            "basket": {
+              "net": 0.4678396587563076,
+              "drawdown": 0.059193382899134894,
+              "cost": 776.5983018243469,
+              "end": 146783.96587563076,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.19064801693634648,
+              "drawdown": 0.07677752231004809,
+              "cost": 149.21254281555107,
+              "end": 119064.80169363464,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.13548034021567434,
+              "drawdown": 0.015540696793249764,
+              "cost": 2618.705881762678,
+              "end": 113548.03402156744
+            },
+            "basket": {
+              "net": 0.45831692838332216,
+              "drawdown": 0.05929829533480979,
+              "cost": 1550.3241870936954,
+              "end": 145831.6928383322,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.1887745483722556,
+              "drawdown": 0.07730860400157413,
+              "cost": 297.8994108213132,
+              "end": 118877.45483722557,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2024": {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "days": 244,
+          "trades": 42,
+          "profitable": 16,
+          "expired": 9,
+          "exposure": 0.15363873110208734,
+          "gross": 3850.7188108608534,
+          "base": {
+            "strategy": {
+              "net": 0.02502141577494088,
+              "drawdown": 0.05929976772457357,
+              "cost": 1348.5772333667555,
+              "end": 102502.1415774941
+            },
+            "basket": {
+              "net": 0.21074348024108414,
+              "drawdown": 0.10625049631865513,
+              "cost": 687.1593129957203,
+              "end": 121074.34802410842,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.09576853028140841,
+              "drawdown": 0.10493901622968715,
+              "cost": 143.86520306032344,
+              "end": 109576.85302814085,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": 0.011535643441273447,
+              "drawdown": 0.06468135181878187,
+              "cost": 2697.154466733511,
+              "end": 101153.56434412734
+            },
+            "basket": {
+              "net": 0.20387200145144058,
+              "drawdown": 0.10635059166436833,
+              "cost": 1374.307191960092,
+              "end": 120387.20014514406,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.09432974318131637,
+              "drawdown": 0.10499853523145086,
+              "cost": 287.74391306952634,
+              "end": 109432.97431813164,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2025": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "days": 246,
+          "trades": 30,
+          "profitable": 9,
+          "expired": 6,
+          "exposure": 0.08013785428805517,
+          "gross": -845.0220492606313,
+          "base": {
+            "strategy": {
+              "net": -0.01732820921496936,
+              "drawdown": 0.025381998047199317,
+              "cost": 887.7988722363121,
+              "end": 98267.17907850306
+            },
+            "basket": {
+              "net": 0.05662770001199413,
+              "drawdown": 0.11179061754626118,
+              "cost": 632.5463598430158,
+              "end": 105662.7700011994,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.11481849987312853,
+              "drawdown": 0.08281265220107781,
+              "cost": 144.8286320719091,
+              "end": 111481.84998731286,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.026206197937332476,
+              "drawdown": 0.03354700984520198,
+              "cost": 1775.5977444726243,
+              "end": 97379.38020626675
+            },
+            "basket": {
+              "net": 0.049109830449618475,
+              "drawdown": 0.11145739597752025,
+              "cost": 1260.6948819014983,
+              "end": 104910.98304496185,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": 0.11337007947702316,
+              "drawdown": 0.08286837146223736,
+              "cost": 289.67067168243653,
+              "end": 111337.00794770232,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        },
+        "2026": {
+          "start": "2026-01-01",
+          "end": "2026-12-29",
+          "days": 243,
+          "trades": 35,
+          "profitable": 10,
+          "expired": 11,
+          "exposure": 0.11028846279884937,
+          "gross": -1171.209294033426,
+          "base": {
+            "strategy": {
+              "net": -0.022038675200932945,
+              "drawdown": 0.023419656964508206,
+              "cost": 1032.6582260598686,
+              "end": 97796.13247990671
+            },
+            "basket": {
+              "net": -0.009879800950134077,
+              "drawdown": 0.09234000941787257,
+              "cost": 622.4887156778375,
+              "end": 99012.01990498659,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.031194207672499363,
+              "drawdown": 0.14807362039034355,
+              "cost": 136.968710365173,
+              "end": 96880.57923275007,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          },
+          "stress": {
+            "strategy": {
+              "net": -0.03236525746153163,
+              "drawdown": 0.03300231354597005,
+              "cost": 2065.3164521197373,
+              "end": 96763.47425384684
+            },
+            "basket": {
+              "net": -0.016104796186047432,
+              "drawdown": 0.0924467774992701,
+              "cost": 1244.9882392691686,
+              "end": 98389.52038139525,
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "fund": {
+              "net": -0.03256403593249069,
+              "drawdown": 0.14817493627842782,
+              "cost": 273.9515363643027,
+              "end": 96743.59640675093,
+              "beat": true,
+              "safer": true,
+              "joint": false
+            },
+            "pass": false
+          }
+        }
+      }
+    }
+  },
+  "trades": "92c5014ea95ce76fdd5f8cd9f760fb6497879c62bdc31c044765cfd2a3eec794",
+  "daily": "e24038d726c99ae15091c9651e86157692b9227227526340f0b56d9a709b5d36"
+}

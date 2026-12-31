@@ -1,0 +1,127 @@
+{
+  "created": "2026-12-18T23:40:38.087539+05:30",
+  "protocol": {
+    "hashes": {
+      "desk/v56.py": "6df0a5d3d5063153b727c0fbc712bdab38aa7da51252946908d9dd302d526ef6",
+      "desk/v56_study.py": "2c49fa8375691c95dc06f1fe7b2b78d6009bececcf5b02b0e7fb4c2ad0227757",
+      "desk/v54_study.py": "7f01e4247aef7caaae8865e3c8eb2150b85765b2da4ce8b6096a6460012c86ff",
+      "desk/v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "desk/v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk/v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "desk/v57.py": "640f41079ad08cfd408054ea95ff8c1c28eef24c0752874240941a962e108e8a",
+      "desk/v57_study.py": "2b01bbe16d03941ed82ed68c3fa08624febd1dc8893969255513fff50b24973d",
+      "reports/v56-receipt.json": "dc9ee68936557ff6caa692f2e75d4320b0e260f97b7c185a2ff1d53846b1d663",
+      "desk/v58.py": "14b18c20e1cf76eef1b9cba4d3a8a23aafcb40aa0a3036efc220ff88f261593a",
+      "desk/v58_data.py": "512b8263aad2e387a97989f61b2f0e68ed2b738bba87c1306a65d2de1f5c0420",
+      "desk/v58_study.py": "1a21817dd494eb01118e64fbe2b6199cc2ba5aa8a7de2683de1c20340f309d43",
+      "reports/v57-receipt.json": "be6ce81bfaafcf1229058646701a8d4026f5b68baf305a1071b336cb1ac0680f"
+    },
+    "membership": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54",
+    "panels": {
+      "India E": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Capital equipment": "ELECON TRITURB HLEGLAS WENDT",
+          "Pharma": "ERIS JBCHEPHARM ORCHPHARMA INDOCO",
+          "Textiles": "VARDHACR SUTLEJTEX NITINSPIN RSWM",
+          "Food": "CCL KRBL AVANTIFEED DAAWAT",
+          "Chemicals": "NOCIL SUDARSCHEM RALLIS AARTIDRUGS",
+          "IT": "MASTEK SAKSOFT MINDTECK HAPPSTMNDS"
+        }
+      ],
+      "India F": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Cement": "HEIDELBERG STARCEMENT BIRLACORPN ORIENTCEM",
+          "Auto parts": "JAMNAAUTO MINDACORP LUMAXTECH GNA",
+          "Electrical": "HPL GENUSPOWER SHILCHAR APARINDS",
+          "Consumer": "VSTIND VMART RELAXO V2RETAIL",
+          "Packaging": "EPL UFLEX POLYPLEX COSMOFIRST",
+          "Healthcare": "APLLTD SHILPAMED SPARC STAR"
+        }
+      ],
+      "US E": [
+        "US",
+        "IVV",
+        {
+          "Industrials": "DOV PH ROK IR",
+          "Services": "ADP CTAS RHI",
+          "Staples": "CL KMB GIS",
+          "Healthcare": "BAX BSX ZBH CAH",
+          "Semis": "AMAT KLAC MCHP LRCX",
+          "Retail": "TJX ROST AZO ORLY"
+        }
+      ],
+      "US F": [
+        "US",
+        "IVV",
+        {
+          "Rail": "CSX NSC KSU",
+          "Retail": "BBY DG DLTR KMX",
+          "Food": "HSY SJM CPB HRL",
+          "Industrial": "PNR AME JCI EMN",
+          "Energy": "EOG DVN VLO APA",
+          "Health": "MCK CVS CI ABC"
+        }
+      ]
+    },
+    "periods": {
+      "IN": [
+        "2019-01-01",
+        "2026-12-15",
+        5,
+        3
+      ],
+      "US": [
+        "2013-01-01",
+        "2025-12-31",
+        10,
+        8
+      ]
+    },
+    "asof": "2014-12-31",
+    "settings": [
+      [
+        "Open",
+        1,
+        0.01
+      ],
+      [
+        "Open",
+        2,
+        0.01
+      ],
+      [
+        "Close",
+        1,
+        0.01
+      ],
+      [
+        "Close",
+        2,
+        0.01
+      ],
+      [
+        "Open",
+        1,
+        0.0025
+      ]
+    ],
+    "sources": [
+      "https://www.sec.gov/files/company_tickers.json",
+      "https://data.sec.gov/api/xbrl/companyfacts/CIK{:010d}.json",
+      "https://www.screener.in/company/{}/",
+      "Yahoo Finance adjusted daily prices"
+    ],
+    "universe": "First two eligible peers in listed order per sector using V5.7 screens, minimum five sectors. US membership as of 2014-12-31. Require last whole 252-day years and 253 warm-up bars. Step down to minimum only for data exclusions. Financial coverage never selects stocks.",
+    "fundamentals": "US original annual 10-K, same accession and end date, available strictly after filing day. India March accounts from Screener consolidated then standalone. Assume a full year delay and mark provisional because figures may be restated. Available facts expire after 550 days. Missing quality gets neutral rank. Require 75% coverage at each reset.",
+    "score": "Cross-sectional percent ranks. 40% quality (net profit/assets and operating cash flow/assets), 36% momentum (6 and 12 months excluding most recent month), 24% resilience (126-day downside RMS and annual drawdown). Within sector use half the score difference to tilt 50/50, capped at 70/30. Weight sectors inversely to typical downside RMS with multiplier bounded 0.8-1.2 before normalization. 14% per-stock target ceiling.",
+    "risk": "Full portfolio reviewed every 252 sessions. Ignore annual review if all changes below 3 percentage points, skip trades below one point at annual reviews. Only cut 20% of targeted exposure when V5.7 weakness and ETF 20% off its 252-close peak coincide. Restore on V5.7 recovery. No leverage. Scale the higher-volatility side of active vs equal to the lower 126-session volatility at entry. Matched passive then holds. Whole shares and prices can cause tracking error.",
+    "comparisons": "Equal basket, matched initial-risk basket and broad ETF are mandatory. V5.7, V5.8 without quality and V5.8 without severe sales are diagnostics. V5.7 fill model, 100000 local currency, next open or close, volume and doubled cost stress, estimated final exits. Passive full budget reference prints for basket and ETF. Matched uses identical lagged sizing and participation as V5.8. No personal tax or FX.",
+    "gate": "All four panels and all five settings. Require profit, higher full return and lower drawdown than each mandatory comparison, 60% return wins and 50% joint wins per 63/126/252 reset for each, financial coverage, entries and feasible exits. No promotion. History overlaps earlier dates, completeness and surviving stocks create bias."
+  }
+}

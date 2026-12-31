@@ -1,0 +1,138 @@
+{
+  "report": "8bd259c6cff406d9663ea12004a2136af6605e3da8422cf8ceedc280bdad2b54",
+  "code": "06a03cc4c6bb1c7d13ec0f392ac413bc53f97cef0cd40150998694fcee652cb0",
+  "results": {
+    "A": {
+      "hold": {
+        "net": 0.22897716485200514,
+        "drawdown": 0.15476398573340966,
+        "fees": 151.17572671352787,
+        "funding_days": 10,
+        "idle": 149.4704835976654
+      },
+      "defense": {
+        "net": 0.13167601847609833,
+        "drawdown": 0.20150842551424208,
+        "trades": 19,
+        "fees": 334.487843552253,
+        "buys": 0,
+        "defensive_days": 156,
+        "normal_cash": 0.010795814062555687,
+        "core": 0.8594842639957877,
+        "stocks": 0.0
+      },
+      "adjusted_etf": {
+        "net": 0.10218517844082631,
+        "drawdown": 0.2073452342093306,
+        "trades": 40,
+        "fees": 516.0259028656071,
+        "trimmed": 96,
+        "buys": 0,
+        "defensive_days": 156,
+        "normal_cash": 0.03379684283436394,
+        "core": 0.8415702556010001,
+        "stocks": 0.0
+      },
+      "adjusted_with_stocks": {
+        "net": 0.12643182405276554,
+        "drawdown": 0.20520469257876084,
+        "trades": 220,
+        "fees": 3218.227118196491,
+        "trimmed": 96,
+        "buys": 60,
+        "defensive_days": 156,
+        "normal_cash": 0.03531382273065432,
+        "core": 0.7283645019425019,
+        "stocks": 0.11184976479683023
+      }
+    },
+    "B": {
+      "hold": {
+        "net": 0.22897716485200514,
+        "drawdown": 0.15476398573340966,
+        "fees": 151.17572671352787,
+        "funding_days": 10,
+        "idle": 149.4704835976654
+      },
+      "defense": {
+        "net": 0.13167601847609833,
+        "drawdown": 0.20150842551424208,
+        "trades": 19,
+        "fees": 334.487843552253,
+        "buys": 0,
+        "defensive_days": 156,
+        "normal_cash": 0.010795814062555687,
+        "core": 0.8594842639957877,
+        "stocks": 0.0
+      },
+      "adjusted_etf": {
+        "net": 0.10218517844082631,
+        "drawdown": 0.2073452342093306,
+        "trades": 40,
+        "fees": 516.0259028656071,
+        "trimmed": 96,
+        "buys": 0,
+        "defensive_days": 156,
+        "normal_cash": 0.03379684283436394,
+        "core": 0.8415702556010001,
+        "stocks": 0.0
+      },
+      "adjusted_with_stocks": {
+        "net": 0.07455969597933354,
+        "drawdown": 0.20083056249650022,
+        "trades": 174,
+        "fees": 2447.7842447406592,
+        "trimmed": 96,
+        "buys": 44,
+        "defensive_days": 156,
+        "normal_cash": 0.033895356399675454,
+        "core": 0.7640665442642602,
+        "stocks": 0.07728859489634825
+      }
+    },
+    "C": {
+      "hold": {
+        "net": 0.10678086331966385,
+        "drawdown": 0.15301946490451002,
+        "fees": 144.66168439103677,
+        "funding_days": 7,
+        "idle": 4.9471501933117
+      },
+      "defense": {
+        "net": 0.017937849342694934,
+        "drawdown": 0.1895866485294545,
+        "trades": 16,
+        "fees": 312.81069256157286,
+        "buys": 0,
+        "defensive_days": 156,
+        "normal_cash": 0.011023409402522706,
+        "core": 0.7917384331885723,
+        "stocks": 0.0
+      },
+      "adjusted_etf": {
+        "net": 0.009573067500429744,
+        "drawdown": 0.18830223865524154,
+        "trades": 31,
+        "fees": 408.31147505468016,
+        "trimmed": 61,
+        "buys": 0,
+        "defensive_days": 156,
+        "normal_cash": 0.03621432725371942,
+        "core": 0.7750533727533772,
+        "stocks": 0.0
+      },
+      "adjusted_with_stocks": {
+        "net": 0.007061517775637238,
+        "drawdown": 0.16817576396041523,
+        "trades": 98,
+        "fees": 1374.751266356699,
+        "trimmed": 61,
+        "buys": 24,
+        "defensive_days": 156,
+        "normal_cash": 0.036251312576519756,
+        "core": 0.7172418255546771,
+        "stocks": 0.05743848313706244
+      }
+    }
+  }
+}

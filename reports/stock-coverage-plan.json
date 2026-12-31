@@ -1,0 +1,19 @@
+{
+  "strict_plan": "d2a1d56ee596dec19eb69b7791ef9a7382b6973b2add00492d7e9f0f86a1b9ef",
+  "code": "344fb548e5a8de9414c3d04bc155a5d36182da466ed14301c82e2c0f85d6dfd1",
+  "prices": {
+    "FSL.NS": "8a4c4fb5790e57eb5bf6467a13587420b4f5ab676802c50ee3f158b6bd8426fb",
+    "GODREJCP.NS": "56f9fb0ea29c4fff92738495d04d5494ec473b86e5470c276a40431e88d2e73b",
+    "TECHM.NS": "e4ac6b24f3c700945ec51c73f27ad9f1b5d951da3b82aa9104fe3dd77d472ab3",
+    "BBTC.NS": "23132ae237c1e2d128f4fca52c503686a22abb91054fd0222da5a57caa4e8333",
+    "CARERATING.NS": "5d45d35ea3f3119dfde181e2177d6cf6b48eb50889dfe57eea9036dcf7988a7b",
+    "LICHSGFIN.NS": "ad6e6b9dff8cebaebe62b4f989fde44698e776776d3d44d9f8bb6cacb21f94e4",
+    "PRESTIGE.NS": "23e7a5ed71248dd4a6c227cf78367b85d34e9f22c5beb684cc857d9b2c742ccc",
+    "KOTAKBANK.NS": "0fb1dbedfc23b36932591d79b847366e51dc1da22cff13739c904d9bfdef6abc",
+    "OMAXE.NS": "2e94a87d3fa543413e51d4f5397b3bc142fc54a49c472bbf21d1b44c749cae1a",
+    "UCOBANK.NS": "753998d7c234d0605c5740ae3ae24cafac4a6fd14b7e47d356f1a4a2cbce9145",
+    "LUPIN.NS": "637ffdbcb5f12e0b893361d86ee264a00601e6f8d1b163658d2b2f175bf988c9",
+    "WOCKPHARMA.NS": "254fbf56a73b7529a67fb9ed30d0ec5e16120b7ecec599de3904dc55c1b01a5f"
+  },
+  "status": "Diagnostic only. Common-calendar warmup failed. Discard each stale prefix through the last zero-volume pre-test day excluding shared closures."
+}

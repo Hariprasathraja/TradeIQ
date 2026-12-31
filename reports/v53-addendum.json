@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-16T18:37:58.258772+05:30",
+  "protocol": {
+    "source": "f3e5b7f843ebed7698d0ec166c4a702f4bb525c1599863ec72b125b8abadc628",
+    "code": "da85843910716cfdd93f0fa8be8b0d116dbbd15d132de8b28bbda229404510a3",
+    "reason": "SETFNIF50 and SETFGOLD returned 91 and 1 rows. The planned replication is unavailable. Original test therefore cannot pass.",
+    "status": "Primary results already observed. Alternative instruments screened on length, volume and discontinuities only. Economic exposures and dates overlap.",
+    "focus": "Secondary screen for Rotation, selected after primary results. Same return, drawdown, block and cost requirements as Recovery. Also report Recovery. No promotion.",
+    "pairs": {
+      "Junior": [
+        "JUNIORBEES.NS",
+        "GOLD1.NS"
+      ],
+      "HDFC": [
+        "HDFCNIFTY.NS",
+        "HDFCGOLD.NS"
+      ]
+    },
+    "years": {
+      "Primary": 11,
+      "Junior": 4,
+      "HDFC": 2
+    }
+  }
+}

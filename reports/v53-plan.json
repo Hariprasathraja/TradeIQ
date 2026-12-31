@@ -1,0 +1,39 @@
+{
+  "created": "2026-12-16T18:35:28.564516+05:30",
+  "protocol": {
+    "pairs": {
+      "Primary": [
+        "NIFTYBEES.NS",
+        "GOLDBEES.NS"
+      ],
+      "Replication": [
+        "SETFNIF50.NS",
+        "SETFGOLD.NS"
+      ]
+    },
+    "end": "2026-12-15",
+    "capital": 100000,
+    "corrections": [
+      "2019-12-19",
+      "2019-12-20",
+      "2024-11-01",
+      "2025-03-18",
+      "2025-12-19"
+    ],
+    "hashes": {
+      "v53-funds.csv.gz": "5e2676dc099bd90bf39bc26829f7911ebe7347cfb0b13ddf4753665bc5b6002b",
+      "v53-exchange.csv": "f8af7a1db650d43ad4776b9084324794d27f3b670ac31108ef2a7c043d8204a3",
+      "v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "v53_study.py": "75257bc45578b9a52e64d3407b4cc0a4f69569bc6e6b8fed26465aa5968e39e6",
+      "charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "v52-results.json": "fbc390e057a9c3af49ef087d17dbb6eb4fffd566ae3eb5c5e18d003d6bf4a4e2"
+    },
+    "primary": "Final 11 non-overlapping 252-session years with 253+ earlier bars. History inspected for integrity before lock.",
+    "replication": "Final four 252-session years. Alternative ETF pair downloaded after lock. Same economic exposures and overlapping dates, not independent future evidence.",
+    "rule": "Monthly 65/35 with 20pp tilt toward stronger average 126/252-session return beyond 5pp. Halve below 97% of 200-day SMA. Daily cut to one quarter on 10% drop from 63-session high below SMA50. Restore above SMA50 with positive 21-session return. Rebalance on target changes or monthly drift over 5pp.",
+    "controls": "Equity buy and hold, static 65/35 buy and hold, identical rotation without daily protection. Final sale at close. Non-invested cash earns zero.",
+    "gates": "Both pairs must have positive continuous returns, beat equity and static, lower maximum drawdown than equity and beat each passive control in at least 60% of separate 252-session runs. Require all four combinations of next close or next open and base or 2x all-in modeled costs.",
+    "restart": "Separate diagnostic on four old panels. After the latched account halt allow just the ETF to resume after 21 sessions, above 103% MA200 with positive 21-day return. Reset local risk peak, preserve full drawdown and stock lock."
+  }
+}

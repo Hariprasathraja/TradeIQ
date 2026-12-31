@@ -1,0 +1,111 @@
+{
+  "created": "2026-12-18T22:13:25.387985+05:30",
+  "protocol": {
+    "hashes": {
+      "desk/v56.py": "6df0a5d3d5063153b727c0fbc712bdab38aa7da51252946908d9dd302d526ef6",
+      "desk/v56_study.py": "2c49fa8375691c95dc06f1fe7b2b78d6009bececcf5b02b0e7fb4c2ad0227757",
+      "desk/v54_study.py": "7f01e4247aef7caaae8865e3c8eb2150b85765b2da4ce8b6096a6460012c86ff",
+      "desk/v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "desk/v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk/v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f"
+    },
+    "ranges": {
+      "IN": [
+        "2019-01-01",
+        "2026-12-15",
+        5
+      ],
+      "US": [
+        "2005-01-01",
+        "2025-12-31",
+        18
+      ]
+    },
+    "settings": [
+      [
+        "Open",
+        1,
+        0.01
+      ],
+      [
+        "Open",
+        2,
+        0.01
+      ],
+      [
+        "Close",
+        1,
+        0.01
+      ],
+      [
+        "Close",
+        2,
+        0.01
+      ],
+      [
+        "Open",
+        1,
+        0.0025
+      ]
+    ],
+    "baskets": {
+      "India A": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Insurance": "SBILIFE HDFCLIFE ICICIPRULI ICICIGI",
+          "Industrial": "KEC APLAPOLLO CGPOWER SIEMENS",
+          "Health": "ZYDUSLIFE LAURUSLABS LALPATHLAB GLAND",
+          "Retail": "TRENT DMART ABFRL SHOPERSTOP",
+          "Cement": "AMBUJACEM ACC DALBHARAT NUVOCO",
+          "Gas": "IGL MGL GUJGASLTD GSPL"
+        }
+      ],
+      "India B": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Finance": "MUTHOOTFIN BAJAJFINSV HDFCAMC PFC",
+          "Technology": "COFORGE LTTS TATACOMM KPITTECH",
+          "Metals": "VEDL NMDC HINDCOPPER WELCORP",
+          "Consumer": "GODREJIND JYOTHYLAB HATSUN UNITDSPR",
+          "Hotels": "INDHOTEL EIHOTEL LEMONTREE CHALET",
+          "Agriculture": "COROMANDEL CHAMBLFERT UPL GNFC"
+        }
+      ],
+      "US A": [
+        "US",
+        "IVV",
+        {
+          "Technology": "MSFT AAPL IBM",
+          "Health": "JNJ MRK ABT",
+          "Banks": "JPM WFC BAC",
+          "Energy": "XOM CVX COP",
+          "Staples": "KO PEP PG",
+          "Industrial": "CAT DE HON"
+        }
+      ],
+      "US B": [
+        "US",
+        "VTI",
+        {
+          "Technology": "ORCL CSCO INTC",
+          "Health": "PFE AMGN BMY",
+          "Finance": "GS MS USB",
+          "Retail": "HD LOW TGT",
+          "Transport": "UNP UPS FDX",
+          "Utilities": "SO DUK AEP"
+        }
+      ]
+    },
+    "source": "Yahoo daily adjusted OHLC and reported volume. End date inclusive.",
+    "selection": "In listed order accept first two eligible peers per sector, at least five sectors. No returns ranking for universe selection. Require cutoff, 98% individual date coverage against ETF, 97% common, max seven calendar days between bars, valid OHLC, positive volume, absolute close jumps <=30% and opening gaps <=40%. Allow 1e-10 OHLC rounding. Use final full 252-day blocks plus 253 common warm-up bars. Fall back one block at a time to three India or twelve US. Report failures.",
+    "strategy": "Equal sector budgets. Every 63 sessions tilt 65/35 to higher average 126/252 momentum excluding final 21 sessions divided by 63-day downside RMS floored at 0.5%. Every 21 sessions cap at 18% projected annual volatility using trailing 63 sessions and 65% exposure when fewer than 40% are above or at MA200. No risk scaling in Selection.",
+    "execution": "100000 local units, whole adjusted shares, zero cash yield. Prior close sizes, next open or next close, sell first, ignore changes below 1.5% NAV after initial purchase, 5 sessions to fill, 1% or 0.25% of trailing 20-day median volume per day. Equal starting budgets for passive stock basket and full ETF, bought at first execution print with fees within budget and no volume cap. Daily close drawdown including initial cash and estimated terminal sale.",
+    "costs": "Indian delivery, zero brokerage, STT by security type, exchange, GST, SEBI, IPFT, stamp and DP debit. US proxy USD 1 per order. Both include 10bp plus 15bp times square root of order participation divided by 1%, per side. Stress scales all. No personal taxes or FX.",
+    "gate": "Require all four panels and all five settings. Positive net return, strictly higher net return and strictly lower peak-to-trough drawdown than each passive alternative over full sample. At each 63/126/252 nonoverlapping reset horizon require >=60% return wins and >=50% joint wins against each separately. No protected terminal capacity breaches. Selection is diagnostic.",
+    "limits": "New stock histories selected retrospectively from current names. Survivor bias, shared dates, adjusted shares, correlated blocks and reused NIFTYBEES benchmark. Historical holdouts only. No paper or broker writes."
+  }
+}

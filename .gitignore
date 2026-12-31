@@ -1,0 +1,52 @@
+# Local runtimes, editors and logs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.part
+*.bak
+
+# Credentials, local service configuration and keys
+.env
+.env.*
+.streamlit/*
+!.streamlit/config.toml
+secrets.toml
+secrets*.json
+credentials*.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.token
+*.kdbx
+
+# Local databases, positions, observations and provider archives
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+database/*
+!database/*.py
+data/*
+!data/*.py
+*.zip
+*.gz
+
+# New reports require a deliberate review before being added.
+# Archive copies already tracked remain under version control.
+reports/*
+!reports/*.md
+reports/portfolio-*
+reports/strategy-lab-*

@@ -1,0 +1,3078 @@
+{
+  "plan": "f328600c6d4c591b404d61ceeca3eccc60c09ffd6c62052e614226a5c3acde98",
+  "sources": "e211b9fb76e69e8ad934285d8d6d015e106506f1a61376927b0e0f44301c322b",
+  "evaluator": "ede9164e8ef7a397e6d9259a43a45c7e7f9cdd12ebc41b156a0ac828096e0140",
+  "panels": {
+    "New": {
+      "start": 2019,
+      "end": 2025,
+      "missing": [],
+      "calendar": 1729,
+      "fund_quality": {
+        "SBINIFTY50.NS": [
+          0.9982648930017352,
+          838,
+          0.08749169520205824
+        ]
+      },
+      "fund": "SBINIFTY50.NS",
+      "eligible": 56,
+      "basket": {
+        "JISLJALEQS.NS": "Industrial Products",
+        "RENUKA.NS": "Consumer Non Durables",
+        "SUZLON.NS": "Industrial Capital Goods",
+        "IFCI.NS": "Finance",
+        "IDBI.NS": "Banks",
+        "BAJAJHIND.NS": "Diversified",
+        "RPOWER.NS": "Power",
+        "TBZ.NS": "Diversified",
+        "KAKATCEM.NS": "Diversified",
+        "HCC.NS": "Construction",
+        "SAKHTISUG.NS": "Diversified",
+        "AKSHOPTFBR.NS": "Diversified",
+        "MUKTAARTS.NS": "Diversified",
+        "LOVABLE.NS": "Diversified",
+        "HTMEDIA.NS": "Media, Entertainment & Publication",
+        "LUMAXIND.NS": "Diversified",
+        "NOIDATOLL.NS": "Diversified",
+        "SURYALAXMI.NS": "Diversified",
+        "MUNJALAU.NS": "Diversified",
+        "BALAJITELE.NS": "Services",
+        "MUNJALSHOW.NS": "Diversified",
+        "VINYLINDIA.NS": "Diversified",
+        "TREEHOUSE.NS": "Diversified",
+        "TVSSRICHAK.NS": "Diversified",
+        "NAHARSPING.NS": "Diversified",
+        "INDORAMA.NS": "Diversified",
+        "ENIL.NS": "Media, Entertainment & Publication",
+        "DICIND.NS": "Diversified",
+        "KOTHARIPRO.NS": "Diversified",
+        "SUMMITSEC.NS": "Financial Services",
+        "MPSLTD.NS": "Diversified",
+        "AUTOIND.NS": "Diversified"
+      },
+      "omitted": [
+        "2024-11-01",
+        "2025-10-24",
+        "2025-12-19"
+      ],
+      "sessions": 1726,
+      "windows": {
+        "Full": {
+          "first": "2019-01-01",
+          "last": "2025-12-31",
+          "sessions": 1726,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.933565035661909,
+                "drawdown": 0.16622544046300358,
+                "trades": 57,
+                "fees": 1445.3912330109592,
+                "turnover": 10.097152261430315,
+                "blocked": 1,
+                "buys": 21,
+                "stops": 18,
+                "core": 0.6627430710780413,
+                "stocks": 0.01966155163559504
+              },
+              "Hold ETF": {
+                "net": 0.7497365195441159,
+                "drawdown": 0.1738083438410848,
+                "trades": 2,
+                "fees": 114.79505025102986,
+                "turnover": 1.6959587941135303,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.5870325850673203,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.9643077570702872,
+                "drawdown": 0.6226003224911226,
+                "trades": 64,
+                "fees": 932.8142423339943,
+                "turnover": 2.7863942939019872,
+                "blocked": 5,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.917686902087611
+              },
+              "Hold 70/30": {
+                "net": 1.0000035664175377,
+                "drawdown": 0.305447339793366,
+                "trades": 62,
+                "fees": 697.5888232374003,
+                "turnover": 2.4682564797983306,
+                "blocked": 2,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.5467192726433283,
+                "stocks": 0.24966707669098132
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.882421809882826,
+                "drawdown": 0.1670376195800034,
+                "trades": 54,
+                "fees": 2700.9733126536667,
+                "turnover": 9.574825892123735,
+                "blocked": 1,
+                "buys": 19,
+                "stops": 17,
+                "core": 0.6631099699578286,
+                "stocks": 0.017517711155926582
+              },
+              "Hold ETF": {
+                "net": 0.7485885690416054,
+                "drawdown": 0.17386104364394006,
+                "trades": 2,
+                "fees": 229.59010050205973,
+                "turnover": 1.6959587941135303,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.5871782678663767,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.9545891361854866,
+                "drawdown": 0.6232362160283313,
+                "trades": 64,
+                "fees": 1865.2605979534835,
+                "turnover": 2.7852350512767505,
+                "blocked": 5,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9185778299619606
+              },
+              "Hold 70/30": {
+                "net": 0.9928027747478481,
+                "drawdown": 0.3050746701158604,
+                "trades": 62,
+                "fees": 1394.6438724323962,
+                "turnover": 2.4665905210248975,
+                "blocked": 2,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.5469476621599343,
+                "stocks": 0.2493915114850652
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2019": {
+          "first": "2019-01-01",
+          "last": "2019-12-31",
+          "sessions": 243,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.06653233488122434,
+                "drawdown": 0.07570288338606357,
+                "trades": 5,
+                "fees": 157.62698298303783,
+                "turnover": 2.06374211489691,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.67825188938496,
+                "stocks": 0.0
+              },
+              "Hold ETF": {
+                "net": 0.06372675038768594,
+                "drawdown": 0.05306378508032872,
+                "trades": 2,
+                "fees": 77.22344294480143,
+                "turnover": 1.0095733088840382,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.4845951244511388,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.3536339060462018,
+                "drawdown": 0.3851430973681972,
+                "trades": 64,
+                "fees": 729.9495264274111,
+                "turnover": 1.4664239836264326,
+                "blocked": 5,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8758659592125471
+              },
+              "Hold 70/30": {
+                "net": -0.04314911197219273,
+                "drawdown": 0.12849699704514161,
+                "trades": 62,
+                "fees": 605.0438458289323,
+                "turnover": 1.4241783516345161,
+                "blocked": 2,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.5174088324952408,
+                "stocks": 0.20047285832744682
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.06492776644092779,
+                "drawdown": 0.07614951597101671,
+                "trades": 5,
+                "fees": 314.9554467006973,
+                "turnover": 2.061321178851397,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.6783661756245545,
+                "stocks": 0.0
+              },
+              "Hold ETF": {
+                "net": 0.06295451595823764,
+                "drawdown": 0.05308013623372443,
+                "trades": 2,
+                "fees": 154.44688588960287,
+                "turnover": 1.0095733088840382,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.48474843454537053,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.36069859465740683,
+                "drawdown": 0.3854924921648024,
+                "trades": 64,
+                "fees": 1459.723957435154,
+                "turnover": 1.4658919540286734,
+                "blocked": 5,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8771421137653226
+              },
+              "Hold 70/30": {
+                "net": -0.048575458508245184,
+                "drawdown": 0.1281768000879635,
+                "trades": 62,
+                "fees": 1209.8156844652942,
+                "turnover": 1.4233640058891324,
+                "blocked": 2,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.517627710695682,
+                "stocks": 0.20017682513221519
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          }
+        },
+        "2020": {
+          "first": "2020-01-01",
+          "last": "2020-12-31",
+          "sessions": 251,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.1309782277795768,
+                "drawdown": 0.1631057368729718,
+                "trades": 5,
+                "fees": 159.15266553916877,
+                "turnover": 2.0957659881977064,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.5956918008175869,
+                "stocks": 0.0
+              },
+              "Hold ETF": {
+                "net": 0.12242775736152045,
+                "drawdown": 0.2797564248027664,
+                "trades": 2,
+                "fees": 122.79662638096984,
+                "turnover": 1.7543819625318964,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.7972174450109802,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.28472773363441717,
+                "drawdown": 0.45777346624193627,
+                "trades": 64,
+                "fees": 808.5078558401098,
+                "turnover": 1.983573404113868,
+                "blocked": 9,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8330185852806887
+              },
+              "Hold 70/30": {
+                "net": 0.20009302257441353,
+                "drawdown": 0.37717344099738903,
+                "trades": 62,
+                "fees": 669.0709761389488,
+                "turnover": 2.137494614183667,
+                "blocked": 2,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.6850380013074563,
+                "stocks": 0.27430648364322435
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.12938670112418516,
+                "drawdown": 0.1634825756916276,
+                "trades": 5,
+                "fees": 318.30533107833753,
+                "turnover": 2.0957659881977064,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.5961998002436166,
+                "stocks": 0.0
+              },
+              "Hold ETF": {
+                "net": 0.12119979109771073,
+                "drawdown": 0.27991162942768244,
+                "trades": 2,
+                "fees": 245.59325276193968,
+                "turnover": 1.7543819625318964,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.7977010031704309,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.27621518985306825,
+                "drawdown": 0.4579607984541708,
+                "trades": 64,
+                "fees": 1616.3705083693142,
+                "turnover": 1.9815523724868682,
+                "blocked": 8,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8334529884944425
+              },
+              "Hold 70/30": {
+                "net": 0.19321319027408612,
+                "drawdown": 0.37710796091454857,
+                "trades": 62,
+                "fees": 1337.607263475558,
+                "turnover": 2.1358274950467093,
+                "blocked": 2,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.6856984812804755,
+                "stocks": 0.2738191461740046
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2021": {
+          "first": "2021-01-01",
+          "last": "2021-12-31",
+          "sessions": 248,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.10976469569386182,
+                "drawdown": 0.07875530641885886,
+                "trades": 9,
+                "fees": 235.75710016183288,
+                "turnover": 1.9965612418302219,
+                "blocked": 0,
+                "buys": 3,
+                "stops": 2,
+                "core": 0.7222996892764221,
+                "stocks": 0.019516040332839504
+              },
+              "Hold ETF": {
+                "net": 0.15101222247091295,
+                "drawdown": 0.10500447917908584,
+                "trades": 2,
+                "fees": 147.01624474409633,
+                "turnover": 2.1499100784605525,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9953996124041596,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.7281452502037655,
+                "drawdown": 0.18989751288430168,
+                "trades": 64,
+                "fees": 914.7131370723806,
+                "turnover": 2.6630609020406233,
+                "blocked": 0,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9689421291883178
+              },
+              "Hold 70/30": {
+                "net": 0.3164316638849076,
+                "drawdown": 0.08593015959262873,
+                "trades": 62,
+                "fees": 686.6273122854515,
+                "turnover": 2.251947761787556,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.6455431087604241,
+                "stocks": 0.31980489637211745
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.1074047207418034,
+                "drawdown": 0.07887399049325539,
+                "trades": 9,
+                "fees": 471.2814056788611,
+                "turnover": 1.995839151477213,
+                "blocked": 0,
+                "buys": 3,
+                "stops": 2,
+                "core": 0.7230128990773764,
+                "stocks": 0.019505664975153908
+              },
+              "Hold ETF": {
+                "net": 0.14931116809739575,
+                "drawdown": 0.1049316565756594,
+                "trades": 2,
+                "fees": 293.62670753212456,
+                "turnover": 2.146597428108533,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9945890235834784,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.7180056627164482,
+                "drawdown": 0.18985712129809484,
+                "trades": 64,
+                "fees": 1828.1950935263274,
+                "turnover": 2.6591960751605446,
+                "blocked": 0,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9690431306117648
+              },
+              "Hold 70/30": {
+                "net": 0.309431779973679,
+                "drawdown": 0.0859629022270677,
+                "trades": 62,
+                "fees": 1373.1519539996002,
+                "turnover": 2.251623083638333,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.6461080833354463,
+                "stocks": 0.3199480716195286
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2022": {
+          "first": "2022-01-03",
+          "last": "2022-12-30",
+          "sessions": 248,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": -0.007106518812487805,
+                "drawdown": 0.1344235958225376,
+                "trades": 10,
+                "fees": 268.8250743935859,
+                "turnover": 2.7307026525770293,
+                "blocked": 0,
+                "buys": 2,
+                "stops": 1,
+                "core": 0.5947650384662198,
+                "stocks": 0.00911459190957858
+              },
+              "Hold ETF": {
+                "net": 0.04088077404498347,
+                "drawdown": 0.15613443328405863,
+                "trades": 2,
+                "fees": 141.01988554069771,
+                "turnover": 2.0402909729003906,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9956502143203658,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.09848692461517716,
+                "drawdown": 0.24678031054745286,
+                "trades": 64,
+                "fees": 816.0354351300563,
+                "turnover": 2.021534292154738,
+                "blocked": 0,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9556774059363831
+              },
+              "Hold 70/30": {
+                "net": 0.04930560038936593,
+                "drawdown": 0.17727911992461443,
+                "trades": 62,
+                "fees": 651.2268830323161,
+                "turnover": 1.9722605298281624,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.689925005102809,
+                "stocks": 0.26497494810799505
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": -0.02932654016877989,
+                "drawdown": 0.12842078061317708,
+                "trades": 6,
+                "fees": 399.97408523736783,
+                "turnover": 2.4907531640625,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.5973993325587993,
+                "stocks": 0.0
+              },
+              "Hold ETF": {
+                "net": 0.03939890424328918,
+                "drawdown": 0.15596651724757016,
+                "trades": 2,
+                "fees": 281.5868705929604,
+                "turnover": 2.0366147729492186,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9945181281772969,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.09004396304754181,
+                "drawdown": 0.24705365420998981,
+                "trades": 64,
+                "fees": 1631.4064801229565,
+                "turnover": 2.019460543241927,
+                "blocked": 0,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9563193830608734
+              },
+              "Hold 70/30": {
+                "net": 0.04276093338309317,
+                "drawdown": 0.17735162119844816,
+                "trades": 62,
+                "fees": 1302.143584422496,
+                "turnover": 1.9712970298243477,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.6905669992686126,
+                "stocks": 0.2647506209084261
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2023": {
+          "first": "2023-01-02",
+          "last": "2023-12-29",
+          "sessions": 245,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.1748420859531139,
+                "drawdown": 0.06489543410288634,
+                "trades": 16,
+                "fees": 354.8868429483026,
+                "turnover": 2.4013951174540864,
+                "blocked": 0,
+                "buys": 7,
+                "stops": 7,
+                "core": 0.6937372736816501,
+                "stocks": 0.0582964973683511
+              },
+              "Hold ETF": {
+                "net": 0.20470327741564054,
+                "drawdown": 0.06926670682836966,
+                "trades": 2,
+                "fees": 149.99745374844372,
+                "turnover": 2.204288780517578,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.995659625668641,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.4323345065954187,
+                "drawdown": 0.22573756451834126,
+                "trades": 64,
+                "fees": 869.8560504062448,
+                "turnover": 2.3709857061701722,
+                "blocked": 0,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9641634898111788
+              },
+              "Hold 70/30": {
+                "net": 0.25824635505502047,
+                "drawdown": 0.11138656461628493,
+                "trades": 62,
+                "fees": 672.6745819905892,
+                "turnover": 2.1856349378366215,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.692906792901833,
+                "stocks": 0.26604912737866365
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.16379600618575374,
+                "drawdown": 0.06606257317586706,
+                "trades": 16,
+                "fees": 707.351676381851,
+                "turnover": 2.3935323122765393,
+                "blocked": 0,
+                "buys": 7,
+                "stops": 7,
+                "core": 0.6965562241688537,
+                "stocks": 0.05203253677420856
+              },
+              "Hold ETF": {
+                "net": 0.20282076509079117,
+                "drawdown": 0.06918425127272432,
+                "trades": 2,
+                "fees": 299.48867646775784,
+                "turnover": 2.2001453805541993,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.994516399555152,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.42345740374257446,
+                "drawdown": 0.2260380353299407,
+                "trades": 64,
+                "fees": 1739.516336453676,
+                "turnover": 2.370370206177802,
+                "blocked": 0,
+                "buys": 32,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9654561351507064
+              },
+              "Hold 70/30": {
+                "net": 0.25160004665509117,
+                "drawdown": 0.11123290146058407,
+                "trades": 62,
+                "fees": 1344.8554212205775,
+                "turnover": 2.1841074377984744,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.6934423486415717,
+                "stocks": 0.2655974968313097
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2024": {
+          "first": "2024-01-01",
+          "last": "2024-12-31",
+          "sessions": 245,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.09376163100550272,
+                "drawdown": 0.08306781965770405,
+                "trades": 16,
+                "fees": 350.6742571472599,
+                "turnover": 2.324274785639215,
+                "blocked": 0,
+                "buys": 7,
+                "stops": 6,
+                "core": 0.7057065716801172,
+                "stocks": 0.04297557437441017
+              },
+              "Hold ETF": {
+                "net": 0.1008143894827882,
+                "drawdown": 0.10573838346115105,
+                "trades": 2,
+                "fees": 144.16346871336185,
+                "turnover": 2.0980079650878904,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9945976682077274,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.15479972908019413,
+                "drawdown": 0.2245628150065161,
+                "trades": 62,
+                "fees": 799.3195848237617,
+                "turnover": 2.015632476530308,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9325891935519748
+              },
+              "Hold 70/30": {
+                "net": 0.10111657720344414,
+                "drawdown": 0.11670335844845159,
+                "trades": 58,
+                "fees": 620.6732845115404,
+                "turnover": 2.001379978773615,
+                "blocked": 0,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.6904315486323906,
+                "stocks": 0.258066548480983
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.0902548884340304,
+                "drawdown": 0.0835019816727397,
+                "trades": 16,
+                "fees": 701.3485142945198,
+                "turnover": 2.324274785639215,
+                "blocked": 0,
+                "buys": 7,
+                "stops": 6,
+                "core": 0.7069420196512015,
+                "stocks": 0.04303926589569638
+              },
+              "Hold ETF": {
+                "net": 0.09937275479565466,
+                "drawdown": 0.10579805661345054,
+                "trades": 2,
+                "fees": 288.3269374267237,
+                "turnover": 2.0980079650878904,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9952273130950987,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.1464515913307265,
+                "drawdown": 0.2246810630961189,
+                "trades": 62,
+                "fees": 1597.78989731199,
+                "turnover": 2.0129819537116567,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9328483505609285
+              },
+              "Hold 70/30": {
+                "net": 0.09490984435832894,
+                "drawdown": 0.11678925131413753,
+                "trades": 58,
+                "fees": 1241.3465690230807,
+                "turnover": 2.001379978773615,
+                "blocked": 0,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.6910000903359534,
+                "stocks": 0.2582788552266358
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2025": {
+          "first": "2025-01-01",
+          "last": "2025-12-31",
+          "sessions": 246,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.054397977051938495,
+                "drawdown": 0.033225055152398375,
+                "trades": 7,
+                "fees": 173.16492102194363,
+                "turnover": 1.6855234382682924,
+                "blocked": 0,
+                "buys": 2,
+                "stops": 2,
+                "core": 0.5946272621098944,
+                "stocks": 0.0069358231941056316
+              },
+              "Hold ETF": {
+                "net": 0.11545772349584871,
+                "drawdown": 0.08240897221626742,
+                "trades": 2,
+                "fees": 144.9288680665035,
+                "turnover": 2.112066646270752,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9942764904442908,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.1809635401635873,
+                "drawdown": 0.27435328002013193,
+                "trades": 62,
+                "fees": 740.6452086509471,
+                "turnover": 1.6359871470618341,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8890476798107387
+              },
+              "Hold 70/30": {
+                "net": 0.016801859842817457,
+                "drawdown": 0.13231958191381887,
+                "trades": 58,
+                "fees": 605.6324624499891,
+                "turnover": 1.909200586837767,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.7327580700189948,
+                "stocks": 0.20682977466586497
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.052666327841718985,
+                "drawdown": 0.033234067520273025,
+                "trades": 7,
+                "fees": 346.32984204388725,
+                "turnover": 1.6855234382682924,
+                "blocked": 0,
+                "buys": 2,
+                "stops": 2,
+                "core": 0.5950893490750171,
+                "stocks": 0.006941166932603634
+              },
+              "Hold ETF": {
+                "net": 0.11400843481518375,
+                "drawdown": 0.08246443873483456,
+                "trades": 2,
+                "fees": 289.857736133007,
+                "turnover": 2.112066646270752,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9949316600778654,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.18804168953123157,
+                "drawdown": 0.27441457916044776,
+                "trades": 62,
+                "fees": 1480.7401461020172,
+                "turnover": 1.6342959470534417,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8894765202131614
+              },
+              "Hold 70/30": {
+                "net": 0.010745535218317226,
+                "drawdown": 0.13243581752539713,
+                "trades": 58,
+                "fees": 1211.2649248999783,
+                "turnover": 1.909200586837767,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.733421324300783,
+                "stocks": 0.20701700072467
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          }
+        }
+      }
+    },
+    "Later": {
+      "start": 2017,
+      "end": 2021,
+      "missing": [],
+      "calendar": 1236,
+      "fund_quality": {
+        "SBINIFTY50.NS": [
+          1.0,
+          344,
+          0.08749169520205824
+        ]
+      },
+      "fund": "SBINIFTY50.NS",
+      "eligible": 69,
+      "basket": {
+        "DELTACORP.NS": "Hotels, Resorts And Other Recreational Activities",
+        "RIIL.NS": "Diversified",
+        "GMDCLTD.NS": "Minerals/Mining",
+        "CHENNPETRO.NS": "Petroleum Products",
+        "JAICORPLTD.NS": "Industrial Products",
+        "NIITLTD.NS": "Services",
+        "KITEX.NS": "Diversified",
+        "GHCL.NS": "Chemicals",
+        "MANINFRA.NS": "Diversified",
+        "ANANTRAJ.NS": "Realty",
+        "RCF.NS": "Fertilisers",
+        "GPPL.NS": "Transportation",
+        "ZEEMEDIA.NS": "Media, Entertainment & Publication",
+        "HFCL.NS": "Telecom - Equipment & Accessories",
+        "BAJAJHLDNG.NS": "Finance",
+        "PGHH.NS": "Consumer Non Durables",
+        "BOMDYEING.NS": "Textiles - Synthetic",
+        "CRISIL.NS": "Finance",
+        "RICOAUTO.NS": "Diversified",
+        "MBLINFRA.NS": "Diversified",
+        "PATELENG.NS": "Diversified",
+        "MIRZAINT.NS": "Diversified",
+        "BLKASHYAP.NS": "Construction",
+        "JSWHL.NS": "Diversified",
+        "BANCOINDIA.NS": "Diversified",
+        "MRPL.NS": "Petroleum Products",
+        "MHRIL.NS": "Hotels, Resorts And Other Recreational Activities",
+        "TRIGYN.NS": "Information Technology",
+        "VTL.NS": "Textiles - Cotton",
+        "RAMKY.NS": "Construction",
+        "PFS.NS": "Financial Services",
+        "PHOENIXLTD.NS": "Construction"
+      },
+      "omitted": [],
+      "sessions": 1236,
+      "windows": {
+        "Full": {
+          "first": "2017-01-02",
+          "last": "2021-12-31",
+          "sessions": 1236,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.4835527442139975,
+                "drawdown": 0.1943579813754278,
+                "trades": 169,
+                "fees": 2843.4713499203126,
+                "turnover": 12.568147798764802,
+                "blocked": 16,
+                "buys": 72,
+                "stops": 57,
+                "core": 0.5650847679220368,
+                "stocks": 0.08608277581330318
+              },
+              "Hold ETF": {
+                "net": 0.02240722899277947,
+                "drawdown": 0.00968143968256685,
+                "trades": 2,
+                "fees": 18.824566378397414,
+                "turnover": 0.05899932758953023,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.026796742908564302,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.9472085686034046,
+                "drawdown": 0.7252210276026241,
+                "trades": 62,
+                "fees": 920.178354433598,
+                "turnover": 2.802357399088222,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9298455697976408
+              },
+              "Hold 70/30": {
+                "net": 0.2697772119592956,
+                "drawdown": 0.30908810992037916,
+                "trades": 58,
+                "fees": 567.9719162904523,
+                "turnover": 0.8127484427562787,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.025727453399908302,
+                "stocks": 0.2742822856108927
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.4638938511195454,
+                "drawdown": 0.1953532183079585,
+                "trades": 159,
+                "fees": 5326.845477059464,
+                "turnover": 11.899775915506387,
+                "blocked": 16,
+                "buys": 67,
+                "stops": 52,
+                "core": 0.5658989646524489,
+                "stocks": 0.08308288866109924
+              },
+              "Hold ETF": {
+                "net": 0.022218983328995634,
+                "drawdown": 0.00968155959080319,
+                "trades": 2,
+                "fees": 37.64913275679483,
+                "turnover": 0.05899932758953023,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.026797074897295298,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.9369866704421388,
+                "drawdown": 0.7250627236119856,
+                "trades": 62,
+                "fees": 1838.972704564797,
+                "turnover": 2.7980173164251774,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9296578581781512
+              },
+              "Hold 70/30": {
+                "net": 0.2634903999516842,
+                "drawdown": 0.3078619091303224,
+                "trades": 58,
+                "fees": 1135.4542159140658,
+                "turnover": 0.811201522771072,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.025752622093958077,
+                "stocks": 0.2735252207441538
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          }
+        },
+        "2017": {
+          "first": "2017-01-02",
+          "last": "2017-12-29",
+          "sessions": 248,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.04375063530654222,
+                "drawdown": 0.043915572615914944,
+                "trades": 67,
+                "fees": 978.1070892756417,
+                "turnover": 4.208392534785298,
+                "blocked": 14,
+                "buys": 26,
+                "stops": 19,
+                "core": 0.2666459473945416,
+                "stocks": 0.16458034205123967
+              },
+              "Hold ETF": {
+                "net": 0.005219601048240818,
+                "drawdown": 0.0008775999686408964,
+                "trades": 2,
+                "fees": 17.88322875218278,
+                "turnover": 0.04180228626872945,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.02130134190703363,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.7233330843435157,
+                "drawdown": 0.09217183488700142,
+                "trades": 62,
+                "fees": 885.7182278712155,
+                "turnover": 2.578137313562709,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9373765257774632
+              },
+              "Hold 70/30": {
+                "net": 0.21103528616072187,
+                "drawdown": 0.03451276773273304,
+                "trades": 58,
+                "fees": 560.6343161704013,
+                "turnover": 0.7539331409565045,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.019582958855389486,
+                "stocks": 0.30737389282506444
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.03337343345220023,
+                "drawdown": 0.04805768775850405,
+                "trades": 67,
+                "fees": 1952.231286167206,
+                "turnover": 4.196012257258526,
+                "blocked": 14,
+                "buys": 26,
+                "stops": 19,
+                "core": 0.2683668065552199,
+                "stocks": 0.16399046691904895
+              },
+              "Hold ETF": {
+                "net": 0.005040768760719017,
+                "drawdown": 0.0008776109016532807,
+                "trades": 2,
+                "fees": 35.76645750436556,
+                "turnover": 0.04180228626872945,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.021301607585621333,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.7130206500526468,
+                "drawdown": 0.09221249952341515,
+                "trades": 62,
+                "fees": 1769.918287520392,
+                "turnover": 2.573360751865241,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9371897380579381
+              },
+              "Hold 70/30": {
+                "net": 0.20323876474783953,
+                "drawdown": 0.03435121485807002,
+                "trades": 58,
+                "fees": 1120.2909102029407,
+                "turnover": 0.7507982545101163,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.019602247979002126,
+                "stocks": 0.30668256134786687
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2018": {
+          "first": "2018-01-01",
+          "last": "2018-12-31",
+          "sessions": 246,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": -0.004054865332768998,
+                "drawdown": 0.09709687260388689,
+                "trades": 31,
+                "fees": 473.1746913416856,
+                "turnover": 2.527130377670093,
+                "blocked": 7,
+                "buys": 11,
+                "stops": 9,
+                "core": 0.4917380204564725,
+                "stocks": 0.06444258056147521
+              },
+              "Hold ETF": {
+                "net": 0.0023386293675442538,
+                "drawdown": 0.008629687559349453,
+                "trades": 2,
+                "fees": 22.224266749185716,
+                "turnover": 0.11178711319445603,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.055815706052547646,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.32057044254660005,
+                "drawdown": 0.41012095521890524,
+                "trades": 62,
+                "fees": 721.0725977084527,
+                "turnover": 1.5080515547004667,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8846685052149238
+              },
+              "Hold 70/30": {
+                "net": -0.09278229265898952,
+                "drawdown": 0.1203386805202401,
+                "trades": 58,
+                "fees": 514.9175713358618,
+                "turnover": 0.49934666064680233,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.059267093072272875,
+                "stocks": 0.1912592219364305
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": -0.008839084241829664,
+                "drawdown": 0.09817151254257905,
+                "trades": 31,
+                "fees": 946.3436319269551,
+                "turnover": 2.527077848166885,
+                "blocked": 7,
+                "buys": 11,
+                "stops": 9,
+                "core": 0.49312858651984554,
+                "stocks": 0.06456878662204721
+              },
+              "Hold ETF": {
+                "net": 0.0021163867000524306,
+                "drawdown": 0.008630009414555162,
+                "trades": 2,
+                "fees": 44.44853349837143,
+                "turnover": 0.11178711319445603,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.05581779857626973,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.32740212836190596,
+                "drawdown": 0.4103362600693674,
+                "trades": 62,
+                "fees": 1441.767742507503,
+                "turnover": 1.5068987021880513,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8854664885669545
+              },
+              "Hold 70/30": {
+                "net": -0.09793146837234712,
+                "drawdown": 0.12039097124865217,
+                "trades": 58,
+                "fees": 1029.8351426717236,
+                "turnover": 0.49934666064680233,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.05929482951136891,
+                "stocks": 0.1913482367080801
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2019": {
+          "first": "2019-01-01",
+          "last": "2019-12-31",
+          "sessions": 243,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.0329282321760338,
+                "drawdown": 0.0983108024469812,
+                "trades": 27,
+                "fees": 515.5059896922448,
+                "turnover": 3.2208748258839663,
+                "blocked": 1,
+                "buys": 11,
+                "stops": 11,
+                "core": 0.6850534737512852,
+                "stocks": 0.04673664989460856
+              },
+              "Hold ETF": {
+                "net": 0.06372675038768594,
+                "drawdown": 0.05306378508032872,
+                "trades": 2,
+                "fees": 77.22344294480143,
+                "turnover": 1.0095733088840382,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.4845951244511388,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.2380672971990747,
+                "drawdown": 0.3097736054110378,
+                "trades": 62,
+                "fees": 742.6594529319422,
+                "turnover": 1.6458041794229898,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9234935111571082
+              },
+              "Hold 70/30": {
+                "net": -0.010504041241031548,
+                "drawdown": 0.11840009010794028,
+                "trades": 58,
+                "fees": 575.2181135950909,
+                "turnover": 1.430992030402703,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.5088728183063587,
+                "stocks": 0.20047558149442224
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.03318020886516848,
+                "drawdown": 0.09012209146205485,
+                "trades": 21,
+                "fees": 846.0466027639242,
+                "turnover": 2.93461815150684,
+                "blocked": 1,
+                "buys": 8,
+                "stops": 8,
+                "core": 0.6847597876896231,
+                "stocks": 0.03878095271799136
+              },
+              "Hold ETF": {
+                "net": 0.06295451595823764,
+                "drawdown": 0.05308013623372443,
+                "trades": 2,
+                "fees": 154.44688588960287,
+                "turnover": 1.0095733088840382,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.48474843454537053,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.24512481023136934,
+                "drawdown": 0.31079219871259567,
+                "trades": 62,
+                "fees": 1485.0294824149348,
+                "turnover": 1.6449238704468165,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9245321306736942
+              },
+              "Hold 70/30": {
+                "net": -0.016018127991379028,
+                "drawdown": 0.1182796266511662,
+                "trades": 58,
+                "fees": 1150.2455148833258,
+                "turnover": 1.4304117214265297,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.5091652978722451,
+                "stocks": 0.20035356069003643
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              }
+            },
+            "passed": false
+          }
+        },
+        "2020": {
+          "first": "2020-01-01",
+          "last": "2020-12-31",
+          "sessions": 251,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.1414676261147072,
+                "drawdown": 0.1626294890313218,
+                "trades": 19,
+                "fees": 397.61559621812364,
+                "turnover": 2.9108841605064915,
+                "blocked": 0,
+                "buys": 7,
+                "stops": 5,
+                "core": 0.5936037507214512,
+                "stocks": 0.03689086476143316
+              },
+              "Hold ETF": {
+                "net": 0.12242775736152045,
+                "drawdown": 0.2797564248027664,
+                "trades": 2,
+                "fees": 122.79662638096984,
+                "turnover": 1.7543819625318964,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.7972174450109802,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.23351936541099505,
+                "drawdown": 0.4770636211271041,
+                "trades": 62,
+                "fees": 805.212078057822,
+                "turnover": 2.055867742991624,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8928890941052517
+              },
+              "Hold 70/30": {
+                "net": 0.19374639317963815,
+                "drawdown": 0.37398826436423616,
+                "trades": 58,
+                "fees": 633.8012811725995,
+                "turnover": 2.1087164949066155,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.6953621666242072,
+                "stocks": 0.2512349935440589
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.1368900126976922,
+                "drawdown": 0.1634825756916276,
+                "trades": 17,
+                "fees": 725.8447251974792,
+                "turnover": 2.7892296632596536,
+                "blocked": 0,
+                "buys": 6,
+                "stops": 4,
+                "core": 0.5943124961465263,
+                "stocks": 0.03271260900476624
+              },
+              "Hold ETF": {
+                "net": 0.12119979109771073,
+                "drawdown": 0.27991162942768244,
+                "trades": 2,
+                "fees": 245.59325276193968,
+                "turnover": 1.7543819625318964,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.7977010031704309,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.22494485638860984,
+                "drawdown": 0.477204112055596,
+                "trades": 62,
+                "fees": 1609.4171896459575,
+                "turnover": 2.0527203092164568,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.8929638289154599
+              },
+              "Hold 70/30": {
+                "net": 0.18737537341852128,
+                "drawdown": 0.37379618024854033,
+                "trades": 58,
+                "fees": 1267.0423119985942,
+                "turnover": 2.10697741576084,
+                "blocked": 1,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.6960089406626243,
+                "stocks": 0.2506070792716109
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": true,
+                "joint": true
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2021": {
+          "first": "2021-01-01",
+          "last": "2021-12-31",
+          "sessions": 248,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.12371612541623045,
+                "drawdown": 0.09377153829182483,
+                "trades": 41,
+                "fees": 756.0148363920075,
+                "turnover": 3.7002627106403674,
+                "blocked": 1,
+                "buys": 19,
+                "stops": 15,
+                "core": 0.7047315892779684,
+                "stocks": 0.10868624453070068
+              },
+              "Hold ETF": {
+                "net": 0.15101222247091295,
+                "drawdown": 0.10500447917908584,
+                "trades": 2,
+                "fees": 147.01624474409633,
+                "turnover": 2.1499100784605525,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9953996124041596,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.8083086117120992,
+                "drawdown": 0.14188536382411188,
+                "trades": 60,
+                "fees": 878.5399369514779,
+                "turnover": 2.6327327341042377,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9268768517628599
+              },
+              "Hold 70/30": {
+                "net": 0.3290458562917282,
+                "drawdown": 0.08134349958947285,
+                "trades": 58,
+                "fees": 652.9617031691903,
+                "turnover": 2.2340070240444385,
+                "blocked": 0,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.6478022795037381,
+                "stocks": 0.3040732894709428
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.12298608502112818,
+                "drawdown": 0.09539364336941658,
+                "trades": 39,
+                "fees": 1447.195115066591,
+                "turnover": 3.5944493176047683,
+                "blocked": 1,
+                "buys": 18,
+                "stops": 14,
+                "core": 0.7040274052887365,
+                "stocks": 0.10513938245601609
+              },
+              "Hold ETF": {
+                "net": 0.14931116809739575,
+                "drawdown": 0.1049316565756594,
+                "trades": 2,
+                "fees": 293.62670753212456,
+                "turnover": 2.146597428108533,
+                "blocked": 0,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.9945890235834784,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.7980654281086599,
+                "drawdown": 0.14168288675598928,
+                "trades": 60,
+                "fees": 1755.1462602273916,
+                "turnover": 2.6266676119288372,
+                "blocked": 0,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9261826817378521
+              },
+              "Hold 70/30": {
+                "net": 0.3221749252616044,
+                "drawdown": 0.08121783433723573,
+                "trades": 58,
+                "fees": 1304.8489461302668,
+                "turnover": 2.230658753360284,
+                "blocked": 0,
+                "buys": 28,
+                "stops": 0,
+                "core": 0.6483798584978184,
+                "stocks": 0.3029257069147367
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        }
+      }
+    },
+    "Earlier": {
+      "start": 2014,
+      "end": 2018,
+      "missing": [],
+      "calendar": 1228,
+      "fund_quality": {
+        "SBINIFTY50.NS": [
+          0.6824104234527687,
+          0,
+          0.0627586575257455
+        ],
+        "NIFTY1.NS": [
+          1.0,
+          682,
+          0.045988304459851026
+        ]
+      },
+      "fund": "NIFTY1.NS",
+      "eligible": 70,
+      "basket": {
+        "NMDC.NS": "Minerals/Mining",
+        "RAYMOND.NS": "Textile Products",
+        "MRF.NS": "Auto Ancillaries",
+        "JPPOWER.NS": "Construction",
+        "SIEMENS.NS": "Industrial Capital Goods",
+        "CHAMBLFERT.NS": "Fertilisers",
+        "CESC.NS": "Power",
+        "JMFINANCIL.NS": "Finance",
+        "GODREJIND.NS": "Consumer Non Durables",
+        "SOUTHBANK.NS": "Banks",
+        "RELIGARE.NS": "Diversified",
+        "SUNDARMFIN.NS": "Finance",
+        "ZYDUSWELL.NS": "Consumer Non Durables",
+        "INDHOTEL.NS": "Hotels, Resorts And Other Recreational Activities",
+        "STCINDIA.NS": "Diversified",
+        "GSFC.NS": "Fertilisers",
+        "HINDCOPPER.NS": "Non - Ferrous Metals",
+        "MOTILALOFS.NS": "Finance",
+        "OBEROIRLTY.NS": "Construction",
+        "RALLIS.NS": "Pesticides",
+        "CENTRALBK.NS": "Banks",
+        "BGRENERGY.NS": "Diversified",
+        "COROMANDEL.NS": "Fertilisers",
+        "APTECHT.NS": "Information Technology",
+        "FDC.NS": "Construction",
+        "VIPIND.NS": "Consumer Durables",
+        "FORTIS.NS": "Healthcare Services",
+        "KEC.NS": "Construction Project",
+        "WELCORP.NS": "Ferrous Metals",
+        "MTNL.NS": "Services",
+        "FINPIPE.NS": "Industrial Products",
+        "VENKEYS.NS": "Consumer Non Durables"
+      },
+      "omitted": [],
+      "sessions": 1228,
+      "windows": {
+        "Full": {
+          "first": "2014-01-01",
+          "last": "2018-12-31",
+          "sessions": 1228,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.3372994649743799,
+                "drawdown": 0.15487653669955792,
+                "trades": 198,
+                "fees": 3737.679573281418,
+                "turnover": 15.830645916431386,
+                "blocked": 6,
+                "buys": 92,
+                "stops": 79,
+                "core": 0.5789729847531153,
+                "stocks": 0.1109678518396924
+              },
+              "Hold ETF": {
+                "net": 0.016046967817983315,
+                "drawdown": 0.006583748719632299,
+                "trades": 2,
+                "fees": 18.8964078204154,
+                "turnover": 0.059441268726371184,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.029954518004561323,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 1.4427325981882522,
+                "drawdown": 0.3498252372574012,
+                "trades": 62,
+                "fees": 1005.1494627194222,
+                "turnover": 3.3525872514791013,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9700859972853467
+              },
+              "Hold 70/30": {
+                "net": 0.43786405408702245,
+                "drawdown": 0.19745119602767625,
+                "trades": 64,
+                "fees": 649.3648442893724,
+                "turnover": 1.0403317389364157,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.02398570202374675,
+                "stocks": 0.40707651872548845
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.2914807697745776,
+                "drawdown": 0.15720912728570324,
+                "trades": 196,
+                "fees": 7288.94519971427,
+                "turnover": 15.305761282849481,
+                "blocked": 6,
+                "buys": 91,
+                "stops": 79,
+                "core": 0.5802151655688518,
+                "stocks": 0.10918177340358218
+              },
+              "Hold ETF": {
+                "net": 0.01585800373977908,
+                "drawdown": 0.006583845630945717,
+                "trades": 2,
+                "fees": 37.7928156408308,
+                "turnover": 0.059441268726371184,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.029954958780864283,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 1.4328624457831816,
+                "drawdown": 0.34991876587039883,
+                "trades": 62,
+                "fees": 2010.0365952771435,
+                "turnover": 3.35178217115513,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9707228677869353
+              },
+              "Hold 70/30": {
+                "net": 0.43045149912802483,
+                "drawdown": 0.19754695086616125,
+                "trades": 64,
+                "fees": 1298.2572481497557,
+                "turnover": 1.0388234774617895,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.024002338160772952,
+                "stocks": 0.40683169396854396
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2014": {
+          "first": "2014-01-01",
+          "last": "2014-12-31",
+          "sessions": 242,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.18461209089503705,
+                "drawdown": 0.052826183908293634,
+                "trades": 54,
+                "fees": 933.0347241585059,
+                "turnover": 4.428521847254003,
+                "blocked": 6,
+                "buys": 23,
+                "stops": 19,
+                "core": 0.4596424578481831,
+                "stocks": 0.11553034731417834
+              },
+              "Hold ETF": {
+                "net": 0.006364309727215245,
+                "drawdown": 0.0017518120381693203,
+                "trades": 2,
+                "fees": 18.366104836663208,
+                "turnover": 0.04975330760576571,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.02476768085611483,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.4093792887603962,
+                "drawdown": 0.13795105799972007,
+                "trades": 62,
+                "fees": 846.0901269271969,
+                "turnover": 2.317643348693323,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9558681092274223
+              },
+              "Hold 70/30": {
+                "net": 0.12287564937809825,
+                "drawdown": 0.052685499184761175,
+                "trades": 64,
+                "fees": 601.8402279109879,
+                "turnover": 0.7248680880637083,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0230795530316131,
+                "stocks": 0.32027079834577177
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.15414678230565104,
+                "drawdown": 0.0532107880138073,
+                "trades": 54,
+                "fees": 1844.0439930643001,
+                "turnover": 4.341261498386599,
+                "blocked": 6,
+                "buys": 23,
+                "stops": 19,
+                "core": 0.46180537605953664,
+                "stocks": 0.11163424790030448
+              },
+              "Hold ETF": {
+                "net": 0.00618064867884871,
+                "drawdown": 0.0017518378626721898,
+                "trades": 2,
+                "fees": 36.732209673326416,
+                "turnover": 0.04975330760576571,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.024768047379688445,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.40090910470673213,
+                "drawdown": 0.13803416674005786,
+                "trades": 62,
+                "fees": 1691.8591491577163,
+                "turnover": 2.3166470556174863,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9567292931234433
+              },
+              "Hold 70/30": {
+                "net": 0.11669447541352485,
+                "drawdown": 0.05266345346361723,
+                "trades": 64,
+                "fees": 1203.4411509813494,
+                "turnover": 0.7241182927756055,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.023091833384316158,
+                "stocks": 0.3200896337458082
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2015": {
+          "first": "2015-01-01",
+          "last": "2015-12-31",
+          "sessions": 246,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": -0.022252067108381013,
+                "drawdown": 0.12544292443620209,
+                "trades": 24,
+                "fees": 455.4917136042171,
+                "turnover": 2.5324262884650097,
+                "blocked": 1,
+                "buys": 10,
+                "stops": 9,
+                "core": 0.5260622281646893,
+                "stocks": 0.07565701403037553
+              },
+              "Hold ETF": {
+                "net": -0.012195502833365457,
+                "drawdown": 0.059479490302712046,
+                "trades": 2,
+                "fees": 62.05028333653752,
+                "turnover": 0.7551993028259277,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.38355358296700737,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.009426899642082098,
+                "drawdown": 0.17642909577239163,
+                "trades": 62,
+                "fees": 781.0704865851935,
+                "turnover": 1.8956354358820806,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9365403666223219
+              },
+              "Hold 70/30": {
+                "net": -0.012664322003441919,
+                "drawdown": 0.10015406449361464,
+                "trades": 62,
+                "fees": 606.0574609575194,
+                "turnover": 1.2751845126030648,
+                "blocked": 1,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.38443066785986557,
+                "stocks": 0.2544936586656269
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": -0.026751142165693853,
+                "drawdown": 0.1276172125278191,
+                "trades": 24,
+                "fees": 910.3405378256764,
+                "turnover": 2.53044238269314,
+                "blocked": 1,
+                "buys": 10,
+                "stops": 9,
+                "core": 0.5267217218171761,
+                "stocks": 0.07562848724118054
+              },
+              "Hold ETF": {
+                "net": -0.01281600566673069,
+                "drawdown": 0.05949466914466184,
+                "trades": 2,
+                "fees": 124.10056667307504,
+                "turnover": 0.7551993028259277,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.3836544310041334,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.0012199092613123241,
+                "drawdown": 0.17629058703578004,
+                "trades": 62,
+                "fees": 1561.405432114394,
+                "turnover": 1.8933356962991355,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.93707187960135
+              },
+              "Hold 70/30": {
+                "net": -0.018724896613017017,
+                "drawdown": 0.10022096315257478,
+                "trades": 62,
+                "fees": 1212.1149219150388,
+                "turnover": 1.2751845126030648,
+                "blocked": 1,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.3846992500503774,
+                "stocks": 0.2546714614514174
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2016": {
+          "first": "2016-01-01",
+          "last": "2016-12-30",
+          "sessions": 246,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": -0.0017461074820559475,
+                "drawdown": 0.11689512355707732,
+                "trades": 38,
+                "fees": 679.8568412869664,
+                "turnover": 3.37044579426609,
+                "blocked": 2,
+                "buys": 16,
+                "stops": 10,
+                "core": 0.561212807943735,
+                "stocks": 0.10572400479102848
+              },
+              "Hold ETF": {
+                "net": 0.00315861926534744,
+                "drawdown": 0.015880430705212945,
+                "trades": 2,
+                "fees": 31.1079297274797,
+                "turnover": 0.2557686937713623,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.1275072776544705,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.13644483338273394,
+                "drawdown": 0.19225074663631958,
+                "trades": 62,
+                "fees": 800.7748247160553,
+                "turnover": 2.023798134784557,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9383149561058235
+              },
+              "Hold 70/30": {
+                "net": 0.03941013063025678,
+                "drawdown": 0.06835799145975663,
+                "trades": 62,
+                "fees": 579.5617272330594,
+                "turnover": 0.8050535179160084,
+                "blocked": 1,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.12646681546378827,
+                "stocks": 0.2576620571580432
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.006184588830504989,
+                "drawdown": 0.11909697685227527,
+                "trades": 36,
+                "fees": 1283.2475630128952,
+                "turnover": 3.2291702396449913,
+                "blocked": 2,
+                "buys": 15,
+                "stops": 10,
+                "core": 0.5572407368029791,
+                "stocks": 0.09938725466726181
+              },
+              "Hold ETF": {
+                "net": 0.002847539968072521,
+                "drawdown": 0.01588178677314167,
+                "trades": 2,
+                "fees": 62.2158594549594,
+                "turnover": 0.2557686937713623,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.1275183098395877,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.12839985067332593,
+                "drawdown": 0.19372606582297158,
+                "trades": 62,
+                "fees": 1601.3237431013795,
+                "turnover": 2.023095775411514,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9394547212011161
+              },
+              "Hold 70/30": {
+                "net": 0.03305070654063402,
+                "drawdown": 0.06854719845626966,
+                "trades": 62,
+                "fees": 1158.7076196448822,
+                "turnover": 0.8037374495732118,
+                "blocked": 1,
+                "buys": 30,
+                "stops": 0,
+                "core": 0.12655619526435768,
+                "stocks": 0.25728450661250757
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2017": {
+          "first": "2017-01-02",
+          "last": "2017-12-29",
+          "sessions": 248,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": 0.262141316889416,
+                "drawdown": 0.05348908753752213,
+                "trades": 57,
+                "fees": 1089.4191953151733,
+                "turnover": 5.072390216745181,
+                "blocked": 0,
+                "buys": 27,
+                "stops": 20,
+                "core": 0.6714787526836341,
+                "stocks": 0.19553946310683146
+              },
+              "Hold ETF": {
+                "net": 0.14061975642637692,
+                "drawdown": 0.023834513146059666,
+                "trades": 2,
+                "fees": 86.06547979883476,
+                "turnover": 1.1615123738098145,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.544690129599278,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.7363472543370024,
+                "drawdown": 0.09377083521126406,
+                "trades": 62,
+                "fees": 893.253369381332,
+                "turnover": 2.6254818275125493,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9529524014183653
+              },
+              "Hold 70/30": {
+                "net": 0.34182762163230596,
+                "drawdown": 0.04764229268119102,
+                "trades": 64,
+                "fees": 678.3620913064896,
+                "turnover": 1.8953149960105375,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.49771079217394526,
+                "stocks": 0.30755965312306754
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": 0.2498735232893412,
+                "drawdown": 0.05545112669245744,
+                "trades": 57,
+                "fees": 2169.625150679659,
+                "turnover": 5.043752369117776,
+                "blocked": 0,
+                "buys": 27,
+                "stops": 20,
+                "core": 0.6744455088806297,
+                "stocks": 0.19389015304948734
+              },
+              "Hold ETF": {
+                "net": 0.13975910162838856,
+                "drawdown": 0.023841850493095174,
+                "trades": 2,
+                "fees": 172.13095959766952,
+                "turnover": 1.1615123738098145,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.5448667422668376,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": 0.7268498681082491,
+                "drawdown": 0.09377821751818693,
+                "trades": 62,
+                "fees": 1785.8359225549102,
+                "turnover": 2.6233749236061437,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9534985811956344
+              },
+              "Hold 70/30": {
+                "net": 0.33504400071924145,
+                "drawdown": 0.047672844769772627,
+                "trades": 64,
+                "fees": 1356.7241826129791,
+                "turnover": 1.8953149960105375,
+                "blocked": 1,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.49804679674414487,
+                "stocks": 0.30776609989355597
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": false,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        },
+        "2018": {
+          "first": "2018-01-01",
+          "last": "2018-12-31",
+          "sessions": 246,
+          "1": {
+            "books": {
+              "Hybrid": {
+                "net": -0.03644092145552491,
+                "drawdown": 0.10980964282125982,
+                "trades": 45,
+                "fees": 791.523794353612,
+                "turnover": 3.5952119018278004,
+                "blocked": 1,
+                "buys": 20,
+                "stops": 19,
+                "core": 0.646500337899616,
+                "stocks": 0.0902893539986835
+              },
+              "Hold ETF": {
+                "net": 0.01646803363688809,
+                "drawdown": 0.058675539614303496,
+                "trades": 2,
+                "fees": 63.226963154454,
+                "turnover": 0.7775103032684326,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.3851096793780349,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.2250764461930579,
+                "drawdown": 0.3251000506638513,
+                "trades": 62,
+                "fees": 741.3255938423865,
+                "turnover": 1.6381400037283353,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9136583254667675
+              },
+              "Hold 70/30": {
+                "net": -0.04254403661111339,
+                "drawdown": 0.10464970852834032,
+                "trades": 56,
+                "fees": 539.6335362181501,
+                "turnover": 1.1608828090236663,
+                "blocked": 1,
+                "buys": 27,
+                "stops": 0,
+                "core": 0.3990340028037707,
+                "stocks": 0.18792013718598471
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          },
+          "2": {
+            "books": {
+              "Hybrid": {
+                "net": -0.04751547278573609,
+                "drawdown": 0.1119710496045424,
+                "trades": 45,
+                "fees": 1581.3120063257882,
+                "turnover": 3.58635242602718,
+                "blocked": 1,
+                "buys": 20,
+                "stops": 19,
+                "core": 0.6442719930682733,
+                "stocks": 0.09059931075655962
+              },
+              "Hold ETF": {
+                "net": 0.015835764005343478,
+                "drawdown": 0.05869017351124306,
+                "trades": 2,
+                "fees": 126.453926308908,
+                "turnover": 0.7775103032684326,
+                "blocked": 1,
+                "buys": 0,
+                "stops": 0,
+                "core": 0.385209327395308,
+                "stocks": 0.0
+              },
+              "Hold stocks": {
+                "net": -0.23021281252049608,
+                "drawdown": 0.3205172858465898,
+                "trades": 62,
+                "fees": 1475.6345685020462,
+                "turnover": 1.6164857015976675,
+                "blocked": 0,
+                "buys": 31,
+                "stops": 0,
+                "core": 0.0,
+                "stocks": 0.9015571109674679
+              },
+              "Hold 70/30": {
+                "net": -0.047940371973294815,
+                "drawdown": 0.10471442643147799,
+                "trades": 56,
+                "fees": 1079.2670724363002,
+                "turnover": 1.1608828090236663,
+                "blocked": 1,
+                "buys": 27,
+                "stops": 0,
+                "core": 0.3992923626191312,
+                "stocks": 0.18804159990656882
+              }
+            },
+            "goals": {
+              "Hold ETF": {
+                "beat": false,
+                "smaller": false,
+                "joint": false
+              },
+              "Hold stocks": {
+                "beat": true,
+                "smaller": true,
+                "joint": false
+              },
+              "Hold 70/30": {
+                "beat": true,
+                "smaller": false,
+                "joint": false
+              }
+            },
+            "passed": false
+          }
+        }
+      }
+    }
+  },
+  "passed": false,
+  "trades": "53654a46641f66dfe10dc004bfe1e12e63ddfee0231460ab0d343ab81ff7f2d8",
+  "daily": "ea56ac17fe74ff6d7b11e6658ed088b120d0fc2571a807951c7ab6020367f007"
+}

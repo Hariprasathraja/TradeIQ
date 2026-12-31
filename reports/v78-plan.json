@@ -1,0 +1,12 @@
+{
+  "version": "7.8",
+  "scope": "Offline research and read-only forward comparison. No portfolio or V7.7 evidence changes.",
+  "v77": "0c3ab95f653a58fd9f48fd9788bfb3ec0d03c5bf1adefe52a19373d8b503f479",
+  "instruments": {
+    "NIFTYBEES.NS": "INF204KB14I2",
+    "GOLDBEES.NS": "INF204KB17I5"
+  },
+  "known": "V7.7 original sample. Four missing rows December 18 and 21, 2026. The December 22 previous close checks are separate.",
+  "rule": "Only one or two consecutive absent ETF bars. Require exact previous-close links, matching identifiers, both V7.7 parsers and all three NSE reports. Require raw Yahoo OHLC within half a paisa of NSE on each adjacent boundary with positive integral volume. No conflicting, partial or unbounded data. No extrapolation. Recover only when the following trading close is available. Never alter V7.7 counts or timing.",
+  "challenge": "November 26 to December 9, 2026. Hide each of 10 dates then each adjacent pair for each ETF separately. November 25 and December 10 are boundary dates. Score 38 cases and 56 hidden rows against withheld Yahoo OHLC after inference. Count missing or blocked cases as failures. Exact volume is reported separately. Prior date reuse possible. No performance claims."
+}

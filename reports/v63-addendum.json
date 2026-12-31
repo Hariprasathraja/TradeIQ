@@ -1,0 +1,14 @@
+{
+  "created": "2026-12-20T17:22:09.305677+05:30",
+  "protocol": {
+    "code": "8b69b68c27575372e09e2a30faa058af24ead8c95e804e765cb7d0239633a151",
+    "raw": "2a25d349cd99f31186708549fd3f1c149fd08c4763d739201ea9b1f0a15f02ed",
+    "exchange": "f8af7a1db650d43ad4776b9084324794d27f3b670ac31108ef2a7c043d8204a3",
+    "dates": [
+      "2019-12-19",
+      "2019-12-20"
+    ],
+    "method": "Only replace the two known unit errors in both funds with archived NSE OHLCV after verifying price and volume scaling. Same calendars, settings, lists, benchmarks, gates and code. Preserve unmodified study.",
+    "extra": "Original pre-2016 ETF diagnostic failed for missing data. Separately use every common session from 2013-06-24 through 2016-03-31 with 253 warm-up days. Descriptive only. No interpolation or stock substitution."
+  }
+}

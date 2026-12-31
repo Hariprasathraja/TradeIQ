@@ -1,0 +1,575 @@
+{
+  "registered": "2026-12-30T11:16:19.004486+05:30",
+  "files": {
+    "desk/stock_plans.py": "9d8775d32aeba83bc9f297f2757b905fea146cffb550c1131d4c6d009696fe5a",
+    "desk/stock_protocol.py": "e113993bffc16942a9559cfd6298444f27e0935c70458b2f51f7998361679c53",
+    "desk/v51.py": "6c3c3fce61bf40a6be69ebde2ace7d281fb477e2480a9d365244c567ea4fb0e3",
+    "desk/engine.py": "5ccfc5b6d95c48c87b114cb096dade50741a8363447b077aadb62b51ff0d1181",
+    "desk/model.py": "8fc7522f3f9987cd6d6ad6ecda9ff704198fc2b8d9a0ab0d77f483ae00a312a9",
+    "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+    "strategies/indicators.py": "63f2593f06c179c398e53cd22fb5dca1c103b56b0812751881b0159c8244643f",
+    "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f"
+  },
+  "candidates": {
+    "BOSCHLTD.NS": "Auto parts",
+    "MOTHERSON.NS": "Auto parts",
+    "BHARATFORG.NS": "Auto parts",
+    "CUB.NS": "Banks",
+    "DCBBANK.NS": "Banks",
+    "KTKBANK.NS": "Banks",
+    "TORNTPHARM.NS": "Healthcare",
+    "ALKEM.NS": "Healthcare",
+    "APOLLOHOSP.NS": "Healthcare",
+    "SHREECEM.NS": "Cement",
+    "RAMCOCEM.NS": "Cement",
+    "JKLAKSHMI.NS": "Cement",
+    "JKCEMENT.NS": "Cement",
+    "PIDILITIND.NS": "Chemicals",
+    "DEEPAKNTR.NS": "Chemicals",
+    "ATUL.NS": "Chemicals",
+    "ABB.NS": "Industrials",
+    "CUMMINSIND.NS": "Industrials",
+    "AIAENG.NS": "Industrials",
+    "GRINDWELL.NS": "Industrials",
+    "TATACONSUM.NS": "Consumer",
+    "VGUARD.NS": "Consumer",
+    "WHIRLPOOL.NS": "Consumer",
+    "DLF.NS": "Property",
+    "SOBHA.NS": "Property",
+    "BRIGADE.NS": "Property",
+    "GODREJPROP.NS": "Property",
+    "CHOLAFIN.NS": "Finance",
+    "M&MFIN.NS": "Finance",
+    "MANAPPURAM.NS": "Finance",
+    "RECLTD.NS": "Finance",
+    "PETRONET.NS": "Energy",
+    "GAIL.NS": "Energy",
+    "OIL.NS": "Energy",
+    "HINDPETRO.NS": "Energy",
+    "IPCALAB.NS": "Health",
+    "GRANULES.NS": "Health",
+    "SYNGENE.NS": "Health",
+    "RADICO.NS": "Consumer",
+    "UBL.NS": "Consumer",
+    "VBL.NS": "Consumer",
+    "JUBLFOOD.NS": "Consumer",
+    "KIRLOSBROS.NS": "Industrial",
+    "SKFINDIA.NS": "Industrial",
+    "SCHAEFFLER.NS": "Industrial",
+    "TIMKEN.NS": "Industrial",
+    "TRIDENT.NS": "Textiles",
+    "WELSPUNLIV.NS": "Textiles",
+    "KPRMILL.NS": "Textiles",
+    "JKTYRE.NS": "Tyres",
+    "BALKRISIND.NS": "Tyres",
+    "AARTIIND.NS": "Chemicals",
+    "PIIND.NS": "Chemicals",
+    "TATACHEM.NS": "Chemicals",
+    "JINDALSTEL.NS": "Metals",
+    "SAIL.NS": "Metals",
+    "NATIONALUM.NS": "Metals",
+    "HINDZINC.NS": "Metals",
+    "CONCOR.NS": "Logistics",
+    "BLUEDART.NS": "Logistics",
+    "GESHIP.NS": "Logistics",
+    "AEGISLOG.NS": "Logistics",
+    "BANKINDIA.NS": "Banks",
+    "UNIONBANK.NS": "Banks",
+    "IOB.NS": "Banks",
+    "MAHABANK.NS": "Banks",
+    "OFSS.NS": "Technology",
+    "BSOFT.NS": "Technology",
+    "PFIZER.NS": "Health",
+    "GLAXO.NS": "Health",
+    "SANOFI.NS": "Health",
+    "ABBOTINDIA.NS": "Health",
+    "ENDURANCE.NS": "Vehicles and components",
+    "ESCORTS.NS": "Vehicles and components",
+    "UNOMINDA.NS": "Vehicles and components",
+    "SUNDRMFAST.NS": "Vehicles and components",
+    "TRIVENI.NS": "Sugar",
+    "DALMIASUG.NS": "Sugar"
+  },
+  "inventory": {
+    "data\\private\\desk\\holdout.csv.gz": {
+      "hash": "4b75e746e676e22350a4665f90dd24ce4046190d154cbbb2b2c9a8663ccc47fb",
+      "early": []
+    },
+    "data\\private\\desk\\initial.csv.gz": {
+      "hash": "d5bb354ca373c688b59c10e5daae9afceacc5b3ce5b02223a99837fb1d804b06",
+      "early": []
+    },
+    "data\\private\\desk\\trial-open-2026-12-16.csv.gz": {
+      "hash": "7b834aaebd2149a9ed5f9496e4f6a0e9a949487b0d14074ffc7480438cbaf544",
+      "early": []
+    },
+    "data\\private\\desk\\v51-third.csv.gz": {
+      "hash": "14d60cd2dfae27e74cf356a60f87f482d26e9792de97436b888e61cbf169687d",
+      "early": []
+    },
+    "data\\private\\desk\\v52-daily.csv.gz": {
+      "hash": "c137a74498eeae3f7b716aa251645ebf5a4dad77877784fcb1383ba88a96a148",
+      "early": []
+    },
+    "data\\private\\desk\\v52-fourth.csv.gz": {
+      "hash": "17144bb389d0135166fb464bd322d61dcf0252a639d859f50c8ccbde3b02d4d2",
+      "early": []
+    },
+    "data\\private\\desk\\v53-funds.csv.gz": {
+      "hash": "5e2676dc099bd90bf39bc26829f7911ebe7347cfb0b13ddf4753665bc5b6002b",
+      "early": [
+        "GOLDBEES.NS",
+        "NIFTYBEES.NS"
+      ]
+    },
+    "data\\private\\desk\\v53-replication.csv.gz": {
+      "hash": "45cda58bb7943825f7add3c845f5ec75c02011e520f0c4d2aba96237f6ddfff6",
+      "early": []
+    },
+    "data\\private\\desk\\v54-India.csv.gz": {
+      "hash": "a023e7630ced7aee6497a9ee15c85901fa0aedf3d95da0157a8f2ab9ba472d75",
+      "early": []
+    },
+    "data\\private\\desk\\v54-US.csv.gz": {
+      "hash": "800c89855ab1762471c613bd47ac55a5a3060470d39ad497550f7c5ff15b8718",
+      "early": [
+        "GLD",
+        "SPY"
+      ]
+    },
+    "data\\private\\desk\\v55-challenge-IN.csv.gz": {
+      "hash": "e785c84e58569c11c4db9cbc119afd3d3edd40bd26d5e3932030a2a21577d73d",
+      "early": []
+    },
+    "data\\private\\desk\\v55-challenge-US.csv.gz": {
+      "hash": "45dd13fc6240ab88bab02628114af89a80cbd97a55084f3238a64bc572169907",
+      "early": [
+        "DIA",
+        "EFA",
+        "SGOL"
+      ]
+    },
+    "data\\private\\desk\\v55-IN.csv.gz": {
+      "hash": "18cc0fde2cb62c0750e86180d70eab2290495e6900af5e766da2b2258c6994af",
+      "early": []
+    },
+    "data\\private\\desk\\v55-US.csv.gz": {
+      "hash": "5f8fa793d9fe47efc3abfd419b38fe3428b6d7dc97107b4fd8a183e76099f536",
+      "early": [
+        "IAU",
+        "IWM",
+        "QQQ"
+      ]
+    },
+    "data\\private\\desk\\v56-IN.csv.gz": {
+      "hash": "87e8a72006ded5c405fa87c88831bb6ca1927f719a8433ac98b2077cc85efedf",
+      "early": []
+    },
+    "data\\private\\desk\\v56-US.csv.gz": {
+      "hash": "f2300a0e2441819bbb0e31d379f0021ce56417335971677e94dd9b9f6600127a",
+      "early": [
+        "AAPL",
+        "ABT",
+        "AEP",
+        "AMGN",
+        "BAC",
+        "BMY",
+        "CAT",
+        "COP",
+        "CSCO",
+        "CVX",
+        "DE",
+        "DUK",
+        "FDX",
+        "GS",
+        "HD",
+        "HON",
+        "IBM",
+        "INTC",
+        "IVV",
+        "JNJ",
+        "JPM",
+        "KO",
+        "LOW",
+        "MRK",
+        "MS",
+        "MSFT",
+        "ORCL",
+        "PEP",
+        "PFE",
+        "PG",
+        "SO",
+        "TGT",
+        "UNP",
+        "UPS",
+        "USB",
+        "VTI",
+        "WFC",
+        "XOM"
+      ]
+    },
+    "data\\private\\desk\\v57-AX.csv.gz": {
+      "hash": "1aa5c1a31fdacca27177bc280cac902e7334f72f50df03a4f1883412103c2097",
+      "early": []
+    },
+    "data\\private\\desk\\v57-IN.csv.gz": {
+      "hash": "f661533ac32493aefe230d3035a91d614fdba8a577717e170f0a05beafe22aa2",
+      "early": []
+    },
+    "data\\private\\desk\\v57-US.csv.gz": {
+      "hash": "590e4f99a71f66c1c1793043d225b04febfed1256c23d1a74e1f0ed6a273c78b",
+      "early": [
+        "ADBE",
+        "ADI",
+        "AFL",
+        "ALL",
+        "APD",
+        "BA",
+        "BDX",
+        "BLK",
+        "COST",
+        "ED",
+        "EMR",
+        "ETN",
+        "EXC",
+        "FCX",
+        "HAL",
+        "INTU",
+        "ITW",
+        "IVV",
+        "KR",
+        "MCD",
+        "MDT",
+        "NOC",
+        "NUE",
+        "OXY",
+        "PAYX",
+        "QCOM",
+        "RTX",
+        "SBUX",
+        "SCHW",
+        "SLB",
+        "SYK",
+        "TROW",
+        "TRV",
+        "TXN",
+        "WMT",
+        "XEL",
+        "YUM"
+      ]
+    },
+    "data\\private\\desk\\v58-IN.csv.gz": {
+      "hash": "e0fed8b757956f4873f793fec7883e92f2d406e340e91bd92fc361dd190a0291",
+      "early": []
+    },
+    "data\\private\\desk\\v58-US.csv.gz": {
+      "hash": "09d5eb19d0b51df0d501e53a931b2781a9771c5cf533cc40f1ebdc57464d2670",
+      "early": []
+    },
+    "data\\private\\desk\\v59-IN.csv.gz": {
+      "hash": "2a22af70e279d4a1dd231d7971f34072391ab77ab9690571064eff449e1dc621",
+      "early": []
+    },
+    "data\\private\\desk\\v59-US.csv.gz": {
+      "hash": "46e28c96f57aa34ed4a7c94695e241a02df0c1f895d180ddf62a1dddcb93dcaf",
+      "early": []
+    },
+    "data\\private\\desk\\v62-IN.csv.gz": {
+      "hash": "b4a59283ea4459eee9252b73f46ddae04ab2979828d29484036d4df37b11c08c",
+      "early": []
+    },
+    "data\\private\\desk\\v62-US.csv.gz": {
+      "hash": "58c2dc36ee1721ace1540ce232036ebc904982801fa027a91d5e66c6951702d7",
+      "early": []
+    },
+    "data\\private\\desk\\v63-India.csv.gz": {
+      "hash": "65cf4858d80d64171fabe467627058f49fa43471fb9eebbdd12ae6a86da2b579",
+      "early": [
+        "AJANTPHARM.NS",
+        "APOLLOTYRE.NS",
+        "ARE&M.NS",
+        "ARVIND.NS",
+        "ASTRAL.NS",
+        "BALRAMCHIN.NS",
+        "BERGEPAINT.NS",
+        "CEATLTD.NS",
+        "CERA.NS",
+        "CYIENT.NS",
+        "EIDPARRY.NS",
+        "EXIDEIND.NS",
+        "FEDERALBNK.NS",
+        "GOLDBEES.NS",
+        "JKPAPER.NS",
+        "KAJARIACER.NS",
+        "KANSAINER.NS",
+        "KARURVYSYA.NS",
+        "NATCOPHARM.NS",
+        "NAVINFLUOR.NS",
+        "NIFTYBEES.NS",
+        "PAGEIND.NS",
+        "SRF.NS",
+        "SUPREMEIND.NS",
+        "WSTCSTPAPR.NS",
+        "ZENSARTECH.NS"
+      ]
+    },
+    "data\\private\\desk\\v64\\renamed.csv.gz": {
+      "hash": "766f3814a06d91ba25c7f6e106cf2882307167b33c7f680215cda7caf4740fd0",
+      "early": []
+    },
+    "data\\private\\desk\\v64\\stocks-2016.csv.gz": {
+      "hash": "c5f7f510674c6e3cc0d995967d56dfb59d28c7730c635c1a36c9ac0e24e92d71",
+      "early": []
+    },
+    "data\\private\\desk\\v64\\stocks-2021.csv.gz": {
+      "hash": "54fabfe33b19c0f21044e3050f17211b54e1cb54280d76d8f2f4fd781d6fad26",
+      "early": []
+    },
+    "data\\private\\desk\\v65\\extension-2016.csv.gz": {
+      "hash": "28fed3a77920afee4ba90a7bdfe26efd0bc91c662095be844014abf89dce91ab",
+      "early": []
+    },
+    "data\\private\\desk\\v65\\extension-2021.csv.gz": {
+      "hash": "0536b090a397be9bf24809be22a70e7f6f31c4e1ce2ba4ac04b7dd6c8f7ece71",
+      "early": []
+    },
+    "data\\private\\desk\\v66\\prices-2013.csv.gz": {
+      "hash": "78894f7d1284300e0c1136d02a6f161fd28d784d95fba640266f49efc5f63a84",
+      "early": []
+    },
+    "data\\private\\desk\\v66\\prices-2016.csv.gz": {
+      "hash": "3b04e49686c1bb32cd6967c5d734994b39ddcb5a0c84ee54ed099df6278daed0",
+      "early": []
+    },
+    "data\\private\\desk\\v66\\prices-2019.csv.gz": {
+      "hash": "887aba368cdb07deab5520bd6c03b676d38d141828860349231e9208d5b30287",
+      "early": []
+    },
+    "data\\private\\desk\\v66\\prices-2022.csv.gz": {
+      "hash": "885f157feea262369001404f99e40206c222df6b3e1e2c00f0477a33df3c9d08",
+      "early": []
+    },
+    "data\\private\\desk\\v66\\prices-2024.csv.gz": {
+      "hash": "b4fe9623df6dd0f8a37ce9d822b1cfccea69b84ee963774c3c8ade26034854f5",
+      "early": []
+    },
+    "data\\private\\desk\\v67\\long-2013.csv.gz": {
+      "hash": "1874f6f53a14dc3cc24a2d65dd5e591c7bae47d19b58d06565bed9b60006bd88",
+      "early": []
+    },
+    "data\\private\\desk\\v67\\long-2016.csv.gz": {
+      "hash": "4482804db1d152a5c0490ceb3d15881a97d903026f2a84abfce9330f1abff209",
+      "early": []
+    },
+    "data\\private\\desk\\v67\\long-2019.csv.gz": {
+      "hash": "f29805aa4cfb4dbddd9b34a465588a169c96fa3d116764cc639eb6a1cd9d0b18",
+      "early": []
+    },
+    "data\\private\\desk\\v67\\long-2022.csv.gz": {
+      "hash": "474c412f253ebaf2ffd5dce99edc9fe3d609a38647dc2772ae8fd584c74e813e",
+      "early": []
+    },
+    "data\\private\\desk\\v67\\successors.csv.gz": {
+      "hash": "e75eee56deec3e77d13b472f0f47a5d704f856f6b2283d07148d9fb313762394",
+      "early": []
+    },
+    "data\\private\\desk\\v67\\yahoo-20261226-10y.csv.gz": {
+      "hash": "9f30519412efd49f9e7a42780f65eb15eb2216ec5d32e6645a7adbde9e74b24f",
+      "early": []
+    },
+    "data\\private\\desk\\v67\\yahoo-20261226-2y.csv.gz": {
+      "hash": "1a8d4a23021a455c711af14ca5cf020cee23beddbd3eccc4261000879bfb50bd",
+      "early": []
+    },
+    "data\\private\\desk\\v68\\holdout-2013.csv.gz": {
+      "hash": "108d6baf871253bff9167cecd868311e213a2c3cdbb29e5e49bb76e83cfbd057",
+      "early": []
+    },
+    "data\\private\\desk\\v68\\holdout-2016.csv.gz": {
+      "hash": "de56695e29c65041ea7c7ed9bdda03ba53f8d52693373005bb871233db721b28",
+      "early": []
+    },
+    "data\\private\\desk\\v68\\holdout-2019.csv.gz": {
+      "hash": "ba09446d608b19aeeaeaa9ca3fc776277c0da374641f4d8f6555977650f99461",
+      "early": []
+    },
+    "data\\private\\desk\\v68\\holdout-2022.csv.gz": {
+      "hash": "1db49a34190783c5943f89a1a5bce8515f8cea5c634e66f2f10e8dc6f74bff8a",
+      "early": []
+    },
+    "data\\private\\desk\\v68\\holdout-2024.csv.gz": {
+      "hash": "9c4951bbaee1ea9a6fcef1ebef2cd85bd7a8198577e7f93efbf65f29c54b8d2b",
+      "early": []
+    },
+    "data\\private\\desk\\v69\\bridges.csv.gz": {
+      "hash": "f833a11178afcde4d0629cccd0b7064c99f03b4409d81f1d8ba361bca27c1900",
+      "early": []
+    },
+    "data\\private\\desk\\v69\\prices-2016.csv.gz": {
+      "hash": "ba02a2ca6009bf351f50e61b815b26cdf40c7db41599283ecbec8d279b149dac",
+      "early": []
+    },
+    "data\\private\\desk\\v69\\prices-2019.csv.gz": {
+      "hash": "17d380e327f88b6bdbca43d4cf598326d98ef58bbb72586e2362385f7d184513",
+      "early": []
+    },
+    "data\\private\\desk\\v69\\prices-2022.csv.gz": {
+      "hash": "8bc71113ab04693d8aaeaedda0614d33890ed3a9b65a5ea5378d1a9e806e25aa",
+      "early": []
+    },
+    "data\\private\\desk\\v69\\prices-2024.csv.gz": {
+      "hash": "433c9a45a0cf984796ffe7462513c06d1a459a1c5d69c760d4dc28937a9d9c58",
+      "early": []
+    },
+    "data\\private\\desk\\v70\\prices-2017.csv.gz": {
+      "hash": "cf7c798ee77e8ab1d6bd0768c818608d3d8906741314d16dac45fd1dd7a7ff1b",
+      "early": []
+    },
+    "data\\private\\desk\\v70\\prices-2019.csv.gz": {
+      "hash": "c2896b9624225ec03b2f99141a9c93f8fec7912b249b177aa7ab63c75aaf9dc4",
+      "early": []
+    },
+    "data\\private\\desk\\v70\\prices-2021.csv.gz": {
+      "hash": "9c0bd1a0e359f47dfe438a9c3582c1a38d786573467a35ac5895b32e7d33a3e0",
+      "early": []
+    },
+    "data\\private\\desk\\v70\\prices-2022.csv.gz": {
+      "hash": "a243af89ae9374eb7701afff73447164b6028233554353fce8140c0c36e9aa5c",
+      "early": []
+    },
+    "data\\private\\desk\\v70\\prices-2023.csv.gz": {
+      "hash": "e6b1ee2f7cd6263ec842822c5dec7bbfed751ebc8014db30435bfdd915910032",
+      "early": []
+    },
+    "data\\private\\desk\\v70\\prices-2024.csv.gz": {
+      "hash": "14cfe40cc410a9aa8a838b737f5383c301ff016c0f864d4349ba3e82893a6789",
+      "early": []
+    },
+    "data\\private\\desk\\v70\\raw-signal.csv.gz": {
+      "hash": "9cdbe82d29a45b2d9d622fbfac62cbf102deb27e21d3645cd666c03ac5e177bf",
+      "early": []
+    },
+    "data\\private\\desk\\v72\\prices-2019.csv.gz": {
+      "hash": "8d3bad3ea351443fd5293160dc0af2c58856975e654c3336c2d2a1a4b624e28f",
+      "early": []
+    },
+    "data\\private\\desk\\v72\\prices-2021.csv.gz": {
+      "hash": "87782f90040d117a7feddc2eda5a2be28caf92d984c111a2f7ab1b493f54c0c6",
+      "early": []
+    },
+    "data\\private\\desk\\v72\\prices-2022.csv.gz": {
+      "hash": "0d0e9ecd245fb0f4566f9c7e0aaa01ff07b36c8d16d4196d86dd08f790b67b55",
+      "early": []
+    },
+    "data\\private\\desk\\v72\\prices-2023.csv.gz": {
+      "hash": "1b296a080c3dd4c29ffb84e9e3f83ea5fb25b5a0d71c13eb26e24dc450714ce8",
+      "early": []
+    },
+    "data\\private\\desk\\v72\\prices-2024.csv.gz": {
+      "hash": "7f489c437219e1b254a34b6774b44cf11c280eb4e221f84cb96e82e32954771a",
+      "early": []
+    },
+    "data\\private\\desk\\v72\\prices-2025.csv.gz": {
+      "hash": "84b9f49dee653cf79a3dd768d845e4d24061b5ea80dccfef2d7b3e83cabbc3ce",
+      "early": []
+    },
+    "data\\private\\desk\\v73\\prices-2019.csv.gz": {
+      "hash": "27c716a2216d6357d83a3a108a1b36bc556b9224db3cf25719da0a6ec97a95ca",
+      "early": []
+    },
+    "data\\private\\desk\\v73\\prices-2021.csv.gz": {
+      "hash": "8b2a002e915f2ad885f1c4254e2945f7218499fd4eb4d026137ec4a7e55bc7c4",
+      "early": []
+    },
+    "data\\private\\desk\\v73\\prices-2022.csv.gz": {
+      "hash": "84db0f87e511d360bed5a1976800e7a7f42f1fff400c60560e69dad052410e14",
+      "early": []
+    },
+    "data\\private\\desk\\v73\\prices-2023.csv.gz": {
+      "hash": "0f5e2dc574a405ce1bac34575ce5f2c09fb410a112078d819448983759a5a754",
+      "early": []
+    },
+    "data\\private\\desk\\v73\\prices-2024.csv.gz": {
+      "hash": "525a2ddd44c3534610d4c0d283e2dd710bf9dd028c42c9a9ed14aa5372fbd80d",
+      "early": []
+    },
+    "data\\private\\desk\\v73\\prices-2025.csv.gz": {
+      "hash": "295c8e6e8f61e467c255a1cab86f2b3bac7da38e8f83e2cd3a773562dd8afa57",
+      "early": []
+    },
+    "data\\private\\desk\\v74\\prices-2021.csv.gz": {
+      "hash": "4bb6627cde470e9102c7b7821af47d0d465591880501b371e9091d922a228992",
+      "early": []
+    },
+    "data\\private\\desk\\v74\\prices-2023.csv.gz": {
+      "hash": "a818d78d787be9d5d13976076504990623533114dd51c3947541e7a4334cb872",
+      "early": []
+    },
+    "data\\private\\desk\\v74\\prices-2024.csv.gz": {
+      "hash": "63b7143e4561be1260a7465032ee721761f6166e3e9bb126d78c8c24e1187578",
+      "early": []
+    },
+    "data\\private\\desk\\v74\\prices-2025.csv.gz": {
+      "hash": "61261078d30bd283b39ae5658f3acd6d75382dae1e5549aafbc31f318e65b6a9",
+      "early": []
+    },
+    "data\\private\\desk\\v75\\prices-2021.csv.gz": {
+      "hash": "e83a96c304ac83f8edfc023abcca7f47cd21fe5d3adb99a6505702711bc3c1de",
+      "early": []
+    },
+    "data\\private\\desk\\v75\\prices-2023.csv.gz": {
+      "hash": "73fdf3ecf9dc15bc5b674f296c6af51aad82497eb4fbe10d10e36503dbbb7ae2",
+      "early": []
+    },
+    "data\\private\\desk\\v75\\prices-2024.csv.gz": {
+      "hash": "04e5169d918534ee304eae0b8ff54b4e3674672edb4efb1ca2511ff297b1b893",
+      "early": []
+    },
+    "data\\private\\desk\\v75\\prices-2025.csv.gz": {
+      "hash": "e96b97c435c9cd7f5a7f449775f764054d7aa46dde31c4e4ad549a122241cd73",
+      "early": []
+    }
+  },
+  "current": {
+    "ASHOKLEY.NS": "Auto",
+    "BAJAJ-AUTO.NS": "Auto",
+    "CANBK.NS": "Banks",
+    "FEDERALBNK.NS": "Banks",
+    "MPHASIS.NS": "Software",
+    "PERSISTENT.NS": "Software",
+    "BIOCON.NS": "Pharma",
+    "AUROPHARMA.NS": "Pharma",
+    "TATAPOWER.NS": "Power",
+    "NHPC.NS": "Power",
+    "HAVELLS.NS": "Durables",
+    "BATAINDIA.NS": "Durables",
+    "BHEL.NS": "Capital goods",
+    "BEL.NS": "Capital goods",
+    "COLPAL.NS": "Staples",
+    "MARICO.NS": "Staples",
+    "TVSMOTOR.NS": "Auto",
+    "EICHERMOT.NS": "Auto",
+    "INDIANB.NS": "Banks",
+    "INDUSINDBK.NS": "Banks",
+    "TATAELXSI.NS": "Software",
+    "SONATSOFTW.NS": "Software",
+    "GLENMARK.NS": "Pharma",
+    "DIVISLAB.NS": "Pharma",
+    "JSWENERGY.NS": "Power",
+    "TORNTPOWER.NS": "Power",
+    "VOLTAS.NS": "Durables",
+    "BLUESTARCO.NS": "Durables",
+    "BEML.NS": "Capital goods",
+    "THERMAX.NS": "Capital goods",
+    "EMAMILTD.NS": "Staples",
+    "BERGEPAINT.NS": "Staples"
+  },
+  "source": "Yahoo Finance NSE daily adjusted OHLC and volume, 2005-01-01 through 2012-12-31. No previous bars in the inventoried stock price files. NIFTYBEES benchmark may overlap. Survivors from previously defined baskets. No synthetic fills or performance filtering.",
+  "panels": "In listed order take first 32 with valid and positive volume bars on at least 99.5% of common trading dates from Jan 2005 through 2012. Second disjoint 32 if available from Jan 2007. If short, use 99%, then 98%, then 97%, in that order. Within threshold prefer coverage if union of gaps exceeds 3%. Calendar = dates with at least half the candidates trading. Require >=97% aligned sessions per study, no backfill. Report all omissions. Original watchlist from latest recorded snapshot is a separate reused-data diagnostic.",
+  "windows": "Primary 2008-12 and optional secondary 2010-12, also separate calendar years with cash reset. Current group 2020-25 and incomplete 2026 separately. First trade on first common open in each window with prior close data. Never refit to outcomes.",
+  "strategy": "Daily RANK + decide like stock_plans.screen with Rs 100000. Freeze a new basket only while flat, since UI assumes no holdings. No stacking. Official next open inside band only, skip calendar gaps >5 days or missing scheduled rows. Fixed stop and target, overnight gap at open, stop first if ambiguous, 42 sessions including entry, final close liquidation. Cash earns zero. Also test continuous stock portfolio using identical filters on unreserved capital with existing holdings and 2% aggregate risk.",
+  "benchmark": "Equal cash sleeves for the same 32 names buy at first open, residual cash idle, and separately NIFTYBEES. Whole shares. Net liquidation at final close, daily equity drawdown from starting cash. Same dates, budgets and fee conventions.",
+  "costs": "Existing Delivery and FundCosts, 5 bp impact per side, brokerage zero, taxes, exchange and regulatory fees, GST, stamp duty, DP. Double costs stress on same orders. Personal income tax and account overhead excluded.",
+  "criterion": "Consistent requires profit, higher return and smaller maximum drawdown versus both controls overall and in every complete annual window at both cost levels. Report joint wins and separate counts. No promotion.",
+  "forward": "Dashboard only. First new verified stock close after registration starts flat at 100000, freeze the signal for next open. No late new entries. Separate receipts, flat-only strategy and both controls."
+}

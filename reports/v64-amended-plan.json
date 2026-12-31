@@ -1,0 +1,94 @@
+{
+  "created": "2026-12-20T17:43:16.362155+05:30",
+  "protocol": {
+    "initial": "3771ed2f868bbf6fed1a655b033cbd0acb478a20d137aaec7116ecc439c32ab0",
+    "amendment": "Before forming either list or requesting any later stock prices, use NSE 4 Jan 2016 for prior presence in 2016 only. 30 June 2015 and nearby archive dates unavailable. All turnover dates unchanged.",
+    "hashes": {
+      "desk/v56.py": "6df0a5d3d5063153b727c0fbc712bdab38aa7da51252946908d9dd302d526ef6",
+      "desk/v56_study.py": "2c49fa8375691c95dc06f1fe7b2b78d6009bececcf5b02b0e7fb4c2ad0227757",
+      "desk/v54_study.py": "7f01e4247aef7caaae8865e3c8eb2150b85765b2da4ce8b6096a6460012c86ff",
+      "desk/v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "desk/v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk/v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "desk/v57.py": "640f41079ad08cfd408054ea95ff8c1c28eef24c0752874240941a962e108e8a",
+      "desk/v57_study.py": "2b01bbe16d03941ed82ed68c3fa08624febd1dc8893969255513fff50b24973d",
+      "reports/v56-receipt.json": "dc9ee68936557ff6caa692f2e75d4320b0e260f97b7c185a2ff1d53846b1d663",
+      "desk/v58.py": "14b18c20e1cf76eef1b9cba4d3a8a23aafcb40aa0a3036efc220ff88f261593a",
+      "desk/v58_data.py": "512b8263aad2e387a97989f61b2f0e68ed2b738bba87c1306a65d2de1f5c0420",
+      "desk/v58_study.py": "1a21817dd494eb01118e64fbe2b6199cc2ba5aa8a7de2683de1c20340f309d43",
+      "reports/v57-receipt.json": "be6ce81bfaafcf1229058646701a8d4026f5b68baf305a1071b336cb1ac0680f",
+      "desk/v59.py": "c243bde80dbcee5bf5d7809d68f23f3db0ea2628f7b9dcb55e26be9b8a763ee5",
+      "desk/v59_data.py": "c5265ef120ca9f509121bd3cf93a4a3ae5248c454e0d59e89d477a7a92c11eed",
+      "desk/v59_study.py": "55dc462262ab1fc2cf362045ca2f5cc11e4a1e8691c310ba06b1262a3f6e30a0",
+      "reports/v58-receipt.json": "b27b2ee90738ba9a98713f0891401aa4aa78e36195a77509eb4a7f6897303903",
+      "desk/v62.py": "c978edbe5a67867870e8dbf024418e47d9bb0b3f3aa4adf8cd13f0ac9b73dfca",
+      "desk/v62_study.py": "85d9c64c281e51ee7646aef37a9ea03cce2d8bf0f1a0648f1854ad6b9552031c",
+      "reports/v59-receipt.json": "554e0fce3891d97bb079fc1048777e21648293b203767c8414bf61b09c27ac5a",
+      "desk/v63.py": "43adf5fb4a3bf9066ca2737f96924b4c0aa72f183910ab6d1b07ad83b0048cc9",
+      "desk/v63_study.py": "080dfa2b86b42b7f3927fb40e1f449723b4d77f63137268a0fe3e6a74773ba57",
+      "reports/v62-receipt.json": "b9a2233e09a3e7229de72fd1f74a2453cda5444cb67cc2b4b4e33914f0eb1e7b",
+      "desk/v64.py": "4f7502833a9c1b70a7601d54f570aeef529990f199dd8e454028e0427f6dcc0b",
+      "desk/v64_study.py": "8b8da862a9acbe5a59ce05beafee8eb446e879cccc7521f7b612d7e3db7f7e47",
+      "desk/v63_replay.py": "8b69b68c27575372e09e2a30faa058af24ead8c95e804e765cb7d0239633a151",
+      "reports/v63-replay-receipt.json": "10afb565a1eec94cfb58989d9f7b79790e6520c696ea160766963e33e156fc5b"
+    },
+    "funds": {
+      "v53-exchange.csv": "f8af7a1db650d43ad4776b9084324794d27f3b670ac31108ef2a7c043d8204a3",
+      "v63-India.csv.gz": "65cf4858d80d64171fabe467627058f49fa43471fb9eebbdd12ae6a86da2b579",
+      "v62-IN.csv.gz": "b4a59283ea4459eee9252b73f46ddae04ab2979828d29484036d4df37b11c08c"
+    },
+    "source": "https://archives.nseindia.com/content/historical/EQUITIES/{year}/JUN/cm{day}JUN{year}bhav.csv.zip",
+    "dates": {
+      "2016": [
+        "2015-01-01",
+        "2021-09-30"
+      ],
+      "2021": [
+        "2020-01-01",
+        "2026-12-15"
+      ]
+    },
+    "selection": "NSE EQ shares with Indian company ISIN (INE), same issuer on 4 January 2016 or 30 June 2020 respectively, traded June 28-30 in formation year. Descending median rupee turnover across those three days, tie by symbol. Top 40, round-robin into four ten-stock baskets. Lock before adjusted price download. No current listing or return screen, no substitutions.",
+    "prices": "Yahoo adjusted daily OHLC, reported volume. Existing NIFTYBEES and GOLDBEES inputs and four verified V6.3 corrections. Five whole years with 253 prior closes. Use same V5.6 quality limits and last 97% common calendar requirement. Any missing or rejected member blocks qualification. Show reduced panels with >=6 only as survivor-biased diagnostics, never replace a stock.",
+    "rules": "Initial INR 100000. Separate 70% ETF and 30% stock budgets drift. Check ETFs every 63 sessions, rebalance to 5:2 equity/gold if gold deviates 8 percentage points of ETF budget. Annual selection by percentile of average 126/252-session momentum skipping last 21 sessions (50%), low 126-session downside RMS (30%), small 253-session drawdown (20%). Keep best half rounded up, retain incumbents within two ranks of cutoff first. Equal targets. Skip unaffordable or illiquid shares. Suppress retained resizes below 5% of stock budget.",
+    "comparison": "Same ETFs with equal buy-and-hold stocks. Additional controls without retention, with monthly five-point ETF bands and with both changes. Turnover is traded notional including liquidation. Same V6.3 costs, funding, capacity, five-session entry and exit and drawdown rules. Zero interest, gold uses equity ETF fee proxy, no personal taxes.",
+    "settings": [
+      [
+        "Open",
+        1,
+        0.01
+      ],
+      [
+        "Open",
+        2,
+        0.01
+      ],
+      [
+        "Close",
+        1,
+        0.01
+      ],
+      [
+        "Close",
+        2,
+        0.01
+      ],
+      [
+        "Open",
+        1,
+        0.0025
+      ]
+    ],
+    "required": [
+      "ETF",
+      "Equal",
+      "GoldMix",
+      "Matched",
+      "Basket",
+      "Blend"
+    ],
+    "gate": "All eight complete baskets across all five settings. Profit and higher return with smaller drawdown against all required benchmarks. Each of 63/126/252 nonoverlapping fresh starts needs 60% higher return and 50% joint wins with no invalid comparisons. No automatic promotion."
+  }
+}

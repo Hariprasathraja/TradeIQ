@@ -1,0 +1,60 @@
+{
+  "created": "2026-12-15T19:38:25.670138+05:30",
+  "protocol": {
+    "symbols": {
+      "BOSCHLTD.NS": "Auto parts",
+      "EXIDEIND.NS": "Auto parts",
+      "MOTHERSON.NS": "Auto parts",
+      "BHARATFORG.NS": "Auto parts",
+      "KARURVYSYA.NS": "Banks",
+      "CUB.NS": "Banks",
+      "DCBBANK.NS": "Banks",
+      "KTKBANK.NS": "Banks",
+      "TORNTPHARM.NS": "Healthcare",
+      "ALKEM.NS": "Healthcare",
+      "NATCOPHARM.NS": "Healthcare",
+      "APOLLOHOSP.NS": "Healthcare",
+      "SHREECEM.NS": "Cement",
+      "RAMCOCEM.NS": "Cement",
+      "JKLAKSHMI.NS": "Cement",
+      "JKCEMENT.NS": "Cement",
+      "PIDILITIND.NS": "Chemicals",
+      "DEEPAKNTR.NS": "Chemicals",
+      "SRF.NS": "Chemicals",
+      "ATUL.NS": "Chemicals",
+      "ABB.NS": "Industrials",
+      "CUMMINSIND.NS": "Industrials",
+      "AIAENG.NS": "Industrials",
+      "GRINDWELL.NS": "Industrials",
+      "TATACONSUM.NS": "Consumer",
+      "VGUARD.NS": "Consumer",
+      "WHIRLPOOL.NS": "Consumer",
+      "PAGEIND.NS": "Consumer",
+      "DLF.NS": "Property",
+      "SOBHA.NS": "Property",
+      "BRIGADE.NS": "Property",
+      "GODREJPROP.NS": "Property"
+    },
+    "settings": {
+      "capital": 100000.0,
+      "risk": 0.005,
+      "weight": 0.15,
+      "halt": 0.1,
+      "impact": 5.0,
+      "brokerage": 0.0,
+      "dp": 15.34
+    },
+    "end": "2026-12-15",
+    "history": "10y",
+    "windows": [
+      252,
+      756,
+      1260
+    ],
+    "rules_id": "1545e1194923a74e3628fbb65b9bf543b1bc9414c04635c4aaa7924b79f9aec4",
+    "evaluation": "a8fc200e58b44a2f6a82ba6c53ffff4715fe7f9b6189725679377c873741e9ac",
+    "experiment": "f22c9e4e438b42b989f863c6589be020e17ab1877e1513fc38e7f33e041ed4c6",
+    "criterion": "Every window positive net, ahead of passive, 20+ exits and no halt at 1x and 2x costs",
+    "scope": "Stock holdout only. Same dates, current survivors, rolling fits on earlier bars of the new stocks."
+  }
+}

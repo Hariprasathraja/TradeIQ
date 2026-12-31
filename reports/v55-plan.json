@@ -1,0 +1,78 @@
+{
+  "created": "2026-12-16T19:04:59.592305+05:30",
+  "rules": {
+    "hashes": {
+      "v55.py": "cdfb7c630fa267d21ae28981c65ab33d76590b51c9573e5f8cdc4433ad7207cb",
+      "v55_study.py": "42a1b7018792fd75d97a69b1094df14f8fd1d28caf861ffb37cd51430dbe1e85",
+      "v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "v54_study.py": "7f01e4247aef7caaae8865e3c8eb2150b85765b2da4ce8b6096a6460012c86ff",
+      "v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "v54-India.csv.gz": "a023e7630ced7aee6497a9ee15c85901fa0aedf3d95da0157a8f2ab9ba472d75",
+      "v54-exchange.csv": "5e6386bb69bd3fe2b31620baf0c3952628dc0a1ccc3e57083af99fd5a40a33f0"
+    },
+    "data": {
+      "IN": [
+        [
+          "MID150BEES.NS",
+          "ITBEES.NS",
+          "PSUBNKBEES.NS",
+          "PHARMABEES.NS",
+          "INFRABEES.NS",
+          "BSLGOLDETF.NS",
+          "GOLDADD.NS",
+          "GOLD360.NS",
+          "GOLDBEES.NS"
+        ],
+        "2020-01-01",
+        "2026-12-16"
+      ],
+      "US": [
+        [
+          "IWM",
+          "QQQ",
+          "IAU"
+        ],
+        "2005-01-01",
+        "2026-01-01"
+      ]
+    },
+    "scenarios": [
+      [
+        "open",
+        1,
+        0.01
+      ],
+      [
+        "open",
+        2,
+        0.01
+      ],
+      [
+        "close",
+        1,
+        0.01
+      ],
+      [
+        "close",
+        2,
+        0.01
+      ],
+      [
+        "open",
+        1,
+        0.0025
+      ]
+    ],
+    "capital": 100000,
+    "development": "Ten exploratory rules on earlier Nifty, banking and CPSE histories. Use monthly persistent risk state with a 95/50 equity tilt. Rerun old banking and CPSE panels for context only.",
+    "allocation": "First completed close each month. Defensive after price below 97% of MA200 and negative 63-day return. Restore above 103% of MA200 or in uptrend. Uptrend requires price and MA50 above MA200 and positive 63-day return. Equity target 50% if defensive or gold leads on mean 126/252-session return by over five percentage points, otherwise 95%. Remainder in gold. Rebalance at 8pp drift or more.",
+    "execution": "All methods start at prior target. Fixed whole-unit requests sized at signal close, sales first, cash-limited buys. Allow five sessions, replacing on a new decision. Max daily units per fund equal 1% of trailing 20-session median volume through previous close, 0.25% under capacity stress. Final net mark estimates sale fees without a fictitious fill. Reject exits above capacity.",
+    "costs": "India uses delivery fee model with 10bp slippage per side, zero brokerage, exchange and regulatory fees, GST, stamp duty, ETF-specific STT and sale debit. US proxy 10bp plus USD 1 per order. Both add 15bp times square root of participation divided by 1%. Double all fees under cost stress. Zero cash interest. Excludes personal taxes and FX.",
+    "selection": "All specified Indian equities, longest of 4 then 3 complete 252-bar blocks ending 15 Dec 2026. At each length choose first eligible gold ticker in listed order. GOLDBEES is a previously seen fallback. US stress uses 18 blocks ending 31 Dec 2025. Require 253 warm-up sessions, 97% coverage, gaps at most 7 days and V5.4 price quality checks, allowing rounding differences below 1e-10 in high and low.",
+    "pass_rule": "Every eligible fresh pair must pass all five scenarios. Require at least three Indian pairs and both US pairs. Positive net above both passive comparisons, smaller full drawdown than equity, beat each passive comparison in 60% of reset periods, both objectives vs equity in at least half, fills in each portfolio and exits within capacity for strategy and passive portfolios. Separately require higher compounded uptrend return than V5.4 in a majority of base runs.",
+    "caveat": "Dates, gold assets and economic exposures can overlap. A new ticker is historical evidence only. Volume is an estimate from past days, not an order book. No live orders."
+  }
+}

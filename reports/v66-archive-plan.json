@@ -1,0 +1,1045 @@
+{
+  "created": "2026-12-22T17:33:21.444423+05:30",
+  "protocol": {
+    "code": "96040600197a59fd7f216f85ba79aef8c90be0f0c7c049916c8854206dc3e8b0",
+    "source": "https://www.kaggle.com/datasets/mayookhlad/nsecashmarketbhavcopies",
+    "archives": {
+      "2009": "69f9829c24b50476a320bf88cad6c04beafe05d6a9a4f6df5a05f5e10d5dd8a3",
+      "2010": "7fd4711243f68a6597cf5a99b802bc6dd4651572342762182f6bf9cb5d275913",
+      "2011": "0027d786b2f58e5186e13dab2060185e8e81c96a317d8a23030db09539041bfe",
+      "2012": "bf7ec8fe1fa44f768364fcaa64bf150c1f74ee5a7f5bcc2af3254386ad19e06c",
+      "2013": "316f099d78afc3b66551f4a7101afea3da436aef21487f3e3d841041a37c30e1",
+      "2014": "0d2aa1e9ef521c8f75e1e866891ca528265401a1e4bd999bcb8fdf97eca323f1",
+      "2015": "7619aa2f02a76490066cafbecc9d9a2a0c06e922c963d74dab917c36d41b19b4"
+    },
+    "members": {
+      "2009": [
+        {
+          "symbol": "SUZLON.NS",
+          "turnover": 8373842851.75,
+          "basket": "A"
+        },
+        {
+          "symbol": "RELIANCE.NS",
+          "turnover": 7735681571.9,
+          "basket": "B"
+        },
+        {
+          "symbol": "ICICIBANK.NS",
+          "turnover": 6278926938.9,
+          "basket": "C"
+        },
+        {
+          "symbol": "LT.NS",
+          "turnover": 5812900250.6,
+          "basket": "D"
+        },
+        {
+          "symbol": "UNITECH.NS",
+          "turnover": 5735623490.0,
+          "basket": "E"
+        },
+        {
+          "symbol": "HDIL.NS",
+          "turnover": 5351332201.15,
+          "basket": "F"
+        },
+        {
+          "symbol": "TATASTEEL.NS",
+          "turnover": 5187211631.4,
+          "basket": "A"
+        },
+        {
+          "symbol": "RELCAPITAL.NS",
+          "turnover": 4707100979.1,
+          "basket": "B"
+        },
+        {
+          "symbol": "DLF.NS",
+          "turnover": 4660494577.25,
+          "basket": "C"
+        },
+        {
+          "symbol": "AXISBANK.NS",
+          "turnover": 4346773799.0,
+          "basket": "D"
+        },
+        {
+          "symbol": "SBIN.NS",
+          "turnover": 4207422634.4,
+          "basket": "E"
+        },
+        {
+          "symbol": "GMRINFRA.NS",
+          "turnover": 3425629143.25,
+          "basket": "F"
+        },
+        {
+          "symbol": "IFCI.NS",
+          "turnover": 3265673163.65,
+          "basket": "A"
+        },
+        {
+          "symbol": "ABAN.NS",
+          "turnover": 3201790286.45,
+          "basket": "B"
+        },
+        {
+          "symbol": "JPASSOCIAT.NS",
+          "turnover": 2967366991.75,
+          "basket": "C"
+        },
+        {
+          "symbol": "RELINFRA.NS",
+          "turnover": 2941284162.4,
+          "basket": "D"
+        },
+        {
+          "symbol": "HDFCBANK.NS",
+          "turnover": 2730097401.9,
+          "basket": "E"
+        },
+        {
+          "symbol": "EDUCOMP.NS",
+          "turnover": 2530811942.8,
+          "basket": "F"
+        },
+        {
+          "symbol": "TATAMOTORS.NS",
+          "turnover": 2487122981.5,
+          "basket": "A"
+        },
+        {
+          "symbol": "JPHYDRO.NS",
+          "turnover": 2465128930.45,
+          "basket": "B"
+        },
+        {
+          "symbol": "RNRL.NS",
+          "turnover": 2446065521.35,
+          "basket": "C"
+        },
+        {
+          "symbol": "RCOM.NS",
+          "turnover": 2197859723.4,
+          "basket": "D"
+        },
+        {
+          "symbol": "INFOSYSTCH.NS",
+          "turnover": 2193777248.05,
+          "basket": "E"
+        },
+        {
+          "symbol": "HDFC.NS",
+          "turnover": 2193062981.65,
+          "basket": "F"
+        },
+        {
+          "symbol": "IVRCLINFRA.NS",
+          "turnover": 2151759413.95,
+          "basket": "A"
+        },
+        {
+          "symbol": "BHARTIARTL.NS",
+          "turnover": 2026816060.35,
+          "basket": "B"
+        },
+        {
+          "symbol": "IBREALEST.NS",
+          "turnover": 2019470312.25,
+          "basket": "C"
+        },
+        {
+          "symbol": "STER.NS",
+          "turnover": 1947939044.9,
+          "basket": "D"
+        },
+        {
+          "symbol": "JSWSTEEL.NS",
+          "turnover": 1839151842.55,
+          "basket": "E"
+        },
+        {
+          "symbol": "BHEL.NS",
+          "turnover": 1740562467.65,
+          "basket": "F"
+        },
+        {
+          "symbol": "JINDALSTEL.NS",
+          "turnover": 1531170595.1,
+          "basket": "A"
+        },
+        {
+          "symbol": "SAIL.NS",
+          "turnover": 1510234228.0,
+          "basket": "B"
+        },
+        {
+          "symbol": "ONGC.NS",
+          "turnover": 1488077246.15,
+          "basket": "C"
+        },
+        {
+          "symbol": "BAJAJHIND.NS",
+          "turnover": 1404350026.35,
+          "basket": "D"
+        },
+        {
+          "symbol": "SUNPHARMA.NS",
+          "turnover": 1362240767.65,
+          "basket": "E"
+        },
+        {
+          "symbol": "NTPC.NS",
+          "turnover": 1346964995.3,
+          "basket": "F"
+        },
+        {
+          "symbol": "LITL.NS",
+          "turnover": 1243158144.15,
+          "basket": "A"
+        },
+        {
+          "symbol": "TECHM.NS",
+          "turnover": 1194087293.45,
+          "basket": "B"
+        },
+        {
+          "symbol": "TCS.NS",
+          "turnover": 1160398024.45,
+          "basket": "C"
+        },
+        {
+          "symbol": "PUNJLLOYD.NS",
+          "turnover": 1128503230.8,
+          "basket": "D"
+        },
+        {
+          "symbol": "KOTAKBANK.NS",
+          "turnover": 1046143016.75,
+          "basket": "E"
+        },
+        {
+          "symbol": "POWERGRID.NS",
+          "turnover": 1034384507.65,
+          "basket": "F"
+        },
+        {
+          "symbol": "IDFC.NS",
+          "turnover": 1033530510.1,
+          "basket": "A"
+        },
+        {
+          "symbol": "HINDALCO.NS",
+          "turnover": 1012171906.6,
+          "basket": "B"
+        },
+        {
+          "symbol": "SESAGOA.NS",
+          "turnover": 993042630.05,
+          "basket": "C"
+        },
+        {
+          "symbol": "CAIRN.NS",
+          "turnover": 991516933.1,
+          "basket": "D"
+        },
+        {
+          "symbol": "LICHSGFIN.NS",
+          "turnover": 987049235.1,
+          "basket": "E"
+        },
+        {
+          "symbol": "GVKPIL.NS",
+          "turnover": 957351941.15,
+          "basket": "F"
+        },
+        {
+          "symbol": "ESSAROIL.NS",
+          "turnover": 934325822.9,
+          "basket": "A"
+        },
+        {
+          "symbol": "RPOWER.NS",
+          "turnover": 933471993.1,
+          "basket": "B"
+        },
+        {
+          "symbol": "HCC.NS",
+          "turnover": 929098600.55,
+          "basket": "C"
+        },
+        {
+          "symbol": "M&M.NS",
+          "turnover": 917788931.9,
+          "basket": "D"
+        },
+        {
+          "symbol": "YESBANK.NS",
+          "turnover": 909536293.8,
+          "basket": "E"
+        },
+        {
+          "symbol": "SATYAMCOMP.NS",
+          "turnover": 904173117.3,
+          "basket": "F"
+        },
+        {
+          "symbol": "PNB.NS",
+          "turnover": 892287898.65,
+          "basket": "A"
+        },
+        {
+          "symbol": "HINDUNILVR.NS",
+          "turnover": 869025846.5,
+          "basket": "B"
+        },
+        {
+          "symbol": "ITC.NS",
+          "turnover": 861865617.85,
+          "basket": "C"
+        },
+        {
+          "symbol": "IDBI.NS",
+          "turnover": 840966693.45,
+          "basket": "D"
+        },
+        {
+          "symbol": "INDIABULLS.NS",
+          "turnover": 809452130.85,
+          "basket": "E"
+        },
+        {
+          "symbol": "WELGUJ.NS",
+          "turnover": 785354780.4,
+          "basket": "F"
+        }
+      ],
+      "2011": [
+        {
+          "symbol": "ICICIBANK.NS",
+          "turnover": 4654817254.3,
+          "basket": "A"
+        },
+        {
+          "symbol": "SBIN.NS",
+          "turnover": 4417402263.95,
+          "basket": "B"
+        },
+        {
+          "symbol": "BHARTIARTL.NS",
+          "turnover": 3869582446.95,
+          "basket": "C"
+        },
+        {
+          "symbol": "LT.NS",
+          "turnover": 3518856672.15,
+          "basket": "D"
+        },
+        {
+          "symbol": "JUBLFOOD.NS",
+          "turnover": 2855120194.85,
+          "basket": "E"
+        },
+        {
+          "symbol": "HDFCBANK.NS",
+          "turnover": 2529574472.8,
+          "basket": "F"
+        },
+        {
+          "symbol": "RELIANCE.NS",
+          "turnover": 2499931599.05,
+          "basket": "A"
+        },
+        {
+          "symbol": "TATAMOTORS.NS",
+          "turnover": 2394331646.6,
+          "basket": "B"
+        },
+        {
+          "symbol": "DLF.NS",
+          "turnover": 2151843510.9,
+          "basket": "C"
+        },
+        {
+          "symbol": "AXISBANK.NS",
+          "turnover": 1791957763.05,
+          "basket": "D"
+        },
+        {
+          "symbol": "HDFC.NS",
+          "turnover": 1787390530.15,
+          "basket": "E"
+        },
+        {
+          "symbol": "TCS.NS",
+          "turnover": 1733140252.25,
+          "basket": "F"
+        },
+        {
+          "symbol": "TATASTEEL.NS",
+          "turnover": 1695193798.6,
+          "basket": "A"
+        },
+        {
+          "symbol": "BATAINDIA.NS",
+          "turnover": 1644950900.05,
+          "basket": "B"
+        },
+        {
+          "symbol": "ONGC.NS",
+          "turnover": 1563462930.85,
+          "basket": "C"
+        },
+        {
+          "symbol": "ITC.NS",
+          "turnover": 1518389160.05,
+          "basket": "D"
+        },
+        {
+          "symbol": "BHEL.NS",
+          "turnover": 1512403304.55,
+          "basket": "E"
+        },
+        {
+          "symbol": "LICHSGFIN.NS",
+          "turnover": 1492118288.25,
+          "basket": "F"
+        },
+        {
+          "symbol": "GTL.NS",
+          "turnover": 1383630844.45,
+          "basket": "A"
+        },
+        {
+          "symbol": "TATACOFFEE.NS",
+          "turnover": 1325087527.15,
+          "basket": "B"
+        },
+        {
+          "symbol": "TITAN.NS",
+          "turnover": 1313103170.55,
+          "basket": "C"
+        },
+        {
+          "symbol": "DRREDDY.NS",
+          "turnover": 1218518292.6,
+          "basket": "D"
+        },
+        {
+          "symbol": "IDFC.NS",
+          "turnover": 1135450095.05,
+          "basket": "E"
+        },
+        {
+          "symbol": "JPASSOCIAT.NS",
+          "turnover": 1133695408.35,
+          "basket": "F"
+        },
+        {
+          "symbol": "HINDALCO.NS",
+          "turnover": 1098104913.1,
+          "basket": "A"
+        },
+        {
+          "symbol": "STER.NS",
+          "turnover": 955299370.2,
+          "basket": "B"
+        },
+        {
+          "symbol": "CAIRN.NS",
+          "turnover": 950603067.55,
+          "basket": "C"
+        },
+        {
+          "symbol": "M&M.NS",
+          "turnover": 909214540.05,
+          "basket": "D"
+        },
+        {
+          "symbol": "PUNJLLOYD.NS",
+          "turnover": 892760222.5,
+          "basket": "E"
+        },
+        {
+          "symbol": "POWERGRID.NS",
+          "turnover": 850142118.1,
+          "basket": "F"
+        },
+        {
+          "symbol": "RENUKA.NS",
+          "turnover": 842250204.9,
+          "basket": "A"
+        },
+        {
+          "symbol": "YESBANK.NS",
+          "turnover": 835835059.5,
+          "basket": "B"
+        },
+        {
+          "symbol": "JINDALSTEL.NS",
+          "turnover": 835061021.95,
+          "basket": "C"
+        },
+        {
+          "symbol": "HEROHONDA.NS",
+          "turnover": 831961402.05,
+          "basket": "D"
+        },
+        {
+          "symbol": "HINDUNILVR.NS",
+          "turnover": 811416704.6,
+          "basket": "E"
+        },
+        {
+          "symbol": "HINDPETRO.NS",
+          "turnover": 778137412.6,
+          "basket": "F"
+        },
+        {
+          "symbol": "RELINFRA.NS",
+          "turnover": 772132977.75,
+          "basket": "A"
+        },
+        {
+          "symbol": "BAJAJ-AUTO.NS",
+          "turnover": 766267368.75,
+          "basket": "B"
+        },
+        {
+          "symbol": "JSWSTEEL.NS",
+          "turnover": 755668219.55,
+          "basket": "C"
+        },
+        {
+          "symbol": "DELTACORP.NS",
+          "turnover": 728385117.5,
+          "basket": "D"
+        },
+        {
+          "symbol": "TTKPRESTIG.NS",
+          "turnover": 710005097.05,
+          "basket": "E"
+        },
+        {
+          "symbol": "JETAIRWAYS.NS",
+          "turnover": 669940499.65,
+          "basket": "F"
+        },
+        {
+          "symbol": "LITL.NS",
+          "turnover": 648062649.45,
+          "basket": "A"
+        },
+        {
+          "symbol": "UNITECH.NS",
+          "turnover": 635680527.3,
+          "basket": "B"
+        },
+        {
+          "symbol": "COALINDIA.NS",
+          "turnover": 633356833.95,
+          "basket": "C"
+        },
+        {
+          "symbol": "WIPRO.NS",
+          "turnover": 546606086.45,
+          "basket": "D"
+        },
+        {
+          "symbol": "KOTAKBANK.NS",
+          "turnover": 541701706.05,
+          "basket": "E"
+        },
+        {
+          "symbol": "GAIL.NS",
+          "turnover": 518421305.15,
+          "basket": "F"
+        },
+        {
+          "symbol": "TATAMTRDVR.NS",
+          "turnover": 516820016.5,
+          "basket": "A"
+        },
+        {
+          "symbol": "GITANJALI.NS",
+          "turnover": 513539975.5,
+          "basket": "B"
+        },
+        {
+          "symbol": "VIDEOIND.NS",
+          "turnover": 507885813.5,
+          "basket": "C"
+        },
+        {
+          "symbol": "CIPLA.NS",
+          "turnover": 505529488.0,
+          "basket": "D"
+        },
+        {
+          "symbol": "JISLJALEQS.NS",
+          "turnover": 500184439.15,
+          "basket": "E"
+        },
+        {
+          "symbol": "RELCAPITAL.NS",
+          "turnover": 492238341.65,
+          "basket": "F"
+        },
+        {
+          "symbol": "SUZLON.NS",
+          "turnover": 489591666.2,
+          "basket": "A"
+        },
+        {
+          "symbol": "SAIL.NS",
+          "turnover": 484455612.15,
+          "basket": "B"
+        },
+        {
+          "symbol": "MCDOWELL-N.NS",
+          "turnover": 481086287.85,
+          "basket": "C"
+        },
+        {
+          "symbol": "SRTRANSFIN.NS",
+          "turnover": 477177834.25,
+          "basket": "D"
+        },
+        {
+          "symbol": "PFC.NS",
+          "turnover": 460189562.7,
+          "basket": "E"
+        },
+        {
+          "symbol": "HDIL.NS",
+          "turnover": 457596679.3,
+          "basket": "F"
+        }
+      ],
+      "2013": [
+        {
+          "symbol": "HINDUNILVR.NS",
+          "isin": "INE030A01027",
+          "turnover": 5731942837.75,
+          "rank": 1,
+          "basket": "A"
+        },
+        {
+          "symbol": "ICICIBANK.NS",
+          "isin": "INE090A01013",
+          "turnover": 5156156554.35,
+          "rank": 2,
+          "basket": "B"
+        },
+        {
+          "symbol": "RELIANCE.NS",
+          "isin": "INE002A01018",
+          "turnover": 4865800991.65,
+          "rank": 3,
+          "basket": "C"
+        },
+        {
+          "symbol": "MCDOWELL-N.NS",
+          "isin": "INE854D01016",
+          "turnover": 4511154801.85,
+          "rank": 4,
+          "basket": "D"
+        },
+        {
+          "symbol": "HDFC.NS",
+          "isin": "INE001A01036",
+          "turnover": 3962802917.9,
+          "rank": 5,
+          "basket": "E"
+        },
+        {
+          "symbol": "SBIN.NS",
+          "isin": "INE062A01012",
+          "turnover": 3809613817.65,
+          "rank": 6,
+          "basket": "F"
+        },
+        {
+          "symbol": "HDFCBANK.NS",
+          "isin": "INE040A01026",
+          "turnover": 3501717438.8,
+          "rank": 7,
+          "basket": "A"
+        },
+        {
+          "symbol": "INFY.NS",
+          "isin": "INE009A01021",
+          "turnover": 3283639060.6,
+          "rank": 8,
+          "basket": "B"
+        },
+        {
+          "symbol": "ITC.NS",
+          "isin": "INE154A01025",
+          "turnover": 3006029832.7,
+          "rank": 9,
+          "basket": "C"
+        },
+        {
+          "symbol": "AXISBANK.NS",
+          "isin": "INE238A01026",
+          "turnover": 2947402901.5,
+          "rank": 10,
+          "basket": "D"
+        },
+        {
+          "symbol": "TATAMOTORS.NS",
+          "isin": "INE155A01022",
+          "turnover": 2834477899.3,
+          "rank": 11,
+          "basket": "E"
+        },
+        {
+          "symbol": "TCS.NS",
+          "isin": "INE467B01029",
+          "turnover": 2812117983.8,
+          "rank": 12,
+          "basket": "F"
+        },
+        {
+          "symbol": "RCOM.NS",
+          "isin": "INE330H01018",
+          "turnover": 2448781504.6,
+          "rank": 13,
+          "basket": "A"
+        },
+        {
+          "symbol": "LT.NS",
+          "isin": "INE018A01030",
+          "turnover": 2426633520.2,
+          "rank": 14,
+          "basket": "B"
+        },
+        {
+          "symbol": "ONGC.NS",
+          "isin": "INE213A01029",
+          "turnover": 1863297281.15,
+          "rank": 15,
+          "basket": "C"
+        },
+        {
+          "symbol": "M&M.NS",
+          "isin": "INE101A01026",
+          "turnover": 1849227044.4,
+          "rank": 16,
+          "basket": "D"
+        },
+        {
+          "symbol": "SUNPHARMA.NS",
+          "isin": "INE044A01036",
+          "turnover": 1813800819.3,
+          "rank": 17,
+          "basket": "E"
+        },
+        {
+          "symbol": "IDFC.NS",
+          "isin": "INE043D01016",
+          "turnover": 1617055407.25,
+          "rank": 18,
+          "basket": "F"
+        },
+        {
+          "symbol": "BHARTIARTL.NS",
+          "isin": "INE397D01024",
+          "turnover": 1607689047.25,
+          "rank": 19,
+          "basket": "A"
+        },
+        {
+          "symbol": "BAJAJ-AUTO.NS",
+          "isin": "INE917I01010",
+          "turnover": 1514495161.4,
+          "rank": 20,
+          "basket": "B"
+        },
+        {
+          "symbol": "JPASSOCIAT.NS",
+          "isin": "INE455F01025",
+          "turnover": 1442242120.2,
+          "rank": 21,
+          "basket": "C"
+        },
+        {
+          "symbol": "TATASTEEL.NS",
+          "isin": "INE081A01012",
+          "turnover": 1305737845.7,
+          "rank": 22,
+          "basket": "D"
+        },
+        {
+          "symbol": "RELCAPITAL.NS",
+          "isin": "INE013A01015",
+          "turnover": 1305581920.55,
+          "rank": 23,
+          "basket": "E"
+        },
+        {
+          "symbol": "HCLTECH.NS",
+          "isin": "INE860A01027",
+          "turnover": 1277221821.6,
+          "rank": 24,
+          "basket": "F"
+        },
+        {
+          "symbol": "TITAN.NS",
+          "isin": "INE280A01028",
+          "turnover": 1264977827.3,
+          "rank": 25,
+          "basket": "A"
+        },
+        {
+          "symbol": "DLF.NS",
+          "isin": "INE271C01023",
+          "turnover": 1123164415.7,
+          "rank": 26,
+          "basket": "B"
+        },
+        {
+          "symbol": "TECHM.NS",
+          "isin": "INE669C01028",
+          "turnover": 1104843191.95,
+          "rank": 27,
+          "basket": "C"
+        },
+        {
+          "symbol": "JINDALSTEL.NS",
+          "isin": "INE749A01030",
+          "turnover": 1073120734.15,
+          "rank": 28,
+          "basket": "D"
+        },
+        {
+          "symbol": "RELINFRA.NS",
+          "isin": "INE036A01016",
+          "turnover": 1060837056.1,
+          "rank": 29,
+          "basket": "E"
+        },
+        {
+          "symbol": "IDEA.NS",
+          "isin": "INE669E01016",
+          "turnover": 1049225271.4,
+          "rank": 30,
+          "basket": "F"
+        },
+        {
+          "symbol": "YESBANK.NS",
+          "isin": "INE528G01019",
+          "turnover": 990773535.85,
+          "rank": 31,
+          "basket": "A"
+        },
+        {
+          "symbol": "DRREDDY.NS",
+          "isin": "INE089A01023",
+          "turnover": 924972050.55,
+          "rank": 32,
+          "basket": "B"
+        },
+        {
+          "symbol": "COALINDIA.NS",
+          "isin": "INE522F01014",
+          "turnover": 845189340.5,
+          "rank": 33,
+          "basket": "C"
+        },
+        {
+          "symbol": "KOTAKBANK.NS",
+          "isin": "INE237A01028",
+          "turnover": 818515459.15,
+          "rank": 34,
+          "basket": "D"
+        },
+        {
+          "symbol": "CAIRN.NS",
+          "isin": "INE910H01017",
+          "turnover": 810789673.3,
+          "rank": 35,
+          "basket": "E"
+        },
+        {
+          "symbol": "SATYAMCOMP.NS",
+          "isin": "INE275A01028",
+          "turnover": 758667030.95,
+          "rank": 36,
+          "basket": "F"
+        },
+        {
+          "symbol": "JSWSTEEL.NS",
+          "isin": "INE019A01020",
+          "turnover": 754863157.55,
+          "rank": 37,
+          "basket": "A"
+        },
+        {
+          "symbol": "NTPC.NS",
+          "isin": "INE733E01010",
+          "turnover": 745279657.7,
+          "rank": 38,
+          "basket": "B"
+        },
+        {
+          "symbol": "KTKBANK.NS",
+          "isin": "INE614B01018",
+          "turnover": 712478979.35,
+          "rank": 39,
+          "basket": "C"
+        },
+        {
+          "symbol": "LUPIN.NS",
+          "isin": "INE326A01037",
+          "turnover": 710542473.3,
+          "rank": 40,
+          "basket": "D"
+        },
+        {
+          "symbol": "INDUSINDBK.NS",
+          "isin": "INE095A01012",
+          "turnover": 695158251.45,
+          "rank": 41,
+          "basket": "E"
+        },
+        {
+          "symbol": "MARUTI.NS",
+          "isin": "INE585B01010",
+          "turnover": 679685734.95,
+          "rank": 42,
+          "basket": "F"
+        },
+        {
+          "symbol": "BANKBARODA.NS",
+          "isin": "INE028A01013",
+          "turnover": 673498373.75,
+          "rank": 43,
+          "basket": "A"
+        },
+        {
+          "symbol": "BHEL.NS",
+          "isin": "INE257A01026",
+          "turnover": 673177077.0,
+          "rank": 44,
+          "basket": "B"
+        },
+        {
+          "symbol": "RANBAXY.NS",
+          "isin": "INE015A01028",
+          "turnover": 661770919.25,
+          "rank": 45,
+          "basket": "C"
+        },
+        {
+          "symbol": "WIPRO.NS",
+          "isin": "INE075A01022",
+          "turnover": 660166280.85,
+          "rank": 46,
+          "basket": "D"
+        },
+        {
+          "symbol": "CIPLA.NS",
+          "isin": "INE059A01026",
+          "turnover": 612915884.7,
+          "rank": 47,
+          "basket": "E"
+        },
+        {
+          "symbol": "POWERGRID.NS",
+          "isin": "INE752E01010",
+          "turnover": 608506627.9,
+          "rank": 48,
+          "basket": "F"
+        },
+        {
+          "symbol": "M&MFIN.NS",
+          "isin": "INE774D01024",
+          "turnover": 608110488.0,
+          "rank": 49,
+          "basket": "A"
+        },
+        {
+          "symbol": "EMAMILTD.NS",
+          "isin": "INE548C01032",
+          "turnover": 607968056.1,
+          "rank": 50,
+          "basket": "B"
+        },
+        {
+          "symbol": "PFC.NS",
+          "isin": "INE134E01011",
+          "turnover": 607225431.45,
+          "rank": 51,
+          "basket": "C"
+        },
+        {
+          "symbol": "HINDALCO.NS",
+          "isin": "INE038A01020",
+          "turnover": 598751213.95,
+          "rank": 52,
+          "basket": "D"
+        },
+        {
+          "symbol": "LICHSGFIN.NS",
+          "isin": "INE115A01026",
+          "turnover": 595426876.05,
+          "rank": 53,
+          "basket": "E"
+        },
+        {
+          "symbol": "ASIANPAINT.NS",
+          "isin": "INE021A01018",
+          "turnover": 575168572.45,
+          "rank": 54,
+          "basket": "F"
+        },
+        {
+          "symbol": "UNITECH.NS",
+          "isin": "INE694A01020",
+          "turnover": 570555994.15,
+          "rank": 55,
+          "basket": "A"
+        },
+        {
+          "symbol": "CROMPGREAV.NS",
+          "isin": "INE067A01029",
+          "turnover": 559308929.5,
+          "rank": 56,
+          "basket": "B"
+        },
+        {
+          "symbol": "AMBUJACEM.NS",
+          "isin": "INE079A01024",
+          "turnover": 520094286.1,
+          "rank": 57,
+          "basket": "C"
+        },
+        {
+          "symbol": "APOLLOTYRE.NS",
+          "isin": "INE438A01022",
+          "turnover": 509044057.15,
+          "rank": 58,
+          "basket": "D"
+        },
+        {
+          "symbol": "HDIL.NS",
+          "isin": "INE191I01012",
+          "turnover": 489962872.2,
+          "rank": 59,
+          "basket": "E"
+        },
+        {
+          "symbol": "GAIL.NS",
+          "isin": "INE129A01019",
+          "turnover": 464667098.05,
+          "rank": 60,
+          "basket": "F"
+        }
+      ]
+    },
+    "method": "Same timing and six baskets. Pre-2013 exact EQ ticker only, excluding BEES suffix. Raw exchange OHLCV. No dividend credits or capital adjustment, renames or imputation. Strict jump filters still apply. Repeat 2013 on original daily quotes. Supplemental only. Never combine with adjusted returns."
+  }
+}

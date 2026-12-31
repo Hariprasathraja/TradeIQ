@@ -1,0 +1,47 @@
+{
+  "stamp": "2026-12-30T22:55:56.552225+05:30",
+  "hashes": {
+    "reports\\v90-plan.json": "df8a817620dc90616334c79aad8e02464f8e5f117ef65a21c793f243b8683abc",
+    "reports\\v90-results.json": "91d4413f060331f00bb86981cad16e1f5e0791dc648efbacb4ce105a72d06f1d",
+    "reports\\v90-forecasts.csv": "ad6a683eaccb01a2ab31b43ecbf7ae71548658102c99844b24d4cabce69d9b96",
+    "desk\\v91_study.py": "6494c349941c5cef851c5781bdd64ff397b6ecfa9b0c71c3c5edbd1df61cd9c2",
+    "desk\\v91_signals.py": "fd99d12c5667c3706eac76999303283efab27e8321dfbe51ac27f7eadde4e573"
+  },
+  "windows": {
+    "Full": [
+      "2024-01-01",
+      "2026-12-30"
+    ],
+    "2024": [
+      "2024-01-01",
+      "2024-12-31"
+    ],
+    "2025": [
+      "2025-01-01",
+      "2025-12-31"
+    ],
+    "2026 YTD": [
+      "2026-01-01",
+      "2026-12-30"
+    ],
+    "2025 onward": [
+      "2025-01-01",
+      "2026-12-30"
+    ]
+  },
+  "candidate": "V9.1",
+  "diagnostics": [
+    "Calibration only",
+    "Confirmation only"
+  ],
+  "controls": [
+    "Hold NIFTYBEES",
+    "Passive 85/10/5",
+    "Monthly 85/10/5"
+  ],
+  "data": "Reused V9.0 dates, watchlist, screens, anchored forecasts and execution engine. Standard and exact IDs.",
+  "rules": "Estimate realized excess on raw forecasts through zero, averaging cross-products by month. Latest 12 active complete months ending strictly BEFORE decision, minimum 4. Restrict slope to [0,1], zero until ready. Suppress positive forecasts outside the prior V9.0 top ten. Use the resulting signal for the model rank and cost test. All V9.0 trade and risk rules retained.",
+  "forecast": "Monthly mean absolute error across stocks on identical active months after warmup. Compare raw, resized and zero predictions. Report top four raw predictions on the same names.",
+  "costs": "V9.0 estimated delivery, slippage and final sale charges. Re-simulate at twice all charges. Whole units. No personal taxes, interest or account overhead.",
+  "test": "Full period and both complete calendar years, INR 100000 per reset, both cost and ID tests. Require actual stock trades, profit, higher net and lower drawdown vs ETF and passive mix in each. Full window also requires 3 percentage points annualized edge and 20 percent smaller drawdown vs ETF, fewer trades, lower fees, higher net, no deeper drawdown vs V9.0. Require lower post-warmup error than both raw and zero for both ID tests. Report monthly rebalanced mix separately. 24 overlapping 12-month resets at normal cost for Standard only, descriptive. Paper research only."
+}

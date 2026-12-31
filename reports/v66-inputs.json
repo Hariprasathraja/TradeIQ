@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-22T17:31:11.154144+05:30",
+  "hashes": {
+    "v66-plan.json": "d49276247bb48d700e77c27330885242524df7978ecb5f210addccd95fe903d8",
+    "v66-lists.json": "e45f85a3d614e9d0afa110ad5c2af754ea8172dea77fe6ba2373e9dbad4bca38",
+    "prices-2013.csv.gz": "78894f7d1284300e0c1136d02a6f161fd28d784d95fba640266f49efc5f63a84",
+    "prices-2016.csv.gz": "3b04e49686c1bb32cd6967c5d734994b39ddcb5a0c84ee54ed099df6278daed0",
+    "prices-2019.csv.gz": "887aba368cdb07deab5520bd6c03b676d38d141828860349231e9208d5b30287",
+    "prices-2022.csv.gz": "885f157feea262369001404f99e40206c222df6b3e1e2c00f0477a33df3c9d08",
+    "prices-2024.csv.gz": "b4fe9623df6dd0f8a37ce9d822b1cfccea69b84ee963774c3c8ade26034854f5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-27T00:24:30.178761+05:30",
+  "sources": {
+    "files": {
+      "retried.json": "91d3841acf7dbcc0babae7a2ac90309ff4ddfdab7c13294e0d225068e20a8bc8",
+      "v72-plan.json": "6aed801e973601c71834ea6e707fbbe99dab01a5f0185248b6ee39ffd0f9be27",
+      "v72-inputs.json": "ebcedb4bda00a520e2764b4ae0882535c6532e73738f54eb842d5598727952c8",
+      "v72.py": "a79643a8d59fe5b125c3d5ab9f0f9f10ec42833527653722102d9b370364dcab",
+      "v71-receipt.json": "cf193aeb3198da5cd31a766fb3b71d2ca2aab90f815d01cacfd912ce5dbd62d2",
+      "v71_history.py": "b0d770efdb767fee1731023113caff56a591410936b29a341b270a08c19ad93a",
+      "v58_data.py": "512b8263aad2e387a97989f61b2f0e68ed2b738bba87c1306a65d2de1f5c0420",
+      "v59_data.py": "c5265ef120ca9f509121bd3cf93a4a3ae5248c454e0d59e89d477a7a92c11eed"
+    },
+    "scope": "Before scoring, retry only failed empty accounts from the same source. Show original snapshot separately. Flag three overlaps with V5 candidate text. Replay old V7.0 and V6.9 lists separately, using V7.1 corrections. No changes to selection or thresholds."
+  }
+}

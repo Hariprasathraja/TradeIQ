@@ -1,0 +1,38 @@
+{
+  "created": "2026-12-20T17:45:39.433165+05:30",
+  "protocol": {
+    "code": "626a6a76274fd9a59c94fa1cb494b83cb7c46a1741cad490aed417a73ca2c0b6",
+    "raw": "d9c9e5ba55d560f90ed13d8bdce99874f51bf60d4bb9a445be09e0fbbf30a13f",
+    "sources": {
+      "symbolchange.csv": "54899bada2220c133d3850eae082f071a101ce170d62586a1aaf025fc238d5d5",
+      "EQUITY_L.csv": "f8eff4d70ec32534e8aa4608f2481d34b6058cf69f6964678ac6b0dbbc5360a2"
+    },
+    "urls": [
+      "https://archives.nseindia.com/content/equities/symbolchange.csv",
+      "https://archives.nseindia.com/content/equities/EQUITY_L.csv"
+    ],
+    "audit": {
+      "2016": {
+        "rejected": {
+          "UJJIVAN.NS": "Prior listing identity unconfirmed"
+        },
+        "aliases": {
+          "TATAMOTORS.NS": "TMPV.NS",
+          "IBULHSGFIN.NS": "SAMMAANCAP.NS",
+          "MOTHERSUMI.NS": "MOTHERSON.NS",
+          "IBREALEST.NS": "EMBDL.NS",
+          "INFRATEL.NS": "INDUSTOWER.NS"
+        }
+      },
+      "2021": {
+        "rejected": {},
+        "aliases": {
+          "TATAMOTORS.NS": "TMPV.NS",
+          "IBULHSGFIN.NS": "SAMMAANCAP.NS",
+          "CADILAHC.NS": "ZYDUSLIFE.NS"
+        }
+      }
+    },
+    "method": "Original lists fixed. Require exact historical ticker and first seven ISIN characters at the prior date. Reject discrepancies without adding another name. Use only NSE documented ticker changes with identical full ISIN for missing prices. Original calendar, quality filters and rule checks apply. Reduced panels are descriptive only."
+  }
+}

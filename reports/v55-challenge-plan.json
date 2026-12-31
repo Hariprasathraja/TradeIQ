@@ -1,0 +1,27 @@
+{
+  "created": "2026-12-16T19:07:56.300587+05:30",
+  "protocol": {
+    "hashes": {
+      "v55_challenge.py": "5a4d1ea0a031e56f723c419f8b744fecbb768ba10a46e693ca8a3db40b1111a3",
+      "v55-plan.json": "df428a4c582bb3311d62352e892cfb4eb1446c299969e44ae68ade7bc1b5d92f",
+      "v55-results.json": "088c294505547fb38bd4cfff7bac8543bf8c1a6822c6daa148ad39de6ecb00b1",
+      "v55-inputs.json": "3d6a46483b34c8aeb5231a86dc1b12ba24ca33a67d94721bda1f4484ed2226a9"
+    },
+    "instruments": {
+      "IN": [
+        "AUTOBEES.NS",
+        "CONSUMBEES.NS",
+        "MON100.NS"
+      ],
+      "US": [
+        "DIA",
+        "EFA",
+        "SGOL"
+      ]
+    },
+    "setup": "Supplement after primary test. Compare against immediate, full-size equity hold with base execution costs but no volume or extra impact penalty. Same final close.",
+    "rule": "At a monthly review when equity is in the existing uptrend and its trailing 63-session return exceeds gold, target 100% equity. Otherwise keep V5.5. Eight-point drift tolerance still applies.",
+    "scope": "Original six pairs are diagnostic only. For fresh tests use 3 blocks ending 15 Dec 2026 for each eligible new INR fund with BSLGOLDETF. Use 14 blocks ending 31 Dec 2025 for DIA and EFA with SGOL. Same five scenarios.",
+    "pass_rule": "Require original checks plus better full return, less drawdown, and both goals in half of blocks vs the uncapped equity benchmark in every scenario. Base uptrend returns must beat both V5.4 and V5.5. Require both US and two new Indian equity funds. No replacement for the primary verdict."
+  }
+}

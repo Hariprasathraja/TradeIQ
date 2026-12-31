@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-27T20:06:22.811690+05:30",
+  "files": {
+    "v73-plan.json": "2c1cf8e5af4ff1e78859aeddfcb89ffa07e58c11c3fa96af501216bc623aee03",
+    "prices-2019.csv.gz": "27c716a2216d6357d83a3a108a1b36bc556b9224db3cf25719da0a6ec97a95ca",
+    "prices-2021.csv.gz": "8b2a002e915f2ad885f1c4254e2945f7218499fd4eb4d026137ec4a7e55bc7c4",
+    "prices-2022.csv.gz": "84db0f87e511d360bed5a1976800e7a7f42f1fff400c60560e69dad052410e14",
+    "prices-2023.csv.gz": "0f5e2dc574a405ce1bac34575ce5f2c09fb410a112078d819448983759a5a754",
+    "prices-2024.csv.gz": "525a2ddd44c3534610d4c0d283e2dd710bf9dd028c42c9a9ed14aa5372fbd80d",
+    "prices-2025.csv.gz": "295c8e6e8f61e467c255a1cab86f2b3bac7da38e8f83e2cd3a773562dd8afa57"
+  }
+}

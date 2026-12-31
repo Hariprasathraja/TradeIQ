@@ -1,0 +1,53 @@
+{
+  "created": "2026-12-16T18:52:10.386582+05:30",
+  "protocol": {
+    "hashes": {
+      "desk/v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk/v54_study.py": "7f01e4247aef7caaae8865e3c8eb2150b85765b2da4ce8b6096a6460012c86ff",
+      "desk/v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "desk/v53_replication.py": "da85843910716cfdd93f0fa8be8b0d116dbbd15d132de8b28bbda229404510a3",
+      "desk/v53_study.py": "75257bc45578b9a52e64d3407b4cc0a4f69569bc6e6b8fed26465aa5968e39e6",
+      "reports/v53-results.json": "982232468e2ca230d579734e70910c4658d7a95ade1bbbad9dbe95678e3b1a2f"
+    },
+    "data": {
+      "India": [
+        [
+          "NIF100BEES.NS",
+          "BANKBEES.NS",
+          "CPSEETF.NS",
+          "GOLDSHARE.NS",
+          "QGOLDHALF.NS",
+          "IVZINGOLD.NS",
+          "GOLDIETF.NS",
+          "GOLDCASE.NS"
+        ],
+        "2013-01-01",
+        "2026-12-16"
+      ],
+      "US": [
+        [
+          "SPY",
+          "GLD"
+        ],
+        "2005-01-01",
+        "2015-01-01"
+      ]
+    },
+    "fields": [
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Volume"
+    ],
+    "development": "Three V5.3 pairs. Six exploratory variants including the initial rule were compared before locking the simpler participation rule. These old panels do not count as fresh evidence.",
+    "selection": "Report every Indian equity series with a qualifying gold fund. For each equity, choose the longest 2 to 5 whole blocks with 253 warm-up sessions. Break ties by gold list order only. No return-based selection. Also run SPY/GLD for 8 blocks ending 2014 as an external USD stress test.",
+    "eligibility": "Yahoo adjusted daily data, latest common date must match cutoff (2014-12-31 for US). Require positive volume, at least 97% shared dates in the test plus warm-up, gaps at most 7 days, valid OHLC, absolute close moves <=25% and open gaps <=35%. Exclude unresolved pairs and report why.",
+    "rule": "Review the first close monthly. If gold leads equity by more than 5pp on average 126/252-session return, use 40% equity. Otherwise use 100% equity if at least 97% of MA200, else 65%. Balance in gold. Rebalance only for drift of at least 8pp. Start at prior target. Final sale at close.",
+    "costs": "100000 local currency units, whole adjusted shares, no leverage or interest. India uses 10 bp adverse execution per side plus modeled NSE delivery fees, zero brokerage, sale debit and ETF-specific STT. US uses a hypothetical 10 bp plus USD 1 per order instead. All charges double under stress. Personal taxes excluded.",
+    "gate": "Per pair across next open and next close with base and doubled costs require positive net return above equity and static 65/35, lower full maximum drawdown than equity, at least 60% wins over each passive portfolio in non-overlapping 252-session resets, and both higher return and lower drawdown than equity in at least half. Require all three Indian equities and the US check for a complete pass.",
+    "limitations": "Indian dates overlap development. Some instruments previously had history length and integrity checked. Held-out instruments are not future observations. US returns are in USD and have no FX conversion. No automatic promotion."
+  }
+}

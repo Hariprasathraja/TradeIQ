@@ -1,0 +1,133 @@
+{
+  "created": "2026-12-19T00:31:57.932013+05:30",
+  "protocol": {
+    "hashes": {
+      "desk/v56.py": "6df0a5d3d5063153b727c0fbc712bdab38aa7da51252946908d9dd302d526ef6",
+      "desk/v56_study.py": "2c49fa8375691c95dc06f1fe7b2b78d6009bececcf5b02b0e7fb4c2ad0227757",
+      "desk/v54_study.py": "7f01e4247aef7caaae8865e3c8eb2150b85765b2da4ce8b6096a6460012c86ff",
+      "desk/v54_extension.py": "3745c0ed668f32feaca88097bc613576e63a7f85cbf9678d96dc480821ddcd56",
+      "desk/v54.py": "c6f7d31a51d578170cc54b7753375cf71d2369ef2a82712be30d1baa96c8597a",
+      "desk/v53.py": "df4270b2a63a03e43822f3f8533f04d9204f3b8c942ceba1519f7d47e0ac9b3f",
+      "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+      "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+      "desk/v57.py": "640f41079ad08cfd408054ea95ff8c1c28eef24c0752874240941a962e108e8a",
+      "desk/v57_study.py": "2b01bbe16d03941ed82ed68c3fa08624febd1dc8893969255513fff50b24973d",
+      "reports/v56-receipt.json": "dc9ee68936557ff6caa692f2e75d4320b0e260f97b7c185a2ff1d53846b1d663",
+      "desk/v58.py": "14b18c20e1cf76eef1b9cba4d3a8a23aafcb40aa0a3036efc220ff88f261593a",
+      "desk/v58_data.py": "512b8263aad2e387a97989f61b2f0e68ed2b738bba87c1306a65d2de1f5c0420",
+      "desk/v58_study.py": "1a21817dd494eb01118e64fbe2b6199cc2ba5aa8a7de2683de1c20340f309d43",
+      "reports/v57-receipt.json": "be6ce81bfaafcf1229058646701a8d4026f5b68baf305a1071b336cb1ac0680f",
+      "desk/v59.py": "c243bde80dbcee5bf5d7809d68f23f3db0ea2628f7b9dcb55e26be9b8a763ee5",
+      "desk/v59_data.py": "c5265ef120ca9f509121bd3cf93a4a3ae5248c454e0d59e89d477a7a92c11eed",
+      "desk/v59_study.py": "55dc462262ab1fc2cf362045ca2f5cc11e4a1e8691c310ba06b1262a3f6e30a0",
+      "reports/v58-receipt.json": "b27b2ee90738ba9a98713f0891401aa4aa78e36195a77509eb4a7f6897303903"
+    },
+    "membership": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54",
+    "prior_coverage": "86c7c00552fbc0604246abb792f3f662b88699876e9136f5d0f4270bfccc8143",
+    "panels": {
+      "India G": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Machinery": "ELGIEQUIP KIRLOSENG GREAVESCOT SHANTIGEAR",
+          "Building": "GREENPLY CENTURYPLY GREENPANEL HIL",
+          "Chemicals": "DEEPAKFERT BASF TIDEWATER DCMSHRIRAM",
+          "Healthcare": "FORTIS SHALBY MAXHEALTH RAINBOW",
+          "Appliances": "TTKPRESTIG HAWKINCOOK BAJAJELEC ORIENTELEC",
+          "IT": "DATAMATICS NUCLEUS HGS ALLSEC"
+        }
+      ],
+      "India H": [
+        "IN",
+        "NIFTYBEES",
+        {
+          "Utilities": "CESC NLCINDIA SJVN JPPOWER",
+          "Auto": "VARROC FIEMIND LGBBROSLTD SUPRAJIT",
+          "Travel": "THOMASCOOK ITDC TAJGVK ORIENTHOT",
+          "Agriculture": "KSCL DHANUKA SHARDACROP INSECTICID",
+          "Logistics": "TCI VRLLOG TCIEXP ALLCARGO",
+          "Industrial": "ISGEC KIRLFER CARBORUNIV RATNAMANI"
+        }
+      ],
+      "US G": [
+        "US",
+        "IVV",
+        {
+          "Tech": "HPQ NTAP WDC STX",
+          "Health": "DHR TMO A WAT",
+          "Consumer": "CLX CAG SYY",
+          "Restaurants": "DRI CMG MAR WYNN",
+          "Materials": "ECL SHW PPG DD",
+          "Industrial": "FAST GWW SWK SNA"
+        }
+      ],
+      "US H": [
+        "US",
+        "IVV",
+        {
+          "Utilities": "WEC ETR DTE PPL",
+          "Food": "TSN MKC ADM",
+          "Technology": "VRSN AKAM FFIV",
+          "Energy": "PSX MPC HES MRO",
+          "Medical": "EW ISRG DGX LH",
+          "Retail": "NKE GPC KSS"
+        }
+      ]
+    },
+    "periods": {
+      "IN": [
+        "2019-01-01",
+        "2026-12-15",
+        5,
+        3
+      ],
+      "US": [
+        "2013-01-01",
+        "2025-12-31",
+        10,
+        8
+      ]
+    },
+    "asof": "2014-12-31",
+    "settings": [
+      [
+        "Open",
+        1,
+        0.01
+      ],
+      [
+        "Open",
+        2,
+        0.01
+      ],
+      [
+        "Close",
+        1,
+        0.01
+      ],
+      [
+        "Close",
+        2,
+        0.01
+      ],
+      [
+        "Open",
+        1,
+        0.0025
+      ]
+    ],
+    "sources": [
+      "https://www.sec.gov/files/company_tickers.json",
+      "https://data.sec.gov/api/xbrl/companyfacts/CIK{:010d}.json",
+      "https://www.screener.in/company/{}/",
+      "Yahoo Finance adjusted daily prices"
+    ],
+    "universe": "New stock lists, unchanged V5.7 quality screens and V5.8 date ranges. First eligible pair per sector, minimum five sectors, require 253 warm-up bars and longest whole years meeting quality thresholds, never select on achieved returns. US membership as of 2014-12-31.",
+    "quality": "Original SEC annual 10-K before signal, same accession, fiscal dates, USD and duration. Prefer NetIncomeLoss then ProfitLoss, operating cash flow then continuing operating cash flow. India March data from Screener with 1-year delay, consolidated then standalone per missing year. Later restatements possible. Missing facts neutral after 550 days. Require 75% at every reset.",
+    "strategy": "Split initial 100000 local currency into 70% full-period ETF and 30% independent stock budget. No market timing. Annual review, one stock per sector using previous V5.8 cross-sectional quality / momentum / downside score 40/36/24. Prefer higher score, ties by list. Use V5.8 relative sector budgets, skip small resizing below 5% of sleeve for retained holdings. If neither peer affordable and liquid, keep sector in cash.",
+    "liquidity": "Prior-close whole shares. Before buying require entire position at most half of daily limit using previous 20-session median volume. Recheck on every partial fill. No forced liquidations for shrinking volume. Up to 5 sessions for normal trades. Reserve last 5 closes for sales, front-load only quantity unlikely to fit remaining days at then-known volume. No uncapped final liquidation. Residual holdings or unfunded sleeves invalidate results.",
+    "costs": "V5.6 fee schedule with ETF-specific STT and US proxy. Apply lagged participation, slippage and impact to every portfolio. Next open or close, base or double costs and 1% participation. Also stress 0.25% participation at next open. Zero cash yield, no personal taxes or FX.",
+    "benchmarks": "Mandatory full ETF, equal stock buy-and-hold and passive 70% ETF / 30% equal stocks. Diagnostics 100% selection, same 70/30 with V5.8 severe cuts on the stock budget, and passive mix scaled to trailing 126-session V5.9 target volatility at entry capped at 100%. Before costs, caps and rounding, realized risk can differ.",
+    "gate": "All four panels and all five settings. Require feasible purchases, complete liquidation, profit, higher full return and smaller maximum drawdown than every mandatory passive benchmark. At each non-overlapping 63/126/252 reset horizon require 60% return wins and 50% joint wins and no invalid comparisons. Overlapping market dates and survivor screens. No automatic promotion."
+  }
+}

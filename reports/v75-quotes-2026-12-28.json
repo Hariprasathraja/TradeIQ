@@ -1,0 +1,104 @@
+{
+  "day": "2026-12-28",
+  "observed": "2026-12-28T20:24:54.855459+05:30",
+  "prior": "407f2db8996d84412240a4ed7c1f0e0892a2ce12ba58a4b031324ef74a930f32",
+  "nse": "4af401ea877b623fc00463973581be8cee688da1ad749f93e0cff14c40514e2f",
+  "rows": [
+    {
+      "Symbol": "NIFTYBEES.NS",
+      "NSE volume": 11825544,
+      "Provider volume": 11825435,
+      "Volume difference": -109,
+      "Prices": "Consistent",
+      "Status": "Volume conflict"
+    },
+    {
+      "Symbol": "GOLDBEES.NS",
+      "NSE volume": 23284909,
+      "Provider volume": 23271658,
+      "Volume difference": -13251,
+      "Prices": "Consistent",
+      "Status": "Volume conflict"
+    },
+    {
+      "Symbol": "HNDFDS.NS",
+      "NSE volume": 84203,
+      "Provider volume": 84183,
+      "Volume difference": -20,
+      "Prices": "Consistent",
+      "Status": "Volume conflict"
+    },
+    {
+      "Symbol": "GULFOILLUB.NS",
+      "NSE volume": 25396,
+      "Provider volume": 25396,
+      "Volume difference": 0,
+      "Prices": "Consistent",
+      "Status": "Matched"
+    },
+    {
+      "Symbol": "EPACK.NS",
+      "NSE volume": 149913,
+      "Provider volume": 149912,
+      "Volume difference": -1,
+      "Prices": "Consistent",
+      "Status": "Volume conflict"
+    },
+    {
+      "Symbol": "KAYNES.NS",
+      "NSE volume": 673089,
+      "Provider volume": 673346,
+      "Volume difference": 257,
+      "Prices": "Consistent",
+      "Status": "Volume conflict"
+    },
+    {
+      "Symbol": "LLOYDSENGG.NS",
+      "NSE volume": 3505455,
+      "Provider volume": 3505455,
+      "Volume difference": 0,
+      "Prices": "Consistent",
+      "Status": "Matched"
+    },
+    {
+      "Symbol": "RELIGARE.NS",
+      "NSE volume": 1314590,
+      "Provider volume": 1314590,
+      "Volume difference": 0,
+      "Prices": "Consistent",
+      "Status": "Matched"
+    },
+    {
+      "Symbol": "AWHCL.NS",
+      "NSE volume": 52509,
+      "Provider volume": 52509,
+      "Volume difference": 0,
+      "Prices": "Consistent",
+      "Status": "Matched"
+    },
+    {
+      "Symbol": "KDDL.NS",
+      "NSE volume": 24762,
+      "Provider volume": 24761,
+      "Volume difference": -1,
+      "Prices": "Consistent",
+      "Status": "Volume conflict"
+    },
+    {
+      "Symbol": "DBREALTY.NS",
+      "NSE volume": 543205,
+      "Provider volume": 543205,
+      "Volume difference": 0,
+      "Prices": "Consistent",
+      "Status": "Matched"
+    },
+    {
+      "Symbol": "IIFLCAPS.NS",
+      "NSE volume": 143665,
+      "Provider volume": 143660,
+      "Volume difference": -5,
+      "Prices": "Consistent",
+      "Status": "Volume conflict"
+    }
+  ]
+}

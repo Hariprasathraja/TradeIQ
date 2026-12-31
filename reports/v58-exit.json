@@ -1,0 +1,324 @@
+{
+  "report": "7a1aa4fea07138d0072a02b7a8f5581aeb4df513606cefc997c36cff7fed229d",
+  "study": "Post-study, base costs, next open. Liquidate from fifth-last close.",
+  "panels": {
+    "India E": {
+      "V58": {
+        "orders": [
+          {
+            "date": "2026-12-09",
+            "symbol": "ELECON.NS",
+            "qty": 38,
+            "price": 446.1000061035156,
+            "cost": 52.46986259158069
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "WENDT.NS",
+            "qty": 1,
+            "price": 6782.0,
+            "cost": 31.283265788628213
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "ERIS.NS",
+            "qty": 14,
+            "price": 1293.5999755859375,
+            "cost": 56.74012428633532
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "INDOCO.NS",
+            "qty": 53,
+            "price": 241.9499969482422,
+            "cost": 45.10089673315103
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SUTLEJTEX.NS",
+            "qty": 247,
+            "price": 35.0,
+            "cost": 45.89802653561823
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "NITINSPIN.NS",
+            "qty": 60,
+            "price": 737.7000122070312,
+            "cost": 123.67750362969333
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "CCL.NS",
+            "qty": 16,
+            "price": 985.9500122070312,
+            "cost": 49.452269268296526
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "KRBL.NS",
+            "qty": 43,
+            "price": 397.75,
+            "cost": 53.11225145285781
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "NOCIL.NS",
+            "qty": 85,
+            "price": 131.8800048828125,
+            "cost": 40.8665459404801
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SUDARSCHEM.NS",
+            "qty": 23,
+            "price": 1133.0999755859375,
+            "cost": 73.42369090561834
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "MASTEK.NS",
+            "qty": 6,
+            "price": 1609.0,
+            "cost": 36.61395572754171
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SAKSOFT.NS",
+            "qty": 97,
+            "price": 164.86000061035156,
+            "cost": 53.352874399804925
+          },
+          {
+            "date": "2026-12-10",
+            "symbol": "SUTLEJTEX.NS",
+            "qty": 143,
+            "price": 35.619998931884766,
+            "cost": 31.519888779896345
+          }
+        ],
+        "residual": {
+          "ELECON.NS": 0,
+          "WENDT.NS": 0,
+          "ERIS.NS": 0,
+          "INDOCO.NS": 0,
+          "SUTLEJTEX.NS": 0,
+          "NITINSPIN.NS": 0,
+          "CCL.NS": 0,
+          "KRBL.NS": 0,
+          "NOCIL.NS": 0,
+          "SUDARSCHEM.NS": 0,
+          "MASTEK.NS": 0,
+          "SAKSOFT.NS": 0
+        },
+        "net": 1.1544056481801563
+      },
+      "Basket": {
+        "orders": [
+          {
+            "date": "2026-12-09",
+            "symbol": "ELECON.NS",
+            "qty": 102,
+            "price": 446.1000061035156,
+            "cost": 119.47609171511786
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "WENDT.NS",
+            "qty": 1,
+            "price": 6782.0,
+            "cost": 31.283265788628213
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "ERIS.NS",
+            "qty": 10,
+            "price": 1293.5999755859375,
+            "cost": 44.411514480015676
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "INDOCO.NS",
+            "qty": 17,
+            "price": 241.9499969482422,
+            "cost": 24.378556659051323
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SUTLEJTEX.NS",
+            "qty": 123,
+            "price": 35.0,
+            "cost": 28.658580217897914
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "NITINSPIN.NS",
+            "qty": 35,
+            "price": 737.7000122070312,
+            "cost": 76.0283132279493
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "CCL.NS",
+            "qty": 22,
+            "price": 985.9500122070312,
+            "cost": 62.716213594212284
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "KRBL.NS",
+            "qty": 30,
+            "price": 397.75,
+            "cost": 41.35441721625713
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "NOCIL.NS",
+            "qty": 32,
+            "price": 131.8800048828125,
+            "cost": 24.557310574393306
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SUDARSCHEM.NS",
+            "qty": 14,
+            "price": 1133.0999755859375,
+            "cost": 50.02452901363743
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "MASTEK.NS",
+            "qty": 3,
+            "price": 1609.0,
+            "cost": 25.740489736822084
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SAKSOFT.NS",
+            "qty": 114,
+            "price": 164.86000061035156,
+            "cost": 60.5533983468392
+          }
+        ],
+        "residual": {
+          "ELECON.NS": 0,
+          "WENDT.NS": 0,
+          "ERIS.NS": 0,
+          "INDOCO.NS": 0,
+          "SUTLEJTEX.NS": 0,
+          "NITINSPIN.NS": 0,
+          "CCL.NS": 0,
+          "KRBL.NS": 0,
+          "NOCIL.NS": 0,
+          "SUDARSCHEM.NS": 0,
+          "MASTEK.NS": 0,
+          "SAKSOFT.NS": 0
+        },
+        "net": 0.818560021406812
+      },
+      "Matched": {
+        "orders": [
+          {
+            "date": "2026-12-09",
+            "symbol": "ELECON.NS",
+            "qty": 100,
+            "price": 446.1000061035156,
+            "cost": 117.3233501730859
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "WENDT.NS",
+            "qty": 1,
+            "price": 6782.0,
+            "cost": 31.283265788628213
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "ERIS.NS",
+            "qty": 10,
+            "price": 1293.5999755859375,
+            "cost": 44.411514480015676
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "INDOCO.NS",
+            "qty": 17,
+            "price": 241.9499969482422,
+            "cost": 24.378556659051323
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SUTLEJTEX.NS",
+            "qty": 122,
+            "price": 35.0,
+            "cost": 28.531907962173673
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "NITINSPIN.NS",
+            "qty": 35,
+            "price": 737.7000122070312,
+            "cost": 76.0283132279493
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "CCL.NS",
+            "qty": 21,
+            "price": 985.9500122070312,
+            "cost": 60.49239937310431
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "KRBL.NS",
+            "qty": 29,
+            "price": 397.75,
+            "cost": 40.459398179950654
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "NOCIL.NS",
+            "qty": 31,
+            "price": 131.8800048828125,
+            "cost": 24.259756906390496
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SUDARSCHEM.NS",
+            "qty": 14,
+            "price": 1133.0999755859375,
+            "cost": 50.02452901363743
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "MASTEK.NS",
+            "qty": 3,
+            "price": 1609.0,
+            "cost": 25.740489736822084
+          },
+          {
+            "date": "2026-12-09",
+            "symbol": "SAKSOFT.NS",
+            "qty": 112,
+            "price": 164.86000061035156,
+            "cost": 59.70009157636532
+          }
+        ],
+        "residual": {
+          "ELECON.NS": 0,
+          "WENDT.NS": 0,
+          "ERIS.NS": 0,
+          "INDOCO.NS": 0,
+          "SUTLEJTEX.NS": 0,
+          "NITINSPIN.NS": 0,
+          "CCL.NS": 0,
+          "KRBL.NS": 0,
+          "NOCIL.NS": 0,
+          "SUDARSCHEM.NS": 0,
+          "MASTEK.NS": 0,
+          "SAKSOFT.NS": 0
+        },
+        "net": 0.8037043762863578
+      }
+    }
+  }
+}

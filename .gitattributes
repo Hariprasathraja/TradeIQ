@@ -1,0 +1,3 @@
+# Paper study receipts hash the original file bytes, including line endings.
+# Keep checkout and commit bytes identical across Git configurations.
+* -text

@@ -1,0 +1,172 @@
+{
+  "source": "4ec392b8f8c120c63331034e2b354db4741bcc5a2a17d3432a8fb3b252bf0162",
+  "code": "b85a901421f21aa8c0f550ace6aca0daa3e2d7d084cb13cf4c75d0777ca6f4a8",
+  "alternates": [
+    {
+      "sample": "2022",
+      "year": "2023",
+      "fund": "NIFTYAXIS.NS",
+      "results": {
+        "1": {
+          "books": {
+            "Adaptive": {
+              "net": 0.27203939746615813,
+              "drawdown": 0.07904579151845681,
+              "trades": 85,
+              "fees": 1217.3365959913392,
+              "buys": 25,
+              "defensive_days": 0,
+              "normal_cash": 0.01578432361432798,
+              "core": 0.799189944108011,
+              "stocks": 0.1810085254352704
+            },
+            "Cash invested only": {
+              "net": 0.27203939746615813,
+              "drawdown": 0.07904579151845681,
+              "trades": 85,
+              "fees": 1217.3365959913392,
+              "buys": 25,
+              "defensive_days": 0,
+              "normal_cash": 0.01578432361432798,
+              "core": 0.799189944108011,
+              "stocks": 0.1810085254352704
+            },
+            "Previous hybrid": {
+              "net": 0.2682059396169083,
+              "drawdown": 0.057229222943881886,
+              "trades": 59,
+              "fees": 982.3512249070545,
+              "turnover": 4.682374216486581,
+              "blocked": 8,
+              "buys": 25,
+              "stops": 15,
+              "core": 0.5735783248279114,
+              "stocks": 0.18107698983089932
+            },
+            "Hold ETF": {
+              "net": 0.2150368752506049,
+              "drawdown": 0.06570685956435773,
+              "fees": 150.3667962285617,
+              "funding_days": 10,
+              "idle": 186.27595188997293
+            },
+            "Hold stocks": {
+              "net": 0.6831333936305626,
+              "drawdown": 0.12995947813119568,
+              "fees": 845.2158153832356,
+              "funding_days": 1,
+              "idle": 13424.21743803214
+            },
+            "Hold 70/30": {
+              "net": 0.3127151180912229,
+              "drawdown": 0.08296209881554195,
+              "fees": 568.4929735153135,
+              "funding_days": 7,
+              "idle": 10061.011558302936
+            }
+          },
+          "goals": {
+            "Hold ETF": {
+              "beat": true,
+              "safer": false,
+              "joint": false
+            },
+            "Hold stocks": {
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "Hold 70/30": {
+              "beat": false,
+              "safer": true,
+              "joint": false
+            }
+          },
+          "passed": false
+        },
+        "2": {
+          "books": {
+            "Adaptive": {
+              "net": 0.2577881893803009,
+              "drawdown": 0.08051052472915643,
+              "trades": 85,
+              "fees": 2431.637599052787,
+              "buys": 25,
+              "defensive_days": 0,
+              "normal_cash": 0.01578833696424737,
+              "core": 0.7987311733177277,
+              "stocks": 0.18146329925665458
+            },
+            "Cash invested only": {
+              "net": 0.2577881893803009,
+              "drawdown": 0.08051052472915643,
+              "trades": 85,
+              "fees": 2431.637599052787,
+              "buys": 25,
+              "defensive_days": 0,
+              "normal_cash": 0.01578833696424737,
+              "core": 0.7987311733177277,
+              "stocks": 0.18146329925665458
+            },
+            "Previous hybrid": {
+              "net": 0.2572975292741684,
+              "drawdown": 0.05876658562149539,
+              "trades": 59,
+              "fees": 1961.565453219907,
+              "turnover": 4.667087087563484,
+              "blocked": 8,
+              "buys": 25,
+              "stops": 15,
+              "core": 0.5750421723412592,
+              "stocks": 0.18116089850520464
+            },
+            "Hold ETF": {
+              "net": 0.21353320728831937,
+              "drawdown": 0.0657517921078693,
+              "fees": 300.7335924571234,
+              "funding_days": 10,
+              "idle": 117.70107370184269
+            },
+            "Hold stocks": {
+              "net": 0.6737030761081542,
+              "drawdown": 0.13000568145325342,
+              "fees": 1689.6624847444427,
+              "funding_days": 1,
+              "idle": 13350.836441931435
+            },
+            "Hold 70/30": {
+              "net": 0.30703018835606954,
+              "drawdown": 0.08334137340626646,
+              "fees": 1136.985947030627,
+              "funding_days": 7,
+              "idle": 9979.197002944129
+            }
+          },
+          "goals": {
+            "Hold ETF": {
+              "beat": true,
+              "safer": false,
+              "joint": false
+            },
+            "Hold stocks": {
+              "beat": false,
+              "safer": true,
+              "joint": false
+            },
+            "Hold 70/30": {
+              "beat": false,
+              "safer": true,
+              "joint": false
+            }
+          },
+          "passed": false
+        }
+      }
+    }
+  ],
+  "fixed_costs": {
+    "2022": 0.4701790726565408,
+    "2019": 0.19672749776626497,
+    "2016": 0.3059992724286234
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "stamp": "2026-12-30T22:40:41.387455+05:30",
+  "files": {
+    "desk/core_stock.py": "e5afc0f7fba1f9ba72e4a17d5ef892ead138727b911a14a352d8c6e1eb5a0764",
+    "desk/core_inputs.py": "1ba4ac11b6e7e3f115bbf75722935a62efefe372a96ee9805a270044bd7eddb9",
+    "desk/model.py": "8fc7522f3f9987cd6d6ad6ecda9ff704198fc2b8d9a0ab0d77f483ae00a312a9",
+    "desk/v51.py": "6c3c3fce61bf40a6be69ebde2ace7d281fb477e2480a9d365244c567ea4fb0e3",
+    "desk/v52.py": "daf204e31f3db5b3b39c3e883383ecdbffdc32a4536abecd9da5270ddc6a180c",
+    "desk/engine.py": "5ccfc5b6d95c48c87b114cb096dade50741a8363447b077aadb62b51ff0d1181",
+    "risk/charges.py": "2ddb1127fb36bc1fb9795b89678223291261f254216b1a68c41e50652a27392f",
+    "strategies/indicators.py": "63f2593f06c179c398e53cd22fb5dca1c103b56b0812751881b0159c8244643f",
+    "desk\\v90_source.py": "b2d85358d8c606ceda16c8313a09f754d9d3e6b8541c1d106dac181c23418848",
+    "desk\\v90_prices.py": "1c4a8ba12bbae2ad6512ca3d6eb10c73170f8ba3b70d5e23b4a1abb2c14098aa",
+    "desk\\v90_facts.py": "12af000c78ff91369bc073a050b898988f072c1e43a2ad006386e4f575c674f5",
+    "desk\\v90_features.py": "a93771144b1e638855f3e44c816b0036b0c7fe8ea2350e939e46a765146b798c",
+    "desk\\v90_models.py": "f8f786a2d312737c4850d1a0e53e2d7f995771875ebfa9ea9f365aec53f7995b",
+    "desk\\v90_account.py": "86cda644b964250f2d5512aca5beb47b7470ced4744d6e0623f8da1a40ac6779",
+    "desk\\v90_study.py": "51a2298563141337bee48895bc984d543a6717421a5275f7b6d37cc4e68163e2",
+    "data\\private\\desk\\v90\\2026-12-30\\filings.json": "81b142e13c7b65a8ba9ee57f65ac59588d88c97384804f1bdecffc6c384f79b2",
+    "data\\private\\desk\\v90\\2026-12-30\\closes.json": "e1671695e5c0d21870e6785eb3700c035d2ea96d7f7494233a953c7a772c531d",
+    "data\\private\\desk\\v90\\2026-12-30\\gold.csv": "653b03b2710cb00f53acdba44cb5ad837f21db314f8b49847ab1df87f1055b77",
+    "data\\private\\desk\\adaptive-invested\\watchlist-20261230.csv.gz": "ee2dd5a145e7055b2f1fbb57091065bee53ddc3a5227bf75c912405785dcefcd",
+    "data\\private\\desk\\v67\\BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip": "b0e849d3e139a776f24a950f6885b50b05e2f205a143d2a5282881aec1a43d5f",
+    "desk\\vol_study.py": "fca5e43b95164683c2c9deb0bed950d04243795eb47e9803a4822cf61f38cada",
+    "desk\\index_core.py": "0ce5b9c8d6a32e13edc9839cb61520853d66f98296491481115c3edcee59bf24",
+    "desk\\relative_picks.py": "18496bb08da848213816b9c3fd11f1cdd91bed524e68aa504fe6a7e1db35ed67",
+    "desk\\v67_feed.py": "38afd55415868607a09d92f82b90fd5fb9c8b278d3bf269c7f95ec5f5acbd277",
+    "desk\\v52_data.py": "4708d21a86e774204045b68c7e78a26ce616a81dc6371f9362d09a007df5bd2c",
+    "desk\\adaptive_invested.py": "b4799fabe0e043e38c34f4c428db874d66d4f81137fa3c1419cf0272ec51b49a"
+  },
+  "universe": {
+    "ASHOKLEY.NS": "Auto",
+    "BAJAJ-AUTO.NS": "Auto",
+    "CANBK.NS": "Banks",
+    "FEDERALBNK.NS": "Banks",
+    "MPHASIS.NS": "Software",
+    "PERSISTENT.NS": "Software",
+    "BIOCON.NS": "Pharma",
+    "AUROPHARMA.NS": "Pharma",
+    "TATAPOWER.NS": "Power",
+    "NHPC.NS": "Power",
+    "HAVELLS.NS": "Durables",
+    "BATAINDIA.NS": "Durables",
+    "BHEL.NS": "Capital goods",
+    "BEL.NS": "Capital goods",
+    "COLPAL.NS": "Staples",
+    "MARICO.NS": "Staples",
+    "TVSMOTOR.NS": "Auto",
+    "EICHERMOT.NS": "Auto",
+    "INDIANB.NS": "Banks",
+    "INDUSINDBK.NS": "Banks",
+    "TATAELXSI.NS": "Software",
+    "SONATSOFTW.NS": "Software",
+    "GLENMARK.NS": "Pharma",
+    "DIVISLAB.NS": "Pharma",
+    "JSWENERGY.NS": "Power",
+    "TORNTPOWER.NS": "Power",
+    "VOLTAS.NS": "Durables",
+    "BLUESTARCO.NS": "Durables",
+    "BEML.NS": "Capital goods",
+    "THERMAX.NS": "Capital goods",
+    "EMAMILTD.NS": "Staples",
+    "BERGEPAINT.NS": "Staples"
+  },
+  "windows": {
+    "Full": [
+      "2024-01-01",
+      "2026-12-30"
+    ],
+    "2024": [
+      "2024-01-01",
+      "2024-12-31"
+    ],
+    "2025": [
+      "2025-01-01",
+      "2025-12-31"
+    ],
+    "2026 YTD": [
+      "2026-01-01",
+      "2026-12-30"
+    ],
+    "2025 onward": [
+      "2025-01-01",
+      "2026-12-30"
+    ]
+  },
+  "weights": {
+    "quality": 0.25,
+    "growth": 0.2,
+    "momentum": 0.2,
+    "resilience": 0.15,
+    "value": 0.1,
+    "forecast": 0.1
+  },
+  "methods": [
+    "Ensemble",
+    "Ridge",
+    "Elastic Net",
+    "LightGBM",
+    "CatBoost",
+    "Factors only",
+    "85/15 selection",
+    "Monthly 85/10/5",
+    "Hold NIFTYBEES",
+    "Passive 85/10/5"
+  ],
+  "facts": "Original NSE disclosures only. Publication strictly earlier than the signal date. Reject missing or conflicting data. Test both same-issuer legacy IDs and exact ID matches only. Sector-relative earnings yield uses quarter-end share count and actual NSE close.",
+  "validation": "Current 32-stock list, already studied dates. Monthly expanding training, one interval embargo. IC is rank correlation. Ensemble admits models with positive average IC and top-four gross excess above the modeled switch hurdle over the last up to 12 earlier months, minimum four months. No model admitted means no new stocks.",
+  "portfolio": "100000 INR whole units. Target 65% index ETF, up to 20% stocks across four sectors, 10% gold ETF, 5% cash. Unused equity allocation goes to the index. Next open subject to 1% lagged median liquidity on buys. Full sales, 3.5 ATR stop, 42-session cooldown, month-end signal, monthly review. Reinvest excess cash. Final sale costs. No interest or personal taxes.",
+  "goal": "Higher return and smaller maximum fall than NIFTYBEES and passive 85/10/5 with positive return and actual stock buys for full period and every complete year, at normal and double charges. Also report 3pp annualized edge and 20% relative reduction in fall. Need six months independent validation and multiple independent market periods before consideration. No promotion."
+}
